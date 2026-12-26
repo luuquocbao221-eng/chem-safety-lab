@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="200" viewBox="0 0 280 200" role="img" aria-label="h2so4 2D structure">
+  <rect x="2" y="2" width="276" height="196" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
+    <line x1="142.8" y1="90.0" x2="142.8" y2="44.0" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+    <line x1="137.2" y1="90.0" x2="137.2" y2="44.0" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+    <line x1="137.2" y1="90.0" x2="137.2" y2="136.0" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+    <line x1="142.8" y1="90.0" x2="142.8" y2="136.0" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+    <line x1="140.0" y1="90.0" x2="88.0" y2="90.0" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="140.0" y1="90.0" x2="192.0" y2="90.0" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="131.0" y="77.8" width="18.0" height="20.7" rx="4" fill="#f8fafc"/>
+    <text x="140.0" y="96.3" text-anchor="middle" font-size="18" font-weight="700" fill="#eab308">S</text>
+    <rect x="131.0" y="26.4" width="18.0" height="19.5" rx="4" fill="#f8fafc"/>
+    <text x="140.0" y="44.0" text-anchor="middle" font-size="17" font-weight="700" fill="#ef4444">O</text>
+    <rect x="131.0" y="130.4" width="18.0" height="19.5" rx="4" fill="#f8fafc"/>
+    <text x="140.0" y="147.9" text-anchor="middle" font-size="17" font-weight="700" fill="#ef4444">O</text>
+    <rect x="73.0" y="78.4" width="18.0" height="19.5" rx="4" fill="#f8fafc"/>
+    <text x="82.0" y="96.0" text-anchor="middle" font-size="17" font-weight="700" fill="#ef4444">O</text>
+    <text x="63.0" y="96.0" text-anchor="middle" font-size="17" font-weight="700" fill="#334155">H</text>
+    <rect x="189.0" y="78.4" width="18.0" height="19.5" rx="4" fill="#f8fafc"/>
+    <text x="198.0" y="96.0" text-anchor="middle" font-size="17" font-weight="700" fill="#ef4444">O</text>
+    <text x="217.0" y="96.0" text-anchor="middle" font-size="17" font-weight="700" fill="#334155">H</text>
+    <text x="140" y="184" text-anchor="middle" font-size="11.5" font-weight="600" fill="#64748b">H₂SO₄ — Sulfuric Acid</text>
+  </g>
+</svg>

@@ -1,0 +1,1074 @@
+{
+  "quizzes": [
+    {
+      "id": "quiz-hcl-c1v1-500ml",
+      "difficulty": "basic",
+      "chemicalId": "hcl",
+      "prompt": {
+        "vi": "Cần pha 500 mL dung dịch HCl 1,0 M từ dung dịch HCl đặc 37% (~12,0 M). Cần lấy bao nhiêu mL axit HCl đặc và thao tác pha chế nào là đúng?",
+        "en": "You need to prepare 500 mL of 1.0 M HCl from concentrated 37% HCl (~12.0 M). What volume of stock HCl is required, and what is the correct procedure?",
+        "zh": "需要用浓盐酸（37%，约12.0 M）配制500 mL 1.0 M HCl溶液。应量取多少毫升浓盐酸，且正确的操作顺序是什么？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "vi": "Lấy 41,7 mL HCl đặc cho trực tiếp vào bình định mức 500 mL khô, sau đó rót nước cất lên tới vạch.",
+            "en": "Measure 41.7 mL conc. HCl into a dry 500 mL volumetric flask, then add DI water to the mark.",
+            "zh": "将41.7 mL浓盐酸直接倒入干燥的500 mL容量瓶中，然后加水定容至刻度线。"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "vi": "Trong tủ hút, cho sẵn ~250 mL nước cất vào bình định mức 500 mL, thêm từ từ 41,7 mL HCl đặc, làm nguội về nhiệt độ phòng rồi định mức tới vạch 500 mL.",
+            "en": "Inside a fume hood, pre-fill a 500 mL volumetric flask with ~250 mL DI water, slowly add 41.7 mL conc. HCl, cool to room temperature, then dilute to the 500 mL mark.",
+            "zh": "在通风橱内，先向500 mL容量瓶中加入约250 mL去离子水，缓慢加入41.7 mL浓盐酸，冷却至室温后再加水定容至500 mL刻度线。"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "vi": "Lấy 60,0 mL HCl đặc pha với 440,0 mL nước cất trên bàn thí nghiệm thông thường.",
+            "en": "Measure 60.0 mL conc. HCl and mix with 440.0 mL DI water on an open bench.",
+            "zh": "在普通实验台上量取60.0 mL浓盐酸与440.0 mL去离子水混合。"
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "vi": "Lấy 41,7 mL HCl đặc đun nóng nhẹ để đuổi bớt khí HCl rồi thêm nước tới 500 mL.",
+            "en": "Measure 41.7 mL conc. HCl, gently heat to drive off HCl gas, then add water to 500 mL.",
+            "zh": "量取41.7 mL浓盐酸微微加热赶走HCl气体，然后加水至500 mL。"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "vi": "Áp dụng C₁·V₁ = C₂·V₂ ⇒ V₁ = (1,0 × 500) / 12,0 = 41,67 mL (≈ 41,7 mL). HCl 37% bốc khói khí HCl ăn mòn mạnh nên bắt buộc thao tác trong tủ hút, cho nước vào bình trước rồi mới thêm từ từ axit và để nguội trước khi định mức chính xác.",
+        "en": "Using C₁·V₁ = C₂·V₂ gives V₁ = (1.0 × 500) / 12.0 = 41.67 mL (≈ 41.7 mL). Because 37% HCl evolves corrosive HCl gas, work inside a fume hood, pre-fill the flask with water before slowly adding acid, and cool to room temperature before bringing to the mark.",
+        "zh": "根据 C₁·V₁ = C₂·V₂ 计算得 V₁ = (1.0 × 500) / 12.0 = 41.67 mL（约41.7 mL）。37%浓盐酸会挥发强腐蚀性HCl气体，必须在通风橱内操作，先加水后缓慢加酸，待冷却至室温后再准确定容。"
+      }
+    },
+    {
+      "id": "quiz-h2so4-mass-contraction",
+      "difficulty": "intermediate",
+      "chemicalId": "h2so4",
+      "prompt": {
+        "vi": "Khi pha 1.000 g dung dịch H₂SO₄ 20% w/w (ρ ≈ 1,139 g/mL tại 20°C) từ H₂SO₄ 98% w/w (ρ = 1,84 g/mL), vì sao không được tính thể tích nước theo công thức V_nước = V₂ − V₁?",
+        "en": "When preparing 1,000 g of 20% w/w H₂SO₄ (ρ ≈ 1.139 g/mL at 20°C) from 98% w/w H₂SO₄ (ρ = 1.84 g/mL), why is V_water = V₂ − V₁ invalid?",
+        "zh": "用98% w/w浓硫酸（ρ = 1.84 g/mL）配制1,000 g 20% w/w硫酸溶液（20°C时 ρ ≈ 1.139 g/mL）时，为什么不能直接用 V_水 = V₂ − V₁ 计算加水量？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "vi": "Vì xảy ra hiện tượng co thể tích khi hydrat hóa mạnh (V_cuối < V_axit + V_nước); phải dùng bảo toàn khối lượng (m₁ = 204,1 g ≈ 110,9 mL axit; m_nước = 795,9 g ≈ 797,4 mL nước).",
+            "en": "Because strong hydration causes volume contraction (V_final < V_acid + V_water); mass balance must be used instead (m₁ = 204.1 g ≈ 110.9 mL acid; m_water = 795.9 g ≈ 797.4 mL water).",
+            "zh": "因为强水合作用会导致体积收缩（V_终 < V_酸 + V_水）；必须采用质量守恒计算（m₁ = 204.1 g，约110.9 mL浓硫酸；m_水 = 795.9 g，约797.4 mL水）。"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "vi": "Vì thể tích H₂SO₄ và nước cộng lại luôn giãn nở lớn hơn V₂ khoảng 15%.",
+            "en": "Because mixing H₂SO₄ and water always expands total volume by about 15%.",
+            "zh": "因为硫酸与水混合后总体积总是膨胀约15%。"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "vi": "Vì H₂SO₄ 98% bay hơi hoàn toàn khi pha loãng nên mất khối lượng.",
+            "en": "Because 98% H₂SO₄ evaporates completely during dilution, causing mass loss.",
+            "zh": "因为98%浓硫酸在稀释时会完全挥发造成质量损失。"
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "vi": "Vì có thể dùng trực tiếp công thức C₁V₁ = C₂V₂ cho phần trăm khối lượng (% w/w) mà không cần khối lượng riêng.",
+            "en": "Because C₁V₁ = C₂V₂ applies directly to % w/w without needing density.",
+            "zh": "因为质量分数 (% w/w) 可以不考虑密度而直接套用 C₁V₁ = C₂V₂。"
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": {
+        "vi": "Khối lượng bảo toàn tuyệt đối: m₁ = (1000 × 20)/98 = 204,08 g (V₁ = 204,08/1,84 = 110,9 mL), và m_nước = 1000 − 204,08 = 795,92 g (≈ 797,4 mL tại 20°C). Tổng thể tích trước trộn là 908,3 mL nhưng dung dịch 20% thực tế chỉ có V₂ = 1000/1,139 ≈ 878 mL do co thể tích ~30 mL.",
+        "en": "Mass is strictly conserved: m₁ = (1000 × 20)/98 = 204.08 g (V₁ = 204.08/1.84 = 110.9 mL), and m_water = 1000 − 204.08 = 795.92 g (≈ 797.4 mL at 20°C). Pre-mix volume sum is 908.3 mL, whereas final 20% solution occupies only V₂ = 1000/1.139 ≈ 878 mL due to ~30 mL volume contraction.",
+        "zh": "质量严格守恒：m₁ = (1000 × 20)/98 = 204.08 g（V₁ = 204.08/1.84 = 110.9 mL），加水量 m_水 = 1000 − 204.08 = 795.92 g（20°C约797.4 mL）。混合前体积之和为908.3 mL，而20%成品溶液体积仅 V₂ = 1000/1.139 ≈ 878 mL，发生了约30 mL体积收缩。"
+      }
+    },
+    {
+      "id": "quiz-addition-order-h2so4-naoh",
+      "difficulty": "basic",
+      "chemicalId": "h2so4",
+      "prompt": {
+        "vi": "Quy tắc vàng về thứ tự pha loãng H₂SO₄ 98% và hòa tan NaOH rắn trong nước là gì?",
+        "en": "What is the golden rule for addition order when diluting 98% H₂SO₄ and dissolving solid NaOH pellets in water?",
+        "zh": "稀释98%浓硫酸和溶解固体氢氧化钠（片碱/粒碱）时，必须遵守的加料顺序黄金法则是什么？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "vi": "Rót nước thật nhanh vào axit đặc để làm loãng tức thì; với NaOH thì đổ nước sôi lên vảy xút.",
+            "en": "Pour water rapidly into concentrated acid for instant dilution; pour boiling water onto NaOH flakes.",
+            "zh": "向浓硫酸中快速倒水以瞬间稀释；向氢氧化钠固体中直接浇热水。"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "vi": "Luôn rót từ từ axit đặc vào nước lạnh (hoặc cho từng phần nhỏ NaOH rắn vào nước lạnh), vừa cho vừa khuấy đều và làm mát bể/bình.",
+            "en": "Always slowly add concentrated acid into cold water (or add small portions of solid NaOH into cold water) with continuous stirring and cooling.",
+            "zh": "始终将浓硫酸缓慢加入冷水中（或将少量固体NaOH分批加入冷水中），边加边持续搅拌并做好冷却。"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "vi": "Cho axit và nước vào cùng lúc rồi lắc mạnh trong bình đậy kín nắp.",
+            "en": "Add acid and water simultaneously and shake vigorously in a tightly capped bottle.",
+            "zh": "将酸和水同时倒入容器并盖紧瓶盖剧烈摇晃。"
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "vi": "Với NaOH có thể cho nước vào xút trước vì xút không tỏa nhiệt như axit.",
+            "en": "Water can be poured onto NaOH first because NaOH does not release heat like acid.",
+            "zh": "氢氧化钠可以先放固体再倒水，因为碱不像酸那样放热。"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "vi": "Cả H₂SO₄ đặc (ΔH_pha loãng ≈ −95 kJ/mol) và NaOH rắn (ΔH_hòa tan ≈ −44,5 kJ/mol) đều tỏa nhiệt cực lớn. Nước nhẹ hơn H₂SO₄ 98% (ρ = 1,84) nên nếu đổ nước vào axit, nước sôi trào bề mặt bắn axit khắp nơi. Luôn cho chất tan đặc/rắn từ từ vào lượng nước lớn có khuấy và giải nhiệt.",
+        "en": "Both conc. H₂SO₄ (ΔH_dil ≈ −95 kJ/mol) and solid NaOH (ΔH_sol ≈ −44.5 kJ/mol) are strongly exothermic. Water is much less dense than 98% H₂SO₄ (ρ = 1.84), so pouring water onto acid causes violent surface boiling and splashing. Always add acid/alkali slowly into chilled water with stirring.",
+        "zh": "浓硫酸（稀释热约 −95 kJ/mol）和固体氢氧化钠（溶解热约 −44.5 kJ/mol）均剧烈放热。水的密度远小于98%浓硫酸（ρ = 1.84），若向酸中倒水会引发局部暴沸飞溅。必须始终将酸或碱缓慢加入冷水中并持续搅拌冷却。"
+      }
+    },
+    {
+      "id": "quiz-vented-caps-h2o2-naocl",
+      "difficulty": "intermediate",
+      "chemicalId": "h2o2",
+      "prompt": {
+        "vi": "Tại sao can/phuy đựng H₂O₂ 30–50% và dung dịch NaOCl (Javel) công nghiệp bắt buộc phải dùng nắp thông hơi (vented cap)?",
+        "en": "Why must industrial drums of 30–50% H₂O₂ and NaOCl (bleach) solutions be fitted with vented caps?",
+        "zh": "为什么工业30–50%过氧化氢 (H₂O₂) 和次氯酸钠 (NaOCl) 储桶必须安装透气阀盖？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "vi": "Để hút thêm hơi ẩm không khí giúp dung dịch không bị đặc lại.",
+            "en": "To draw in ambient humidity so the solution does not thicken.",
+            "zh": "为了吸入空气中的水分防止溶液变稠。"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "vi": "Để giải phóng lượng khí O₂ sinh ra liên tục từ quá trình tự phân hủy chậm, ngăn ngừa phồng phuy và nổ vỡ áp suất.",
+            "en": "To safely bleed off oxygen (O₂) gas generated by continuous slow self-decomposition, preventing drum bulging and pressure rupture.",
+            "zh": "为了安全排出缓慢自发分解持续产生的氧气 (O₂)，防止储桶鼓胀甚至超压爆裂。"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "vi": "Để giải phóng khí CO₂ giúp tăng pH dung dịch.",
+            "en": "To release CO₂ gas and raise the solution pH.",
+            "zh": "为了排出二氧化碳气体以提高溶液pH值。"
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "vi": "Chỉ để dễ mở nắp hơn khi trời lạnh.",
+            "en": "Solely to make the cap easier to unscrew in cold weather.",
+            "zh": "仅仅是为了在寒冷天气下更容易拧开桶盖。"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "vi": "Cả H₂O₂ (2H₂O₂ → 2H₂O + O₂↑) và NaOCl đều tự phân hủy chậm (tăng tốc nhanh khi gặp nhiệt, ánh sáng hoặc vết kim loại), giải phóng khí oxy. Đóng kín bằng nắp đặc thông thường sẽ làm tích tụ áp suất gây phồng vỡ thùng chứa.",
+        "en": "Both H₂O₂ (2H₂O₂ → 2H₂O + O₂↑) and NaOCl slowly self-decompose—accelerated by heat, UV light, or trace metal contamination—releasing oxygen gas. Tightly sealed non-vented caps trap pressure until the drum bulges or bursts.",
+        "zh": "H₂O₂（2H₂O₂ → 2H₂O + O₂↑）和 NaOCl 均会缓慢自发分解（受热、光照或微量金属污染会急剧加速）并释放氧气。使用完全密封无透气孔的桶盖会导致内压积聚、桶体鼓胀甚至爆裂。"
+      }
+    },
+    {
+      "id": "quiz-naocl-hcl-nh3-incompatibility",
+      "difficulty": "basic",
+      "chemicalId": "naocl",
+      "prompt": {
+        "vi": "Khi vệ sinh nhà xưởng, nếu trộn lẫn nước Javel (NaOCl) với chất tẩy bồn/axit HCl hoặc với dung dịch amoniac (NH₃·H₂O) sẽ gây ra mối nguy hiểm nghiêm trọng nào?",
+        "en": "During workshop cleaning, what severe hazard occurs if NaOCl bleach is mixed with HCl acid cleaner or with aqueous ammonia (NH₃·H₂O)?",
+        "zh": "在车间清洁时，若将次氯酸钠漂白水 (NaOCl) 与盐酸洁厕剂或氨水 (NH₃·H₂O) 混用，会产生什么严重危险？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "vi": "Tăng hiệu quả tẩy trắng mà không sinh khí nguy hiểm.",
+            "en": "Boosts bleaching power without producing hazardous gases.",
+            "zh": "增强漂白效果且不会产生有害气体。"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "vi": "Trộn với HCl giải phóng khí Clo (Cl₂) cực độc ăn mòn phổi; trộn với NH₃·H₂O sinh khí Chloramin độc hại và nguy cơ nổ.",
+            "en": "Mixing with HCl liberates toxic, lung-corroding chlorine (Cl₂) gas; mixing with NH₃·H₂O generates toxic chloramine vapors and explosion risks.",
+            "zh": "与HCl混合会释放剧毒腐蚀性氯气 (Cl₂) 损伤肺部；与氨水混合会生成剧毒氯胺气体并存在爆炸风险。"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "vi": "Chỉ tạo kết tủa muối NaCl vô hại lắng xuống đáy.",
+            "en": "Only forms harmless NaCl salt precipitate at the bottom.",
+            "zh": "仅在底部生成无害的氯化钠沉淀。"
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "vi": "Làm dung dịch đóng băng ở nhiệt độ phòng.",
+            "en": "Causes the cleaning solution to freeze at room temperature.",
+            "zh": "导致清洁溶液在室温下结冰。"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "vi": "NaOCl tuyệt đối tương kỵ với axit (sinh khí Cl₂ độc tính cấp đường hô hấp) và amoniac (sinh hơi chloramin độc hại). Không bao giờ pha chung hoặc dùng nối tiếp hai hóa chất này trên cùng bề mặt khi chưa xả rửa sạch hoàn toàn.",
+        "en": "NaOCl is strictly incompatible with acids (liberating acutely toxic Cl₂ gas) and ammonia (forming toxic chloramine vapors). Never mix them or use them sequentially without thorough water rinsing.",
+        "zh": "次氯酸钠与酸类（释放剧毒氯气 Cl₂）及氨水（生成有毒氯胺气体）严格不相容。严禁混合使用，也不得在未充分水洗的情况下连续用于同一表面。"
+      }
+    },
+    {
+      "id": "quiz-unit-trap-ww-vv-molarity",
+      "difficulty": "intermediate",
+      "chemicalId": "h2so4",
+      "prompt": {
+        "vi": "Một kỹ thuật viên muốn pha dung dịch H₂SO₄ 20% w/w nhưng lại lấy nhầm 20 mL axit 98% (ρ = 1,84 g/mL) rồi thêm nước thành 100 mL (% v/v). Sai sót đơn vị này dẫn đến hậu quả gì?",
+        "en": "A technician intending to make 20% w/w H₂SO₄ instead measures 20 mL of 98% acid (ρ = 1.84 g/mL) and dilutes to 100 mL (% v/v). What is the consequence of this unit confusion?",
+        "zh": "一名技术员本应配制20% w/w硫酸溶液，却误取20 mL 98%浓硫酸（ρ = 1.84 g/mL）并加水稀释至100 mL（按% v/v配制）。这种单位混淆会导致什么后果？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "vi": "Không đáng kể vì % w/w và % v/v của axit sunfuric luôn bằng nhau.",
+            "en": "Negligible, because % w/w and % v/v are identical for sulfuric acid.",
+            "zh": "影响微乎其微，因为硫酸的 % w/w 与 % v/v 数值相同。"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "vi": "Sai lệch nồng độ nghiêm trọng: 20 mL H₂SO₄ 98% nặng tới 36,8 g (≈ 36,06 g axit nguyên chất), tạo dung dịch thực tế khoảng ~30% w/w thay vì 20% w/w.",
+            "en": "Severe concentration error: 20 mL of 98% H₂SO₄ weighs 36.8 g (≈ 36.06 g pure H₂SO₄), producing ~30% w/w instead of 20% w/w.",
+            "zh": "严重浓度偏差：20 mL 98%浓硫酸重达36.8 g（含纯酸约36.06 g），最终溶液实际质量分数约为30% w/w而非20% w/w。"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "vi": "Dung dịch bị loãng hơn nhiều so với 20% w/w (chỉ còn ~10%).",
+            "en": "The solution becomes much weaker than 20% w/w (only ~10%).",
+            "zh": "溶液比20% w/w稀得多（仅约10%）。"
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "vi": "Dung dịch tự động đạt đúng 2,0 mol/L.",
+            "en": "The solution automatically equals exactly 2.0 mol/L.",
+            "zh": "溶液浓度会自动恰好等于2.0 mol/L。"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "vi": "Vì H₂SO₄ 98% có khối lượng riêng 1,84 g/mL (gần gấp đôi nước), 20 mL axit mang theo 20 × 1,84 × 0,98 = 36,06 g H₂SO₄ nguyên chất trong 100 mL dung dịch (ρ ≈ 1,22 g/mL ⇒ khối lượng tổng ~122 g), tương ứng gần 30% w/w (~3,68 M), cao hơn mục tiêu ~50% và sinh nhiệt pha loãng lớn hơn dự kiến.",
+        "en": "Because 98% H₂SO₄ has ρ = 1.84 g/mL, 20 mL delivers 20 × 1.84 × 0.98 = 36.06 g pure H₂SO₄ in 100 mL (total mass ~122 g), yielding ~29.6% w/w (~3.68 M)—roughly 50% stronger than intended with excess heat release.",
+        "zh": "由于98%浓硫酸密度为1.84 g/mL（接近水的两倍），20 mL酸含纯硫酸 20 × 1.84 × 0.98 = 36.06 g；100 mL成品总重约122 g，实际浓度接近30% w/w（约3.68 M），比目标高出约50%且放热更大。"
+      }
+    },
+    {
+      "id": "quiz-naoh-container-al-vs-hdpe",
+      "difficulty": "basic",
+      "chemicalId": "naoh",
+      "prompt": {
+        "vi": "Khi chiết rót và lưu trữ dung dịch xút NaOH 50%, tại sao tuyệt đối không dùng can/bồn hoặc ca múc bằng nhôm (Al) mà phải dùng nhựa HDPE?",
+        "en": "Why is aluminum (Al) strictly forbidden for storing or scooping 50% NaOH solution, while HDPE is recommended?",
+        "zh": "在分装和储存50%氢氧化钠 (NaOH) 溶液时，为什么严禁使用铝制容器或铝勺，而应选用HDPE塑料？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "vi": "Nhôm phản ứng dữ dội với NaOH, ăn mòn thủng vật chứa và giải phóng khí Hydro (H₂) gây nguy cơ cháy nổ; HDPE trơ hoàn toàn với kiềm.",
+            "en": "Aluminum reacts vigorously with NaOH, corroding through the container and evolving flammable hydrogen (H₂) gas; HDPE is chemically resistant to alkalis.",
+            "zh": "铝与NaOH剧烈反应，腐蚀穿孔容器并释放易燃易爆氢气 (H₂)；而HDPE耐强碱腐蚀。"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "vi": "Nhôm làm dung dịch NaOH đổi sang màu xanh lam.",
+            "en": "Aluminum turns the NaOH solution bright blue.",
+            "zh": "铝会使NaOH溶液变成深蓝色。"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "vi": "HDPE dẫn nhiệt tốt hơn nhôm nên giúp dung dịch nguội nhanh hơn.",
+            "en": "HDPE conducts heat better than aluminum so it cools the solution faster.",
+            "zh": "HDPE导热性比铝好，能使溶液更快冷却。"
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "vi": "Chỉ vì thùng nhôm đắt tiền hơn can HDPE.",
+            "en": "Solely because aluminum drums are more expensive than HDPE jerrycans.",
+            "zh": "仅仅是因为铝桶比HDPE桶更贵。"
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": {
+        "vi": "Nhôm là kim loại lưỡng tính, phản ứng với dung dịch NaOH theo phương trình 2Al + 2NaOH + 2H₂O → 2NaAlO₂ + 3H₂↑, gây ăn mòn thủng bồn và tạo khí H₂ dễ nổ. Nhựa HDPE/PP hoặc thép không gỉ phù hợp (kiểm tra giới hạn nhiệt độ theo SDS nhà cung cấp) an toàn cho NaOH.",
+        "en": "Aluminum is amphoteric and reacts with aqueous NaOH (2Al + 2NaOH + 2H₂O → 2NaAlO₂ + 3H₂↑), perforating containers and releasing explosive H₂ gas. HDPE/PP or compatible stainless steel (within temperature limits per supplier SDS) resists caustic corrosion.",
+        "zh": "铝是两性金属，会与NaOH溶液反应（2Al + 2NaOH + 2H₂O → 2NaAlO₂ + 3H₂↑），导致容器腐蚀穿孔并产生易爆氢气。HDPE、PP或符合温度要求的兼容不锈钢（请以供应商SDS为准）耐强碱安全可靠。"
+      }
+    },
+    {
+      "id": "quiz-glacial-acetic-thawing",
+      "difficulty": "advanced",
+      "chemicalId": "acetic-acid",
+      "prompt": {
+        "vi": "Axit axetic băng (CH₃COOH ≥99,5%) bị đông đặc thành tinh thể rắn khi nhiệt độ kho xuống dưới 16,6°C. Quy trình rã đông nào an toàn nhất?",
+        "en": "Glacial acetic acid (CH₃COOH ≥99.5%) freezes into solid crystals below 16.6°C. Which thawing procedure is safest?",
+        "zh": "冰乙酸（CH₃COOH ≥99.5%）在温度低于16.6°C时会凝结成固体。以下哪种解冻方法最安全？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "vi": "Dùng đèn khò hoặc bếp điện đun trực tiếp đáy chai thủy tinh đậy kín nắp.",
+            "en": "Heat the bottom of the tightly capped glass bottle directly with a flame torch or hotplate.",
+            "zh": "用喷灯或电炉直接加热拧紧瓶盖的玻璃瓶底部。"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "vi": "Đặt chai nguyên vẹn vào khay hứng tràn trong phòng ấm hoặc bể nước ấm kiểm soát nhiệt (< 30–35°C, dưới điểm chớp cháy 39°C), nới nhẹ nắp thông áp trong tủ hút và đảo nhẹ định kỳ.",
+            "en": "Place the intact bottle in secondary containment inside a warm room or controlled warm water bath (< 30–35°C, below the 39°C flash point), slightly loosen the cap inside a fume hood to relieve thermal expansion, and swirl gently.",
+            "zh": "将完好瓶子置于通风橱内的接漏盘中，放入暖房或控温温水浴（< 30–35°C，低于39°C闪点），微松瓶盖释放热膨胀压力并定期轻柔摇匀。"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "vi": "Đục vỡ khối axit đông đặc bằng thanh sắt trong chai thủy tinh.",
+            "en": "Break up the frozen acid mass inside the glass bottle using a steel rod.",
+            "zh": "用铁棒伸入玻璃瓶内敲碎凝固的冰乙酸。"
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "vi": "Cho vào lò vi sóng công nghiệp trong 5 phút.",
+            "en": "Place it inside an industrial microwave for 5 minutes.",
+            "zh": "放入工业微波炉中加热5分钟。"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "vi": "Axit axetic băng có điểm đông đặc cao (16,6°C) và điểm chớp cháy thấp (39°C). Đun nóng cục bộ hoặc đậy kín khi rã đông dễ làm nứt vỡ chai thủy tinh do giãn nở nhiệt hoặc bắt cháy hơi axit. Rã đông chậm trong bể nước ấm < 30–35°C (có khay hứng tràn) trong tủ hút là an toàn và giữ nguyên chất lượng.",
+        "en": "Glacial acetic acid freezes at 16.6°C and has a flash point of 39°C. Direct heating or mechanical chipping risks shattering glass bottles, thermal-expansion rupture, or vapor ignition. Gentle thawing in a warm room or < 30–35°C bath with secondary containment inside a fume hood avoids glass breakage and vapor fire hazards.",
+        "zh": "冰乙酸凝固点高达16.6°C，闪点仅39°C。直接明火/电炉加热、机械敲击或密封加热极易导致玻璃瓶热胀炸裂及蒸汽起火。在通风橱防漏托盘中通过暖房或<30–35°C温水浴温和解冻最为安全。"
+      }
+    },
+    {
+      "id": "quiz-toluene-not-c1v1-water",
+      "difficulty": "advanced",
+      "chemicalId": "toluene",
+      "prompt": {
+        "vi": "Vì sao không thể áp dụng công thức pha loãng dung dịch nước C₁V₁ = C₂V₂ để pha loãng Toluene bằng nước cất?",
+        "en": "Why cannot the aqueous dilution formula C₁V₁ = C₂V₂ be used to dilute Toluene with water?",
+        "zh": "为什么不能套用稀释公式 C₁V₁ = C₂V₂ 来用纯水稀释甲苯 (Toluene)？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "vi": "Vì Toluene là hydrocacbon thơm không phân cực, thực tế không tan trong nước (~0,52 g/L ở 20°C); thêm nước chỉ tạo hệ hai pha tách lớp chứ không tạo dung dịch đồng nhất.",
+            "en": "Because Toluene is a nonpolar aromatic hydrocarbon practically immiscible with water (~0.52 g/L at 20°C); adding water forms two separate layers rather than a homogeneous solution.",
+            "zh": "因为甲苯是非极性芳香烃，在水中几乎不溶（20°C溶解度仅约0.52 g/L）；加水只会发生两相分层，无法形成均一溶液。"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "vi": "Vì Toluene phản ứng nổ ngay lập tức khi tiếp xúc với nước cất.",
+            "en": "Because Toluene explodes immediately upon contact with distilled water.",
+            "zh": "因为甲苯一旦接触蒸馏水就会立即发生爆炸。"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "vi": "Vì Toluene có khối lượng riêng lớn hơn nước nên chìm xuống đáy bình.",
+            "en": "Because Toluene is denser than water and sinks to the bottom.",
+            "zh": "因为甲苯密度大于水并会沉入容器底部。"
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "vi": "Vì công thức C₁V₁ = C₂V₂ chỉ dùng cho bazơ, không dùng cho chất lỏng hữu cơ.",
+            "en": "Because C₁V₁ = C₂V₂ only applies to bases and never to organic liquids.",
+            "zh": "因为 C₁V₁ = C₂V₂ 仅适用于碱类，绝不适用于任何有机液体。"
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": {
+        "vi": "C₁V₁ = C₂V₂ chỉ đúng khi chất tan hòa tan hoàn toàn tạo một pha đồng nhất trong dung môi. Toluene (ρ ≈ 0,867 g/mL) không tan trong nước và nổi lên trên lớp nước; ngoài ra hơi Toluene dễ cháy nặng hơn không khí. Chỉ pha loãng Toluene bằng dung môi hữu cơ tương thích trong tủ hút có tiếp địa.",
+        "en": "C₁V₁ = C₂V₂ requires complete miscibility forming a single homogeneous phase. Toluene (ρ ≈ 0.867 g/mL) is practically immiscible with water and floats on top while emitting heavy flammable vapors. Toluene may only be diluted with compatible organic solvents inside a grounded fume hood.",
+        "zh": "C₁V₁ = C₂V₂ 仅适用于完全互溶的均相体系。甲苯（ρ ≈ 0.867 g/mL）几乎不溶于水且会浮于水面并挥发易燃重蒸汽。甲苯仅能用相容的有机溶剂在接地通风橱内进行稀释。"
+      }
+    },
+    {
+      "id": "quiz-formalin-paraformaldehyde",
+      "difficulty": "advanced",
+      "chemicalId": "formaldehyde",
+      "prompt": {
+        "vi": "Khi mở tủ lưu trữ thấy can Formalin (Formaldehyde 37%) xuất hiện lớp cặn kết tủa màu trắng đục dưới đáy, nhận định và xử lý nào là đúng?",
+        "en": "If white cloudy precipitate appears at the bottom of a Formalin (37% Formaldehyde) container in storage, what is it and how should it be handled?",
+        "zh": "发现库存福尔马林（37%甲醛溶液）桶底出现白色混浊沉淀时，正确的识别与处置方式是什么？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "vi": "Đó là muối ăn kết tinh vô hại, có thể đổ cặn ra cống rửa bình thường.",
+            "en": "It is harmless table salt crystals and can be flushed down a regular drain.",
+            "zh": "那是无害的食盐结晶，可以直接倒入普通下水道冲走。"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "vi": "Đó là Paraformaldehyde sinh ra do trùng hợp khi bảo quản lạnh hoặc thiếu chất ổn định Methanol; không đổ ra cống, kiểm tra SDS nhà cung cấp/quy trình EHS để thu gom xử lý chất thải nguy hại hoặc lọc trong tủ hút với mặt nạ hơi hữu cơ/formaldehyde.",
+            "en": "It is paraformaldehyde formed by polymerization during cold storage or methanol-stabilizer depletion; never pour down drains—follow supplier SDS and EHS procedures for hazardous waste disposal or fume-hood filtration with appropriate respiratory protection.",
+            "zh": "这是低温储存或甲醇稳定剂不足导致甲醛聚合生成的聚甲醛（多聚甲醛）沉淀；严禁排入下水道，应参照供应商SDS及EHS规程按危险废物处置或在通风橱内佩戴防甲醛呼吸器规范过滤。"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "vi": "Đun sôi trực tiếp can nhựa trên bếp gas để hòa tan lại kết tủa.",
+            "en": "Boil the plastic jerrycan directly over a gas burner to redissolve the precipitate.",
+            "zh": "用燃气灶直接煮沸塑料桶以使沉淀重新溶解。"
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "vi": "Thêm H₂SO₄ đặc vào can để tẩy trắng dung dịch.",
+            "en": "Add concentrated H₂SO₄ into the container to clarify the solution.",
+            "zh": "向桶内加入浓硫酸使溶液重新变清。"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "vi": "Formalin có xu hướng trùng hợp chậm thành chất rắn trắng Paraformaldehyde khi nhiệt độ lưu trữ quá thấp (< 15°C) hoặc để lâu. Hơi Formaldehyde là chất gây ung thư nhóm 1 (IARC), kích ứng hô hấp nặng; mọi thao tác kiểm tra, gạn lọc hay thải bỏ đều phải thực hiện trong tủ hút và tuân thủ QCVN 40:2021/BTNMT cùng SDS nhà cung cấp.",
+        "en": "Formalin slowly polymerizes into white solid paraformaldehyde when stored too cold (< 15°C) or aged. Because formaldehyde is an IARC Group 1 carcinogen and strong respiratory sensitizer, inspection, filtration, or disposal must occur inside a fume hood in compliance with supplier SDS and hazardous-waste regulations.",
+        "zh": "福尔马林在低温（<15°C）或长期存放时会缓慢聚合成白色聚甲醛固体。甲醛属于IARC 1类致癌物且具强烈呼吸道刺激性，任何检查、过滤或废弃处置均须在通风橱内按供应商SDS及危废规范执行。"
+      }
+    }
+  ],
+  "hazardScenarios": [
+    {
+      "id": "scen-h2so4-wastewater-dongnai",
+      "title": {
+        "vi": "Pha loãng H₂SO₄ 98% cho bể trung hòa nước thải (KCN Đồng Nai)",
+        "en": "Diluting 98% H₂SO₄ for Wastewater Neutralization Tank (Dong Nai Industrial Park)",
+        "zh": "工业园区废水处理站浓硫酸（98%）稀释中和操作"
+      },
+      "chemicalId": "h2so4",
+      "context": {
+        "vi": "Nhân viên vận hành trạm xử lý nước thải tại một nhà máy dệt nhuộm ở Đồng Nai cần chuẩn bị dung dịch H₂SO₄ ~20% từ phuy axit 98% để châm vào bể điều hòa pH.",
+        "en": "A wastewater operator at a textile-dyeing plant in Dong Nai needs to prepare ~20% H₂SO₄ from a 98% acid drum for pH-adjustment dosing.",
+        "zh": "同奈省某印染厂污水处理站操作员需用98%浓硫酸配制约20%稀硫酸，用于调节废水调节池pH值。"
+      },
+      "steps": [
+        {
+          "stepNumber": 1,
+          "text": {
+            "vi": "Kiểm tra phiếu an toàn hóa chất (SDS), kiểm tra vòi tắm khẩn cấp và bồn rửa mắt tại khu vực pha hóa chất đang hoạt động tốt.",
+            "en": "Review the Safety Data Sheet (SDS) and verify that the nearby emergency safety shower and eyewash station are unobstructed and operational.",
+            "zh": "查阅化学品安全技术说明书 (SDS)，确认作业区附近的紧急冲淋洗眼器水压正常且通道畅通。"
+          },
+          "isViolation": false
+        },
+        {
+          "stepNumber": 2,
+          "text": {
+            "vi": "Đeo kính che kín mặt (faceshield), kính bảo hộ chống bắn, găng tay cao su butyl/neoprene dày và tạp dề kháng axit.",
+            "en": "Don chemical splash goggles plus full face shield, thick butyl/neoprene gloves, and an acid-resistant apron.",
+            "zh": "佩戴防飞溅护目镜、全面罩、厚丁基/氯丁橡胶耐酸手套及耐酸围裙。"
+          },
+          "isViolation": false
+        },
+        {
+          "stepNumber": 3,
+          "text": {
+            "vi": "Bơm trước 50 L H₂SO₄ 98% vào bồn HDPE chịu nhiệt, sau đó xả nhanh vòi nước máy trực tiếp vào giữa bề mặt axit đặc để pha loãng.",
+            "en": "Pump 50 L of 98% H₂SO₄ into the HDPE tank first, then open a tap-water hose directly onto the surface of the concentrated acid to dilute it.",
+            "zh": "先向HDPE耐热槽内泵入50升98%浓硫酸，随后打开自来水管直接向浓硫酸液面猛冲注水进行稀释。"
+          },
+          "isViolation": true,
+          "violationExplanation": {
+            "vi": "VI PHẠM CỰC KỲ NGUY HIỂM: Đổ nước vào H₂SO₄ đặc gây tỏa nhiệt tức thì tại lớp ranh giới nước/axit (nước nhẹ hơn nổi trên mặt axit ρ = 1,84), làm sôi trào dữ dội và bắn tung tóe axit đặc nóng gây bỏng nặng. Phải luôn nạp đủ nước lạnh vào bồn trước, bật cánh khuấy rồi mới châm từ từ axit 98%.",
+            "en": "CRITICAL VIOLATION: Pouring water onto 98% H₂SO₄ causes instant localized boiling at the water-acid interface (water floats on ρ = 1.84 acid), ejecting boiling concentrated acid splashes. Always fill the tank with cold water first, start agitation, and meter acid slowly.",
+            "zh": "严重致命违规：向98%浓硫酸中注水会在密度较低的水层界面瞬间产生极高溶解热，引发剧烈暴沸并将滚烫浓酸喷溅而出。必须先加足冷水并开启搅拌，再缓慢滴加浓硫酸。"
+          }
+        },
+        {
+          "stepNumber": 4,
+          "text": {
+            "vi": "Không lắp cảm biến nhiệt hay làm mát áo nước, tiếp tục châm liên tục mặc dù thành bồn HDPE nóng lên trên 75°C và bốc hơi axit trắng.",
+            "en": "Continue rapid addition without temperature monitoring or cooling jacket even as the HDPE tank wall exceeds 75°C and emits white acid mist.",
+            "zh": "未安装温度监测或冷却盘管，在HDPE槽壁温度超过75°C并冒出白色酸雾时仍继续快速加酸。"
+          },
+          "isViolation": true,
+          "violationExplanation": {
+            "vi": "VI PHẠM KIỂM SOÁT NHIỆT & VẬT LIỆU: Nhựa HDPE bị mềm và suy giảm cơ tính nhanh ở > 60–70°C, dễ biến dạng nứt bồn; đồng thời nhiệt độ cao làm bốc hơi mù axit H₂SO₄ gây bỏng hô hấp. Cần dừng châm ngay khi nhiệt độ tiệm cận 50–55°C và làm mát trước khi tiếp tục.",
+            "en": "THERMAL & CONTAINER VIOLATION: HDPE softens and loses structural strength above 60–70°C, risking tank failure, while elevated temperature generates corrosive acid mist. Pause dosing whenever temperature approaches 50–55°C to allow cooling.",
+            "zh": "温控与材质违规：HDPE塑料在60–70°C以上会软化失强导致储槽变形破裂，且高温产生强腐蚀性硫酸雾。温度接近50–55°C时必须暂停加料并冷却。"
+          }
+        },
+        {
+          "stepNumber": 5,
+          "text": {
+            "vi": "Đậy nắp bồn pha, ghi rõ nhãn tên hóa chất, nồng độ 20%, ngày pha và cảnh báo GHS05 trước khi kết nối bơm định lượng.",
+            "en": "Secure the tank lid and affix a clear label showing chemical identity, 20% concentration, preparation date, and GHS05 pictogram before connecting the dosing pump.",
+            "zh": "盖好配药槽盖，贴上注明化学品名称、20%浓度、配制日期及GHS05腐蚀标志的清晰标签后，再连接计量泵。"
+          },
+          "isViolation": false
+        }
+      ]
+    },
+    {
+      "id": "scen-naoh-flakes-20pct",
+      "title": {
+        "vi": "Hòa tan xút vảy NaOH pha dung dịch tẩy rửa kiềm 20%",
+        "en": "Dissolving Solid NaOH Flakes to Prepare 20% Alkali Cleaning Solution",
+        "zh": "溶解固体片碱（NaOH）配制20%碱性清洗液"
+      },
+      "chemicalId": "naoh",
+      "context": {
+        "vi": "Công nhân xưởng cơ khí chuẩn bị 20 L dung dịch NaOH 20% để tẩy dầu mỡ chi tiết máy trước khi sơn.",
+        "en": "A workshop operator prepares 20 L of 20% NaOH solution for degreasing machined parts prior to coating.",
+        "zh": "机加工车间工人准备配制20升20%氢氧化钠清洗液，用于涂装前工件除油。"
+      },
+      "steps": [
+        {
+          "stepNumber": 1,
+          "text": {
+            "vi": "Mang kính bảo hộ kín mắt, mặt nạ che mặt, găng tay nitrile/neoprene dài, khẩu trang chống bụi kiềm và tạp dề chống hóa chất.",
+            "en": "Put on splash goggles, face shield, long chemical-resistant gloves, dust mask/respirator for caustic dust, and chemical apron.",
+            "zh": "穿戴防飞溅护目镜、面罩、长筒耐碱手套、防碱尘口罩及防化围裙。"
+          },
+          "isViolation": false
+        },
+        {
+          "stepNumber": 2,
+          "text": {
+            "vi": "Dùng xô nhôm sạch 30 L để cân và hòa tan xút vảy cho nhẹ và không sợ vỡ như thủy tinh.",
+            "en": "Use a clean 30 L aluminum bucket for weighing and dissolving the NaOH flakes because it is lightweight and unbreakable.",
+            "zh": "选用轻便耐摔的30升洁净铝桶来称量并溶解片碱。"
+          },
+          "isViolation": true,
+          "violationExplanation": {
+            "vi": "VI PHẠM TƯƠNG KỴ VẬT LIỆU: Nhôm phản ứng dữ dội với dung dịch NaOH nóng, ăn mòn thủng đáy xô và sinh khí Hydro (H₂) dễ cháy nổ. Bắt buộc dùng thùng nhựa HDPE/PP dày chịu nhiệt hoặc thép không gỉ phù hợp.",
+            "en": "MATERIAL INCOMPATIBILITY VIOLATION: Aluminum reacts violently with hot NaOH solution, eating through the bucket and releasing explosive hydrogen (H₂) gas. Use thick heat-resistant HDPE/PP or compatible stainless steel instead.",
+            "zh": "材质不相容违规：铝与热氢氧化钠溶液剧烈反应，不仅会腐蚀穿孔铝桶，还会产生易燃易爆的氢气 (H₂)。必须改用耐热厚壁HDPE/PP塑料桶或兼容不锈钢容器。"
+          }
+        },
+        {
+          "stepNumber": 3,
+          "text": {
+            "vi": "Đổ trước khoảng 16 L nước lạnh vào thùng pha đặt trong khay hứng tràn.",
+            "en": "Fill the mixing vessel inside a secondary containment tray with ~16 L of cold water first.",
+            "zh": "先向置于防泄漏托盘内的配料桶中加入约16升冷水。"
+          },
+          "isViolation": false
+        },
+        {
+          "stepNumber": 4,
+          "text": {
+            "vi": "Đổ dồn cả bao 4,8 kg xút vảy NaOH vào thùng nước một lúc rồi dùng que khuấy khuấy sau để tiết kiệm thời gian.",
+            "en": "Dump the entire 4.8 kg bag of NaOH flakes into the water all at once, then stir afterward to save time.",
+            "zh": "为节省时间，将4.8公斤整袋片碱一次性全部倒入水中，然后再用搅拌棒搅拌。"
+          },
+          "isViolation": true,
+          "violationExplanation": {
+            "vi": "VI PHẠM TỎA NHIỆT & ĐÓNG CỤC: Đổ dồn lượng lớn xút vảy làm xút vón cục cứng dưới đáy và giải phóng nhiệt hòa tan cục bộ rất lớn, dễ gây sôi phun dung dịch kiềm nóng lên mặt/tay. Phải rắc từng muỗng nhỏ vào nước lạnh trong khi khuấy liên tục.",
+            "en": "EXOTHERMIC & CAKING VIOLATION: Dumping all flakes at once causes hard caustic cake formation and intense localized heat buildup, risking violent boil-over of hot caustic solution. Add flakes in small scoops into cold water while stirring continuously.",
+            "zh": "剧烈放热与结块违规：一次性倾倒大量片碱会在桶底迅速结成硬块并局部剧烈放热，极易引发高温强碱液暴沸喷溅。必须在持续搅拌下分批少量缓慢加入冷水中。"
+          }
+        },
+        {
+          "stepNumber": 5,
+          "text": {
+            "vi": "Sau khi xút tan hoàn toàn và dung dịch nguội về nhiệt độ an toàn, đậy nắp thùng HDPE và dán nhãn đầy đủ.",
+            "en": "Once completely dissolved and cooled to a safe temperature, cap the HDPE container and apply full hazard labeling.",
+            "zh": "待片碱完全溶解且溶液冷却至安全温度后，盖紧HDPE桶盖并粘贴完整安全标签。"
+          },
+          "isViolation": false
+        }
+      ]
+    },
+    {
+      "id": "scen-h2o2-textile-bleaching",
+      "title": {
+        "vi": "Sang chiết H₂O₂ 35% tại phân xưởng tẩy trắng dệt nhuộm",
+        "en": "Repackaging 35% H₂O₂ in a Textile Bleaching Workshop",
+        "zh": "纺织漂白车间35%过氧化氢 (H₂O₂) 分装作业"
+      },
+      "chemicalId": "h2o2",
+      "context": {
+        "vi": "Nhân viên kho chiết 20 L dung dịch H₂O₂ 35% từ bồn IBC 1.000 L sang can nhỏ để cấp cho máy tẩy trắng vải.",
+        "en": "A warehouse operator transfers 20 L of 35% H₂O₂ from a 1,000 L IBC tote into a smaller jerrycan for a fabric bleaching line.",
+        "zh": "仓库管理员需从1,000升IBC吨桶中分装20升35%过氧化氢至小塑料桶，供布料漂白机使用。"
+      },
+      "steps": [
+        {
+          "stepNumber": 1,
+          "text": {
+            "vi": "Kiểm tra khu vực sang chiết sạch sẽ, không dính dầu mỡ, bụi bẩn hay gỉ sắt, có sẵn vòi nước xối rửa lớn.",
+            "en": "Verify the transfer area is spotless—free of oil, organic dust, or rust—with a high-flow water washdown hose ready.",
+            "zh": "确认分装区洁净无油污、有机粉尘及铁锈，并备妥大流量冲洗水管。"
+          },
+          "isViolation": false
+        },
+        {
+          "stepNumber": 2,
+          "text": {
+            "vi": "Mang kính bảo hộ kín mắt, mặt nạ che mặt, găng tay nitrile/butyl và áo choàng chống hóa chất (không mặc đồ vải cotton dễ thấm chất oxy hóa khô cháy).",
+            "en": "Wear splash goggles, face shield, butyl/nitrile gloves, and a chemical-resistant apron (avoiding exposed cotton clothing that ignites if dried with oxidizer).",
+            "zh": "佩戴护目镜、全面罩、丁基/丁腈手套及耐化围裙（避免直接暴露易被强氧化剂干燥后引燃的棉质衣物）。"
+          },
+          "isViolation": false
+        },
+        {
+          "stepNumber": 3,
+          "text": {
+            "vi": "Sau khi chiết xong can HDPE 20 L, vặn thật chặt bằng nắp nhựa đặc (không có lỗ thông hơi) để chống đổ khi vận chuyển.",
+            "en": "After filling the 20 L HDPE jerrycan, seal it tightly with a solid non-vented cap to prevent spills during transport.",
+            "zh": "装满20升HDPE桶后，用无排气孔的实心实盖拧紧密封，以防搬运时洒漏。"
+          },
+          "isViolation": true,
+          "violationExplanation": {
+            "vi": "VI PHẠM NGUY CƠ NỔ ÁP SUẤT: H₂O₂ 35% luôn tự phân hủy chậm sinh khí O₂. Đậy nắp kín không thông hơi sẽ làm áp suất bên trong tăng cao gây phồng vỡ can. Phải sử dụng can chuyên dụng có nắp thông hơi (vented cap) và giữ can luôn đứng thẳng.",
+            "en": "PRESSURE RUPTURE VIOLATION: 35% H₂O₂ continuously decomposes slowly into O₂ gas. A solid non-vented cap traps oxygen until the container swells or bursts. Always use an approved vented cap and keep the container upright.",
+            "zh": "超压爆裂违规：35%过氧化氢会持续缓慢分解释放氧气。使用无透气孔实盖会导致容器内压积聚鼓胀甚至爆裂。必须使用专用透气阀盖并保持容器直立。"
+          }
+        },
+        {
+          "stepNumber": 4,
+          "text": {
+            "vi": "Lượng H₂O₂ dư trong ca đong kim loại được đổ ngược trở lại miệng bồn IBC 1.000 L để tránh lãng phí.",
+            "en": "Pour leftover H₂O₂ from the metal measuring cup back into the top hatch of the 1,000 L IBC tote to avoid waste.",
+            "zh": "为避免浪费，将金属量杯中剩余的过氧化氢倒回1,000升IBC吨桶内。"
+          },
+          "isViolation": true,
+          "violationExplanation": {
+            "vi": "VI PHẠM NHIỄM BẨN CHÉO XÚC TÁC: Tuyệt đối KHÔNG bao giờ đổ hóa chất dư (đặc biệt qua ca kim loại) ngược vào bồn gốc! Vết ion kim loại hoặc tạp chất hữu cơ sẽ xúc tác dây chuyền khiến toàn bộ bồn IBC 1.000 L phân hủy sôi trào tỏa nhiệt dữ dội và nổ vỡ.",
+            "en": "CATALYTIC CONTAMINATION VIOLATION: NEVER return unused H₂O₂—especially from metal scoops—back into the stock IBC! Trace metal ions or dirt trigger runaway catalytic decomposition of the entire 1,000 L IBC, causing boil-over and violent rupture.",
+            "zh": "催化污染严重违规：严禁将多余过氧化氢（尤其是接触过金属容器的液体）倒回原装IBC吨桶！微量金属离子或杂质会引发整个1,000升大桶发生失控催化分解、剧烈放热喷溅乃至爆炸。"
+          }
+        },
+        {
+          "stepNumber": 5,
+          "text": {
+            "vi": "Dán nhãn GHS03 (oxy hóa) + GHS05 (ăn mòn) lên can 20 L và lưu giữ ở nơi mát, tránh nắng trước khi đưa vào sử dụng.",
+            "en": "Affix GHS03 (oxidizer) and GHS05 (corrosive) labels onto the 20 L jerrycan and stage it in a cool, shaded area before use.",
+            "zh": "在20升分装桶上粘贴GHS03（氧化性）及GHS05（腐蚀性）标签，并存放于阴凉避光处待用。"
+          },
+          "isViolation": false
+        }
+      ]
+    },
+    {
+      "id": "scen-naocl-near-acid-pickling",
+      "title": {
+        "vi": "Khử trùng sàn bằng NaOCl (Javel) gần bể tẩy rỉ axit HCl",
+        "en": "Floor Disinfection with NaOCl Bleach Near an Acid Pickling Bath",
+        "zh": "酸洗槽附近使用次氯酸钠（漂白水）清洗地面作业"
+      },
+      "chemicalId": "naocl",
+      "context": {
+        "vi": "Nhân viên vệ sinh dùng dung dịch NaOCl để lau rửa sàn bê tông xung quanh khu vực bể tẩy rỉ thép bằng HCl.",
+        "en": "A sanitation worker uses NaOCl bleach to scrub the concrete floor surrounding an HCl steel-pickling line.",
+        "zh": "保洁人员使用次氯酸钠漂白水清洗盐酸酸洗线周边的混凝土地面。"
+      },
+      "steps": [
+        {
+          "stepNumber": 1,
+          "text": {
+            "vi": "Kiểm tra thông gió khu vực nhà xưởng và mang ủng cao su, găng tay chống hóa chất, kính bảo hộ.",
+            "en": "Check workshop ventilation and wear rubber boots, chemical-resistant gloves, and splash goggles.",
+            "zh": "检查车间通风状况，穿戴橡胶靴、耐化手套及护目镜。"
+          },
+          "isViolation": false
+        },
+        {
+          "stepNumber": 2,
+          "text": {
+            "vi": "Để tẩy sạch vệt gỉ sét nhanh hơn, nhân viên tưới thẳng Javel NaOCl lên vũng nước rửa có lẫn HCl từ bể tẩy rỉ tràn ra.",
+            "en": "To remove rust stains faster, the worker pours NaOCl bleach directly onto puddles containing acidic HCl rinse from the pickling bath.",
+            "zh": "为更快去除锈迹，工人将次氯酸钠漂白水直接浇在含有酸洗槽溢出盐酸的积水地面上。"
+          },
+          "isViolation": true,
+          "violationExplanation": {
+            "vi": "VI PHẠM TẠO KHÍ ĐỘC CLO (Cl₂): NaOCl tiếp xúc với axit HCl phản ứng tức thì giải phóng khí Clo (Cl₂) màu vàng lục cực độc, gây bỏng rát mắt, co thắt phế quản, phù phổi cấp và có thể tử vong. Phải trung hòa hoặc rửa trôi hoàn toàn cặn axit bằng nước sạch trước, tuyệt đối không để NaOCl tiếp xúc axit.",
+            "en": "TOXIC CHLORINE GAS VIOLATION: NaOCl contacting HCl immediately releases toxic yellow-green chlorine (Cl₂) gas, causing severe eye damage, bronchospasm, pulmonary edema, or fatality. Never apply NaOCl onto acidic spills or residues.",
+            "zh": "产生剧毒氯气违规：次氯酸钠与盐酸接触会瞬间释放黄绿色剧毒氯气 (Cl₂)，引起眼部灼伤、支气管痉挛、急性肺水肿甚至死亡。严禁将漂白水接触任何酸性残液。"
+          }
+        },
+        {
+          "stepNumber": 3,
+          "text": {
+            "vi": "Khi thấy mùi hắc nồng bốc lên mạnh, nhân viên tắt quạt hút để tránh thổi mùi ra xưởng bên cạnh rồi cố gắng lau nốt cho xong.",
+            "en": "Upon noticing a sharp pungent odor, the worker turns off the exhaust fan to stop odor from drifting next door and continues scrubbing to finish quickly.",
+            "zh": "闻到强烈刺鼻气味后，工人为防气味飘到隔壁车间而关闭排风机，并试图加快擦完离开。"
+          },
+          "isViolation": true,
+          "violationExplanation": {
+            "vi": "VI PHẠM ỨNG PHÓ SỰ CỐ KHÍ ĐỘC: Tắt quạt hút làm khí Cl₂ (nặng hơn không khí gấp ~2,5 lần) tích tụ đậm đặc ngay vùng thở của người lao động. Phải giữ thông gió tối đa, sơ tán ngay theo hướng ngược chiều gió và kích hoạt quy trình ứng cứu tràn đổ khí độc.",
+            "en": "EMERGENCY RESPONSE VIOLATION: Shutting off exhaust traps Cl₂ gas (~2.5× heavier than air) at breathing height, rapidly escalating acute poisoning. Keep maximum exhaust running, evacuate upwind immediately, and trigger toxic-gas response.",
+            "zh": "毒气应急违规：关闭排风会导致比空气重约2.5倍的氯气在呼吸带迅速高浓度积聚，极大加重急性中毒风险。应保持最大排风，立即逆风撤离并启动毒气应急预案。"
+          }
+        },
+        {
+          "stepNumber": 4,
+          "text": {
+            "vi": "Rửa sạch dụng cụ lau sàn bằng nhiều nước sạch sau ca làm việc và không để xô Javel gần khu vực lưu trữ axit.",
+            "en": "Thoroughly rinse mops and buckets with clean water after work and never store bleach buckets near acid containers.",
+            "zh": "作业后用大量清水彻底冲洗拖把和桶，绝不将漂白水桶存放在酸区附近。"
+          },
+          "isViolation": false
+        },
+        {
+          "stepNumber": 5,
+          "text": {
+            "vi": "Lưu giữ nước Javel trong can có nắp thông hơi ở tủ riêng, cách xa bể axit HCl tối thiểu 3 m với biển cảnh báo tương kỵ rõ ràng.",
+            "en": "Store NaOCl bleach in vented containers inside a separate cabinet at least 3 m away from the HCl pickling area with clear incompatibility signage.",
+            "zh": "将次氯酸钠存放在带透气阀盖的独立储柜中，距盐酸酸洗区至少3米并张贴明确的不相容警示标识。"
+          },
+          "isViolation": false
+        }
+      ]
+    },
+    {
+      "id": "scen-hcl-analytical-lab",
+      "title": {
+        "vi": "Pha dung dịch chuẩn HCl 1 M trong phòng thí nghiệm phân tích",
+        "en": "Preparing 1 M HCl Standard Solution in an Analytical Lab",
+        "zh": "分析实验室配制1 M盐酸 (HCl) 标准溶液"
+      },
+      "chemicalId": "hcl",
+      "context": {
+        "vi": "Kỹ thuật viên QC chuẩn bị 500 mL dung dịch HCl 1 M từ chai HCl 37% loại PA (Analytical Grade).",
+        "en": "A QC analyst prepares 500 mL of 1 M HCl from a bottle of 37% analytical-grade (PA) HCl.",
+        "zh": "质检化验员需用分析纯 (PA) 37%浓盐酸配制500 mL 1 M HCl溶液。"
+      },
+      "steps": [
+        {
+          "stepNumber": 1,
+          "text": {
+            "vi": "Đeo áo blouse phòng thí nghiệm, kính bảo hộ chống bắn hóa chất và găng tay nitrile đúng cỡ.",
+            "en": "Wear a lab coat, chemical splash goggles, and properly fitted nitrile gloves.",
+            "zh": "穿戴实验服、防飞溅护目镜及尺寸合适的丁腈手套。"
+          },
+          "isViolation": false
+        },
+        {
+          "stepNumber": 2,
+          "text": {
+            "vi": "Mở nắp chai HCl 37% ngay trên bàn cân phân tích ngoài phòng chính vì tủ hút đang bận để máy khuấy.",
+            "en": "Open the 37% HCl bottle on the open analytical bench in the main lab because the fume hood is occupied by a stirrer.",
+            "zh": "因通风橱内放着搅拌器，化验员直接在主实验室普通实验台上拧开37%浓盐酸瓶盖。"
+          },
+          "isViolation": true,
+          "violationExplanation": {
+            "vi": "VI PHẠM THÔNG GIÓ HƠI ĐỘC: HCl 37% có áp suất hơi rất cao, giải phóng khói khí HCl ăn mòn mạnh ngay khi mở nắp, gây kích ứng mắt/hô hấp cho cả phòng và ăn mòn thiết bị cân điện tử. Bắt buộc thao tác mở nắp và đong HCl 37% hoàn toàn bên trong tủ hút khí độc.",
+            "en": "VENTILATION VIOLATION: 37% HCl has high vapor pressure and immediately fumes corrosive HCl gas when uncapped, injuring occupants and corroding balances. All uncapping and dispensing of 37% HCl must be done inside a working chemical fume hood.",
+            "zh": "通风防护违规：37%浓盐酸具有极高蒸气压，开盖即释放强腐蚀性白雾（HCl气体），严重刺激全室人员呼吸道并腐蚀精密天平。所有开盖和量取操作必须在有效通风橱内完成。"
+          }
+        },
+        {
+          "stepNumber": 3,
+          "text": {
+            "vi": "Dùng pipet thủy tinh hút bằng miệng (hoặc rót thẳng 41,7 mL HCl đặc vào bình định mức khô) trước khi cho nước.",
+            "en": "Mouth-pipette—or pour 41.7 mL conc. HCl straight into a dry volumetric flask—before adding any water.",
+            "zh": "未先加底水，直接用口吸移液管（或将41.7 mL浓盐酸直接倒入干燥容量瓶中）。"
+          },
+          "isViolation": true,
+          "violationExplanation": {
+            "vi": "VI PHẠM KÉP: Cấm tuyệt đối dùng miệng hút pipet với bất kỳ hóa chất nào (phải dùng quả bóp cao su/pipet filler) vì có thể hít hơi HCl đậm đặc hoặc nuốt axit gây bỏng thực quản. Đồng thời phải cho sẵn nước cất vào bình định mức trước khi thêm axit đặc để tránh tỏa nhiệt cục bộ gây nứt bình thủy tinh.",
+            "en": "DOUBLE VIOLATION: Mouth-pipetting is strictly forbidden (always use a mechanical pipet filler) due to severe inhalation/ingestion burn hazards. Also pre-fill the volumetric flask with DI water before adding acid to prevent localized heat shock to borosilicate glass.",
+            "zh": "双重违规：严禁对任何化学品使用口吸移液（必须使用洗耳球或移液器），以防吸入浓酸雾或误吸灼伤消化道；且容量瓶内必须先加约半瓶去离子水再缓慢加酸，防止局部放热炸裂玻璃瓶。"
+          }
+        },
+        {
+          "stepNumber": 4,
+          "text": {
+            "vi": "Để dung dịch nguội hoàn toàn về 20–25°C rồi mới định mức tới vạch 500 mL bằng nước cất, đậy nút và đảo ngược nhẹ để trộn đều.",
+            "en": "Allow the solution to cool to 20–25°C before adjusting to the 500 mL mark with DI water, stopper, and invert gently to mix.",
+            "zh": "待溶液完全冷却至20–25°C后，再用去离子水定容至500 mL刻度线，盖塞轻柔倒置混匀。"
+          },
+          "isViolation": false
+        },
+        {
+          "stepNumber": 5,
+          "text": {
+            "vi": "Chuyển dung dịch vào chai thủy tinh/HDPE dán nhãn đầy đủ (tên, nồng độ 1 M, ngày pha, người pha, ký hiệu GHS05) và thu gom nước rửa đúng quy định.",
+            "en": "Transfer into a labeled glass/HDPE storage bottle (chemical name, 1 M, date, analyst, GHS05) and route washings to proper lab waste.",
+            "zh": "转移至贴有完整标签（名称、1 M、日期、配制人、GHS05标志）的玻璃/HDPE试剂瓶中，废液按规定回收。"
+          },
+          "isViolation": false
+        }
+      ]
+    },
+    {
+      "id": "scen-toluene-acetone-grounding",
+      "title": {
+        "vi": "Sang chiết Toluene / Acetone từ phuy thép 200 L không tiếp địa",
+        "en": "Transferring Toluene / Acetone from a 200 L Steel Drum Without Grounding",
+        "zh": "未接静电地线从200升铁桶分装甲苯/丙酮作业"
+      },
+      "chemicalId": "toluene",
+      "context": {
+        "vi": "Công nhân xưởng pha sơn sang chiết Toluene và Acetone từ phuy thép 200 L ra xô chứa 20 L để pha loãng sơn công nghiệp.",
+        "en": "A paint-shop operator dispenses Toluene and Acetone from 200 L steel drums into 20 L pails for industrial coating thinning.",
+        "zh": "涂装车间工人从200升铁桶向20升小桶分装甲苯和丙酮，用于稀释工业涂料。"
+      },
+      "steps": [
+        {
+          "stepNumber": 1,
+          "text": {
+            "vi": "Mở thông gió hút thấp tại khu vực chiết rót dung môi (vì hơi Toluene và Acetone đều nặng hơn không khí) và đeo mặt nạ lọc hơi hữu cơ cùng găng tay phù hợp.",
+            "en": "Turn on low-level local exhaust ventilation (as Toluene and Acetone vapors are heavier than air) and wear an organic-vapor respirator and compatible gloves.",
+            "zh": "开启分装区低位局部排风（因甲苯和丙酮蒸汽均比空气重），佩戴防有机蒸汽呼吸器及兼容手套。"
+          },
+          "isViolation": false
+        },
+        {
+          "stepNumber": 2,
+          "text": {
+            "vi": "Không kẹp dây tiếp địa và dây nối đẳng thế giữa phuy 200 L với thùng nhận; đặt xô nhựa thường lên sàn epoxy cách điện rồi mở van xả nhanh.",
+            "en": "Skip grounding and bonding clamps between the 200 L drum and receiving container; place an ordinary plastic bucket on an insulated epoxy floor and open the valve fast.",
+            "zh": "未在200升大桶与接收容器之间夹接静电接地线及等电位跨接线；将普通塑料桶放在绝缘环氧地面上直接快速开阀放料。"
+          },
+          "isViolation": true,
+          "violationExplanation": {
+            "vi": "VI PHẠM NGUY CƠ CHÁY NỔ TĨNH ĐIỆN: Toluene có độ dẫn điện cực thấp; dòng chảy nhanh tạo điện tích tĩnh điện lớn trên phuy/thùng nhựa cách điện, dễ phóng tia lửa điện kích nổ hỗn hợp hơi Toluene/Acetone với không khí (điểm chớp cháy Toluene chỉ 4°C, Acetone −20°C). Bắt buộc kẹp tiếp địa phuy, nối đẳng thế bình nhận kim loại và dùng dụng cụ chống tia lửa.",
+            "en": "STATIC IGNITION VIOLATION: Low-conductivity Toluene flowing rapidly into an ungrounded plastic bucket generates high static charge that can spark and ignite flammable vapor-air mixtures (flash points: Toluene 4°C, Acetone −20°C). Always ground the drum, bond conductive receivers, and use slow flow.",
+            "zh": "静电燃爆严重违规：低电导率甲苯快速流动极易在未接地桶及绝缘塑料桶上积聚高电压静电，产生火花并引燃甲苯（闪点4°C）和丙酮（闪点−20°C）蒸汽引发火灾爆炸。必须实施可靠静电接地、等电位跨接及防爆低速分装。"
+          }
+        },
+        {
+          "stepNumber": 3,
+          "text": {
+            "vi": "Dùng bơm điện gia dụng thường (không đạt chuẩn chống cháy nổ Ex) cắm ngay sát khu vực miệng phuy để bơm cho nhanh.",
+            "en": "Plug in a standard non-explosion-proof (non-Ex) electric utility pump right next to the drum bung to speed up transfer.",
+            "zh": "在桶口旁边直接插用普通非防爆电动泵以加快抽料速度。"
+          },
+          "isViolation": true,
+          "violationExplanation": {
+            "vi": "VI PHẠM THIẾT BỊ ĐIỆN PHÒNG NỔ: Chổi than động cơ điện thường phát sinh tia lửa điện dễ kích nổ đám mây hơi dung môi dễ cháy. Tại khu vực sang chiết Toluene/Acetone bắt buộc dùng bơm tay chống tia lửa hoặc bơm khí nén/thiết bị điện đạt chuẩn chống nổ Ex theo TCVN 5507.",
+            "en": "ELECTRICAL EXPLOSION-PROOF VIOLATION: Brushed non-Ex electric motors emit sparks that readily ignite flammable solvent vapors. Only use non-sparking hand pumps, pneumatic pumps, or certified Ex-rated equipment.",
+            "zh": "电气防爆违规：普通有刷电机产生的电火花极易引爆易燃溶剂蒸汽云。在甲苯/丙酮分装区必须使用防爆气动泵、无火花手动泵或符合Ex防爆认证的设备。"
+          }
+        },
+        {
+          "stepNumber": 4,
+          "text": {
+            "vi": "Đậy kín nút phuy 200 L ngay sau khi chiết xong, lau sạch vết tràn bằng vật liệu thấm hút trơ chống tĩnh điện và đặt bình chữa cháy bột/CO₂ sẵn sàng.",
+            "en": "Re-seal the 200 L drum bungs immediately after transfer, clean drips with anti-static inert absorbents, and keep ABC dry-chemical/CO₂ extinguishers staged.",
+            "zh": "分装完毕立即拧紧200升铁桶塞，用防静电惰性吸液材料清理滴漏，并确保干粉/二氧化碳灭火器处于备用状态。"
+          },
+          "isViolation": false
+        },
+        {
+          "stepNumber": 5,
+          "text": {
+            "vi": "Dán nhãn GHS02 (dễ cháy) + GHS08 lên thùng 20 L đã chiết và đưa phần dung môi chưa dùng ngay vào tủ chống cháy chuẩn FM/NFPA.",
+            "en": "Label the 20 L receiver with GHS02 (flammable) + GHS08 hazard symbols and return unused solvent promptly into an FM/NFPA flammable-liquid cabinet.",
+            "zh": "在20升接收桶上贴好GHS02（易燃）及GHS08警示标签，并将未用完溶剂及时放回FM/NFPA防爆安全柜。"
+          },
+          "isViolation": false
+        }
+      ]
+    },
+    {
+      "id": "scen-kmno4-spill-sawdust",
+      "title": {
+        "vi": "Thu gom sự cố đổ tràn tinh thể KMnO₄ bằng mùn cưa và giẻ lau",
+        "en": "Cleaning Spilled KMnO₄ Crystals with Sawdust and Cotton Rags",
+        "zh": "误用锯末与抹布清理泄漏高锰酸钾 (KMnO₄) 晶体"
+      },
+      "chemicalId": "kmno4",
+      "context": {
+        "vi": "Bao chứa 5 kg tinh thể KMnO₄ bị rách làm vương vãi khoảng 500 g thuốc tím xuống sàn kho hóa chất.",
+        "en": "A 5 kg bag of KMnO₄ crystals tears open, spilling roughly 500 g of solid potassium permanganate onto the chemical warehouse floor.",
+        "zh": "一袋5公斤装高锰酸钾晶体包装袋破裂，约500克固体晶体撒落在化学品仓库地面上。"
+      },
+      "steps": [
+        {
+          "stepNumber": 1,
+          "text": {
+            "vi": "Phong tỏa khu vực tràn đổ, mang kính bảo hộ, khẩu trang lọc bụi P2/N95 và găng tay nitrile.",
+            "en": "Cordon off the spill area and put on safety goggles, P2/N95 particulate respirator, and nitrile gloves.",
+            "zh": "隔离泄漏区域，佩戴护目镜、P2/N95防尘口罩及丁腈手套。"
+          },
+          "isViolation": false
+        },
+        {
+          "stepNumber": 2,
+          "text": {
+            "vi": "Rắc mùn cưa khô lên vũng tinh thể KMnO₄, quét gom cùng giẻ vải dính dầu máy rồi bỏ vào thùng rác sinh hoạt dễ cháy.",
+            "en": "Sprinkle dry sawdust over the spilled KMnO₄ crystals, sweep up with oily cotton rags, and dump the mixture into a general combustible trash bin.",
+            "zh": "向高锰酸钾晶体上撒干锯末，用沾有油污的棉布一并清扫后丢入普通可燃垃圾桶。"
+          },
+          "isViolation": true,
+          "violationExplanation": {
+            "vi": "VI PHẠM CHÁY NỔ NGHIÊM TRỌNG: KMnO₄ là chất oxy hóa rất mạnh (GHS03). Hỗn hợp KMnO₄ với mùn cưa, gỗ, giấy hoặc giẻ dính dầu có thể tự phát nhiệt bùng cháy dữ dội hoặc nổ khi có ma sát/ẩm nhẹ. Phải quét thu gom khô nhẹ nhàng bằng chổi nhựa sạch và xẻng nhựa không phát tia lửa vào thùng chứa trơ riêng biệt.",
+            "en": "SEVERE FIRE/EXPLOSION VIOLATION: KMnO₄ is a powerful oxidizer (GHS03). Mixing KMnO₄ with combustible organics like sawdust or oily rags creates a self-heating, shock/friction-sensitive incendiary mixture that can spontaneously ignite in the trash bin. Sweep gently with clean plastic tools into a dedicated inert container.",
+            "zh": "严重燃爆违规：高锰酸钾是强氧化剂（GHS03），与锯末、纸屑或含油抹布混合极易因摩擦或微潮发生剧烈放热自燃甚至爆燃。必须使用洁净无火花塑料铲轻柔干扫收集至专用惰性容器。"
+          }
+        },
+        {
+          "stepNumber": 3,
+          "text": {
+            "vi": "Dùng giẻ sạch thấm ít dung môi hữu cơ (cồn/acetone) lau sạch lớp bụi tím còn bám trên sàn cho nhanh khô.",
+            "en": "Wipe remaining purple dust off the floor using a rag soaked in ethanol/acetone so it dries quickly.",
+            "zh": "用蘸有乙醇或丙酮的抹布擦拭地面残留的紫色粉末以求快速干燥。"
+          },
+          "isViolation": true,
+          "violationExplanation": {
+            "vi": "VI PHẠM TƯƠNG KỴ OXY HÓA – DUNG MÔI: Không bao giờ dùng cồn, acetone hay dung môi hữu cơ lau KMnO₄ vì phản ứng oxy hóa tỏa nhiệt có thể làm bùng lửa ngay trên tay! Chỉ lau ẩm bằng nước sạch (hoặc xử lý khử theo quy trình EHS an toàn được phê duyệt) sau khi đã thu gom hết tinh thể khô.",
+            "en": "OXIDIZER–SOLVENT INCOMPATIBILITY: Never use alcohols, acetone, or organic solvents to wipe KMnO₄—exothermic oxidation can ignite the rag immediately! After dry sweeping, wet-wipe only with clean water or an approved EHS neutralizing procedure.",
+            "zh": "氧化剂与溶剂不相容违规：严禁用酒精、丙酮等有机溶剂擦拭高锰酸钾，剧烈放热氧化反应可瞬间引燃抹布！干扫清除晶体后，仅可用清水（或经批准的安全还原程序）湿擦清理。"
+          }
+        },
+        {
+          "stepNumber": 4,
+          "text": {
+            "vi": "Đóng kín thùng thu gom KMnO₄ phế thải, dán nhãn chất thải nguy hại chất oxy hóa và bàn giao đơn vị có chức năng xử lý.",
+            "en": "Seal the recovered KMnO₄ waste in a dedicated labeled oxidizer hazardous-waste container for licensed disposal.",
+            "zh": "将回收的高锰酸钾废物密封于带氧化性危险废物标签的专用容器内，交由有资质单位处置。"
+          },
+          "isViolation": false
+        },
+        {
+          "stepNumber": 5,
+          "text": {
+            "vi": "Kiểm tra lại toàn bộ bao bì KMnO₄ còn lại, đặt trong thùng/khay phụ nhựa sạch tránh xa mùn cưa, pallet gỗ và dung môi, sau đó ghi nhận báo cáo sự cố EHS.",
+            "en": "Inspect remaining KMnO₄ bags, place them in clean inert plastic secondary containment away from wood pallets and solvents, and log the EHS incident report.",
+            "zh": "检查其余高锰酸钾包装袋完好性，置于洁净惰性塑料防漏托盘中，远离木托盘和溶剂，并填写EHS异常报告。"
+          },
+          "isViolation": false
+        }
+      ]
+    },
+    {
+      "id": "scen-phenol-skin-exposure",
+      "title": {
+        "vi": "Sự cố bắn Phenol đậm đặc lên da tay và cổ tay",
+        "en": "Handling Concentrated Phenol Splash on Forearm and Hand",
+        "zh": "浓苯酚 (Phenol) 飞溅至手部及前臂皮肤的应急处置"
+      },
+      "chemicalId": "phenol",
+      "context": {
+        "vi": "Trong phòng kiểm nghiệm dược – hóa chất, một kỹ thuật viên bị bắn khoảng 15 mL dung dịch Phenol đậm đặc lên cẳng tay khi sang chiết.",
+        "en": "In a chemical QC lab, an analyst splashes ~15 mL of concentrated Phenol solution onto their forearm during transfer.",
+        "zh": "在化学质检实验室中，一名化验员分装时不慎将约15 mL浓苯酚溶液溅到前臂上。"
+      },
+      "steps": [
+        {
+          "stepNumber": 1,
+          "text": {
+            "vi": "Trước khi thao tác, kỹ thuật viên chỉ đeo găng tay y tế latex mỏng thay vì găng tay butyl/neoprene chuyên dụng và không dùng tấm chắn mặt.",
+            "en": "Before handling, the analyst wore only thin disposable latex exam gloves instead of butyl/neoprene gloves and skipped a face shield.",
+            "zh": "作业前化验员仅佩戴了薄型乳胶检查手套，未佩戴丁基/氯丁橡胶耐化手套及防护面罩。"
+          },
+          "isViolation": true,
+          "violationExplanation": {
+            "vi": "VI PHẠM TRANG BỊ BẢO HỘ (PPE): Phenol thấm xuyên qua găng latex mỏng chỉ trong vài giây và gây bỏng hóa chất kèm nhiễm độc toàn thân (tổn thương thần kinh, thận, tim mạch). Phải dùng găng tay butyl hoặc neoprene dày kèm kính kín/mặt nạ che mặt trong tủ hút.",
+            "en": "PPE VIOLATION: Phenol permeates thin latex gloves within seconds and causes deep chemical burns plus lethal systemic toxicity (CNS, renal, cardiac). Thick butyl or neoprene gloves plus splash goggles/face shield inside a fume hood are mandatory.",
+            "zh": "个人防护违规：苯酚可在数秒内穿透薄乳胶手套，造成严重化学灼伤及致命的全身吸收中毒（损伤中枢神经、肾脏和心脏）。必须在通风橱内佩戴厚丁基或氯丁橡胶手套并配合护目镜/面罩。"
+          }
+        },
+        {
+          "stepNumber": 2,
+          "text": {
+            "vi": "Ngay khi bị bắn lên da, đồng nghiệp hỗ trợ kích hoạt báo động khẩn cấp và đưa nạn nhân tới trạm vòi tắm khẩn cấp.",
+            "en": "Immediately upon skin contact, a colleague triggers the lab emergency alert and escorts the victim to the safety shower station.",
+            "zh": "皮肤溅触后，同事立即触发实验室紧急警报并将伤员带至紧急冲淋站。"
+          },
+          "isViolation": false
+        },
+        {
+          "stepNumber": 3,
+          "text": {
+            "vi": "Đồng nghiệp lấy khăn giấy thấm ít nước (hoặc bông thấm cồn Ethanol) lau nhẹ qua lại vùng da dính Phenol để tránh lãng phí nước.",
+            "en": "A colleague uses a lightly dampened paper towel (or ethanol-soaked swab) to wipe back and forth across the Phenol-contaminated skin to save water.",
+            "zh": "同事用微湿纸巾（或蘸酒精棉球）在沾染苯酚的皮肤上来回擦拭。"
+          },
+          "isViolation": true,
+          "violationExplanation": {
+            "vi": "VI PHẠM SƠ CỨU NGHIÊM TRỌNG: Lau bằng ít nước hoặc cồn Ethanol làm Phenol loang rộng ra vùng da lành và hòa tan thấm qua da vào máu nhanh hơn gấp bội! Theo NIOSH/ICSC, phải cởi bỏ ngay quần áo nhiễm hóa chất dưới vòi tắm khẩn cấp LƯU LƯỢNG LỚN liên tục ≥ 15–30 phút, hoặc lau gột liên tục bằng PEG-300/400 (Polyethylene Glycol) nếu có sẵn tại tủ sơ cứu rồi xối nước nhiều.",
+            "en": "CRITICAL FIRST-AID VIOLATION: Wiping with small amounts of water or ethanol spreads Phenol and dramatically accelerates dermal absorption into the bloodstream! Per NIOSH/ICSC, immediately remove contaminated clothing under a HIGH-FLOW emergency shower for ≥ 15–30 min, or swab copiously with PEG-300/400 if immediately on hand followed by copious water irrigation.",
+            "zh": "严重急救违规：用少量水或乙醇擦拭会使苯酚扩散并成倍加速经皮吸收进入血液循环！依据NIOSH/ICSC规范，必须在脱去污染衣物的同时立即用大流量冲淋器持续冲洗15–30分钟，或若急救箱备有聚乙二醇 (PEG-300/400) 则立即反复拭洗并随即大量水冲。"
+          }
+        },
+        {
+          "stepNumber": 4,
+          "text": {
+            "vi": "Chú ý: Phenol có tác dụng gây tê cục bộ nên nạn nhân có thể không thấy đau rát ngay lập tức; bắt buộc đưa đi cấp cứu y tế kèm theo bản SDS của Phenol dù vết thương trông nhẹ.",
+            "en": "Note: Because Phenol causes local anesthesia, pain may be masked initially; immediately transport the victim for medical evaluation along with the Phenol SDS even if the burn looks mild.",
+            "zh": "注意：苯酚具有局部麻醉作用，伤员初期可能无明显剧痛；即便皮肤看似轻微，也必须携苯酚SDS立即送医观察救治。"
+          },
+          "isViolation": false
+        },
+        {
+          "stepNumber": 5,
+          "text": {
+            "vi": "Thu gom quần áo, găng tay nhiễm Phenol vào túi chất thải nguy hại kín để tránh phơi nhiễm thứ cấp cho nhân viên y tế và vệ sinh.",
+            "en": "Seal contaminated clothing and gloves in a labeled hazardous-waste bag to prevent secondary Phenol exposure to medical and cleaning staff.",
+            "zh": "将沾染苯酚的衣物和手套密封于危废袋中，防止对医护及保洁人员造成二次接触伤害。"
+          },
+          "isViolation": false
+        }
+      ]
+    }
+  ]
+}

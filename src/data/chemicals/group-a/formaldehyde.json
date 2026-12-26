@@ -1,0 +1,621 @@
+{
+  "id": "formaldehyde",
+  "group": "A",
+  "dataCompleteness": "scaffold",
+  "category": "disinfectant_aldehyde",
+  "aqueousDilutionSupported": true,
+  "aqueousDilutionNote": {
+    "vi": "Dung dịch formalin thương mại 37% kl/kl (thường ổn định bằng 10–15% methanol) hòa tan hoàn toàn với nước để pha các nồng độ thấp hơn (4%, 10%, 20%). Lưu ý: sau khi pha loãng, hàm lượng methanol chất ổn định giảm nên cần bảo quản trên 15°C để tránh kết tủa paraformaldehyd.",
+    "en": "Commercial 37% w/w formalin (typically stabilized with 10–15% methanol) is completely miscible with water for preparing working dilutions (4%, 10%, 20%). Because dilution lowers methanol stabilizer concentration, store diluted stocks above 15°C to prevent paraformaldehyde precipitation.",
+    "zh": "商品37% w/w福尔马林（通常含10–15%甲醇稳定剂）可与水任意比例混溶配制4%、10%、20%等稀溶液。稀释后甲醇稳定剂浓度降低，溶液仍需保持在15°C以上储存以防多聚甲醛析出。"
+  },
+  "identity": {
+    "name": {
+      "vi": "Formaldehyde (Dung dịch Formalin / Formol)",
+      "en": "Formaldehyde Solution (Formalin / Formol)",
+      "zh": "甲醛溶液 (福尔马林)"
+    },
+    "chineseGb": {
+      "hanzi": "甲醛溶液",
+      "pinyin": "jiǎquán róngyè",
+      "gbStandardRef": "GB/T 9009-2011; GB 12268-2012"
+    },
+    "iupacName": "methanal",
+    "tradeNames": {
+      "vi": ["Formalin", "Formol", "Dung dịch Formaldehyde 37%", "Fomon"],
+      "en": ["Formalin", "Formol", "Formaldehyde 37% solution", "Methanal solution"],
+      "zh": ["福尔马林", "甲醛溶液", "蚁醛溶液"]
+    },
+    "formula": "CH2O",
+    "formulaDisplay": "HCHO (CH₂O)",
+    "smiles": "C=O",
+    "pubchemCid": 712,
+    "cas": "50-00-0",
+    "hsCode": "2912.11.00",
+    "unNumber": "UN 1198 (chứa methanol dễ cháy) / UN 2209 (≥25% không dễ cháy)",
+    "ghs": {
+      "signalWord": "danger",
+      "pictograms": ["GHS05", "GHS06", "GHS08"],
+      "hStatements": [
+        {
+          "code": "H301",
+          "text": {
+            "vi": "Ngộ độc nếu nuốt phải.",
+            "en": "Toxic if swallowed.",
+            "zh": "吞咽会中毒。"
+          }
+        },
+        {
+          "code": "H311",
+          "text": {
+            "vi": "Ngộ độc khi tiếp xúc với da.",
+            "en": "Toxic in contact with skin.",
+            "zh": "皮肤接触会中毒。"
+          }
+        },
+        {
+          "code": "H331",
+          "text": {
+            "vi": "Ngộ độc nếu hít phải.",
+            "en": "Toxic if inhaled.",
+            "zh": "吸入会中毒。"
+          }
+        },
+        {
+          "code": "H314",
+          "text": {
+            "vi": "Gây bỏng da nghiêm trọng và tổn thương mắt nặng.",
+            "en": "Causes severe skin burns and eye damage.",
+            "zh": "造成严重皮肤灼伤和眼损伤。"
+          }
+        },
+        {
+          "code": "H317",
+          "text": {
+            "vi": "Có thể gây phản ứng dị ứng da.",
+            "en": "May cause an allergic skin reaction.",
+            "zh": "可能导致皮肤过敏反应。"
+          }
+        },
+        {
+          "code": "H341",
+          "text": {
+            "vi": "Nghi ngờ gây khuyết tật di truyền.",
+            "en": "Suspected of causing genetic defects.",
+            "zh": "怀疑可导致遗传性缺陷。"
+          }
+        },
+        {
+          "code": "H350",
+          "text": {
+            "vi": "Có thể gây ung thư (chất gây ung thư nhóm 1B / IARC Nhóm 1).",
+            "en": "May cause cancer (GHS Carcinogen Category 1B / IARC Group 1).",
+            "zh": "可能致癌（GHS致癌物1B类 / IARC 1类致癌物）。"
+          }
+        },
+        {
+          "code": "H370",
+          "text": {
+            "vi": "Gây tổn thương cơ quan (thần kinh thị giác/hệ thần kinh trung ương do có methanol ổn định trong formalin 37%).",
+            "en": "Causes damage to organs (due to methanol stabilizer present in commercial 37% formalin).",
+            "zh": "对器官造成损害（因商品37%福尔马林中含甲醇稳定剂）。"
+          }
+        }
+      ],
+      "pStatements": [
+        {
+          "code": "P201",
+          "text": {
+            "vi": "Đọc hướng dẫn an toàn chuyên biệt trước khi sử dụng.",
+            "en": "Obtain special instructions before use.",
+            "zh": "使用前取得专用说明。"
+          }
+        },
+        {
+          "code": "P260",
+          "text": {
+            "vi": "Không hít hơi/sương.",
+            "en": "Do not breathe vapours/spray.",
+            "zh": "不要吸入蒸气/喷雾。"
+          }
+        },
+        {
+          "code": "P280",
+          "text": {
+            "vi": "Đeo găng tay bảo hộ, quần áo bảo hộ, kính và tấm che mặt.",
+            "en": "Wear protective gloves/protective clothing/eye protection/face protection.",
+            "zh": "穿戴防护手套/防护服/防护眼镜/防护面罩。"
+          }
+        },
+        {
+          "code": "P304+P340",
+          "text": {
+            "vi": "NẾU HÍT PHẢI: Đưa nạn nhân ra nơi không khí trong lành và giữ ở tư thế dễ thở.",
+            "en": "IF INHALED: Remove person to fresh air and keep comfortable for breathing.",
+            "zh": "如误吸入：将患者转移到空气新鲜处，保持呼吸舒适的体位。"
+          }
+        },
+        {
+          "code": "P305+P351+P338",
+          "text": {
+            "vi": "NẾU VÀO MẮT: Rửa cẩn thận bằng nước trong vài phút. Tháo kính áp tròng nếu có và tiếp tục rửa.",
+            "en": "IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses, if present and easy to do. Continue rinsing.",
+            "zh": "如进入眼睛：用水小心冲洗几分钟。如戴隐形眼镜且可方便地取出，取出隐形眼镜。继续冲洗。"
+          }
+        },
+        {
+          "code": "P308+P311",
+          "text": {
+            "vi": "NẾU PHƠI NHIỄM hoặc lo ngại: Gọi trung tâm chống độc hoặc bác sĩ.",
+            "en": "IF exposed or concerned: Call a POISON CENTER/doctor.",
+            "zh": "如接触到或有疑虑：呼叫解毒中心或医生。"
+          }
+        }
+      ]
+    }
+  },
+  "structure": {
+    "svg2dPath": "structures/2d/formaldehyde.svg",
+    "sdf3dPath": "structures/3d/formaldehyde.sdf",
+    "bondType": {
+      "vi": "Nhóm cacbonyl phân cực (C=O) liên kết với hai nguyên tử hydro; trong nước tồn tại chủ yếu ở dạng hydrat methanediol HOCH₂OH",
+      "en": "Polar covalent carbonyl double bond (C=O) with two C–H bonds; predominantly hydrated as methanediol (HOCH₂OH) in water",
+      "zh": "极性共价羰基（C=O）连接两个氢原子；在水溶液中主要以水合亚甲基二醇（HOCH₂OH）形式存在"
+    },
+    "molecularGeometry": {
+      "vi": "Phẳng tam giác quanh nguyên tử cacbon (~120° ở trạng thái phân tử HCHO)",
+      "en": "Trigonal planar around carbon (~120° in monomeric HCHO)",
+      "zh": "单分子HCHO以碳原子为中心呈平面三角形（键角约120°）"
+    },
+    "polarity": {
+      "vi": "Phân tử phân cực mạnh (momen lưỡng cực ~2,33 D ở pha khí)",
+      "en": "Strongly polar molecule (gas-phase dipole moment ~2.33 D)",
+      "zh": "强极性分子（气相偶极矩约2.33 D）"
+    }
+  },
+  "properties": {
+    "molarMass": 30.03,
+    "appearance": {
+      "vi": "Chất lỏng trong suốt không màu, mùi hắc cay nồng rất đặc trưng (đục trắng nếu bị trùng hợp thành paraformaldehyd)",
+      "en": "Clear colorless liquid with a sharp, pungent irritating odor (turns cloudy white if polymerized)",
+      "zh": "无色透明液体，具有强烈刺鼻气味（发生聚合时出现白色浑浊或沉淀）"
+    },
+    "density": {
+      "vi": "1,083 g/mL ở 20°C (dung dịch 37% kl/kl ổn định bằng 10–15% methanol; ~1,11 g/mL nếu ít methanol)",
+      "en": "1.083 g/mL at 20°C (37% w/w stabilized with 10–15% methanol; ~1.11 g/mL for low-methanol grades)",
+      "zh": "1.083 g/mL (20°C，含10–15%甲醇的37%水溶液；低甲醇型约1.11 g/mL)"
+    },
+    "meltingPoint": {
+      "vi": "-15 °C (dung dịch formalin 37%); -92 °C (khí tinh khiết)",
+      "en": "-15 °C (37% formalin solution); -92 °C (pure gas)",
+      "zh": "-15 °C（37%福尔马林溶液）；-92 °C（纯气体）"
+    },
+    "boilingPoint": {
+      "vi": "96–98 °C (formalin 37% chứa methanol); -19 °C (khí nguyên chất)",
+      "en": "96–98 °C (37% formalin with methanol); -19 °C (pure gas)",
+      "zh": "96–98 °C（含甲醇的37%溶液）；-19 °C（纯气体）"
+    },
+    "solubilityInWater": {
+      "vi": "Hòa tan hoàn toàn trong nước ở dạng dung dịch formalin thương mại (lên tới ~40–55% kl/kl dưới dạng oligome hydrat)",
+      "en": "Completely miscible with water as commercial formalin solutions (up to ~40–55% w/w as hydrated oligomers)",
+      "zh": "在水中以水合寡聚物形式完全混溶（商品浓度最高约40–55% w/w）"
+    },
+    "ph": {
+      "vi": "2,8 – 4,0 (hơi axit nhẹ do lẫn vết axit fomic tạo thành khi oxy hóa)",
+      "en": "2.8 – 4.0 (slightly acidic due to trace formic acid)",
+      "zh": "2.8 – 4.0（因含微量甲酸呈弱酸性）"
+    },
+    "vaporPressure": {
+      "vi": "~1,7 – 3,5 kPa ở 20°C (tùy hàm lượng methanol trong dung dịch 37% — cần kiểm tra theo SDS của nhà cung cấp)",
+      "en": "~1.7 – 3.5 kPa at 20°C (varies with methanol stabilizer content — verify per supplier SDS)",
+      "zh": "20°C下约1.7–3.5 kPa（随甲醇稳定剂含量而异，请以供应商SDS为准）"
+    },
+    "flashPoint": {
+      "vi": "~50–60 °C (dung dịch 37% chứa 10–15% methanol) đến ~85 °C (ít methanol) — cần kiểm tra theo SDS của nhà cung cấp",
+      "en": "~50–60 °C (37% with 10–15% methanol) to ~85 °C (low-methanol) — verify per supplier SDS",
+      "zh": "约50–60 °C（含10–15%甲醇）至约85 °C（低甲醇型），请以供应商SDS为准"
+    },
+    "explosiveLimits": {
+      "vi": "7,0% – 73,0% (theo thể tích hơi formaldehyd trong không khí)",
+      "en": "7.0% – 73.0% (v/v formaldehyde gas in air)",
+      "zh": "7.0% – 73.0%（空气中甲醛气体体积分数）"
+    }
+  },
+  "commercialGrades": {
+    "commonConcentrations": [
+      {
+        "label": {
+          "vi": "Formalin thương mại 37% kl/kl (ổn định 10–15% methanol)",
+          "en": "Commercial Formalin 37% w/w (10–15% methanol stabilized)",
+          "zh": "商品福尔马林 37% w/w（含10–15%甲醇稳定剂）"
+        },
+        "massPercent": 37,
+        "molarityApprox": 13.34,
+        "densityAt20C": 1.083
+      },
+      {
+        "label": {
+          "vi": "Dung dịch làm việc 10% kl/kl",
+          "en": "10% w/w Working Solution",
+          "zh": "10% 甲醛工作液"
+        },
+        "massPercent": 10,
+        "molarityApprox": 3.42,
+        "densityAt20C": 1.028
+      },
+      {
+        "label": {
+          "vi": "Dung dịch cố định/khử trùng 4% kl/kl",
+          "en": "4% w/w Fixative / Disinfectant Solution",
+          "zh": "4% 甲醛固定/消毒液"
+        },
+        "massPercent": 4,
+        "molarityApprox": 1.35,
+        "densityAt20C": 1.01
+      }
+    ],
+    "purityGrades": [
+      {
+        "grade": "Industrial 37% (10–15% Methanol)",
+        "description": {
+          "vi": "Ổn định chống trùng hợp bằng methanol, dùng cho sản xuất nhựa keo dán gỗ và công nghiệp (GB/T 9009).",
+          "en": "Methanol-stabilized industrial grade for wood-adhesive resins and chemical processing (GB/T 9009).",
+          "zh": "甲醇稳定工业级，用于木材胶粘剂树脂及化工合成（GB/T 9009）。"
+        }
+      },
+      {
+        "grade": "Reagent / Histology Grade 37%",
+        "description": {
+          "vi": "Độ tinh khiết cao hơn cho phòng thí nghiệm, chuẩn bị dung dịch đệm trung tính 10% formalin (tương đương ~4% HCHO).",
+          "en": "Higher-purity reagent grade for laboratory analysis and 10% neutral buffered formalin (~4% HCHO).",
+          "zh": "分析试剂级，用于实验室检测及配制10%中性福尔马林固定液（含约4%甲醛）。"
+        }
+      }
+    ],
+    "standards": ["GB/T 9009", "GB 12268", "TCVN 10542"],
+    "conversionTable": [
+      { "massPercent": 4, "densityGPerMl": 1.01, "gPerL": 40.4, "molPerL": 1.35 },
+      { "massPercent": 10, "densityGPerMl": 1.028, "gPerL": 102.8, "molPerL": 3.42 },
+      { "massPercent": 20, "densityGPerMl": 1.055, "gPerL": 211.0, "molPerL": 7.03 },
+      { "massPercent": 37, "densityGPerMl": 1.083, "gPerL": 400.71, "molPerL": 13.34 }
+    ]
+  },
+  "dilutionParams": {
+    "maxCommercialMassPercent": 37,
+    "maxCommercialMolarity": 13.34,
+    "molarHeatOfDilutionKjPerMol": 5.0,
+    "additionOrder": "solute_to_water",
+    "additionOrderRule": {
+      "vi": "Rót từ từ dung dịch formalin 37% vào nước trong tủ hút bật sẵn để tránh phát tán hơi độc gây ung thư.",
+      "en": "Add 37% formalin slowly to water inside an active fume hood to prevent release of carcinogenic vapor.",
+      "zh": "在运行中的通风橱内将37%福尔马林缓慢加入水中，防止致癌性甲醛蒸气逸散。"
+    },
+    "recommendedContainers": {
+      "vi": "Thùng nhựa HDPE, thùng phuy lót nhựa, thép không gỉ 304/316 hoặc thủy tinh borosilicat đậy kín.",
+      "en": "HDPE containers, lined drums, 304/316 stainless steel, or tightly sealed borosilicate glass.",
+      "zh": "高密度聚乙烯（HDPE）桶、内衬桶、304/316不锈钢或密封硼硅酸盐玻璃瓶。"
+    },
+    "incompatibleContainers": {
+      "vi": "Thép cacbon trần (dễ ăn mòn do vết axit fomic làm đổi màu vàng), đồng và kẽm.",
+      "en": "Unlined carbon steel (corroded by trace formic acid causing yellowing), copper, and zinc.",
+      "zh": "无内衬碳钢（易被微量甲酸腐蚀变黄）、铜及锌容器。"
+    },
+    "requiresFumeHood": true,
+    "requiresIceBathThresholdDeltaT": 15,
+    "requiredPpeIds": ["goggles", "faceshield", "gloves_butyl", "labcoat", "respirator", "fumehood"]
+  },
+  "industrialProduction": {
+    "processName": {
+      "vi": "Oxy hóa xúc tác / khử hydro oxy hóa methanol",
+      "en": "Catalytic Oxidation / Oxidative Dehydrogenation of Methanol",
+      "zh": "甲醇催化氧化（氧化脱氢）工艺"
+    },
+    "feedstocks": {
+      "vi": "Methanol (CH₃OH), không khí (O₂) và nước hấp thụ",
+      "en": "Methanol (CH₃OH), air (O₂), and absorption water",
+      "zh": "甲醇（CH₃OH）、空气（O₂）及吸收水"
+    },
+    "overallEquation": "2 CH₃OH + O₂ → 2 HCHO + 2 H₂O",
+    "blockDiagramSteps": [
+      {
+        "stepTitle": {
+          "vi": "1. Hóa hơi và phối trộn nguyên liệu",
+          "en": "1. Feed Vaporization & Conditioning",
+          "zh": "1. 原料气化与混合"
+        },
+        "description": {
+          "vi": "Hóa hơi methanol và cấp không khí sạch vào dòng nguyên liệu công nghiệp.",
+          "en": "Vaporizing methanol and feeding filtered process air to the reaction train.",
+          "zh": "将甲醇气化并与净化空气混合送入反应工段。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "2. Oxy hóa xúc tác công nghiệp",
+          "en": "2. Industrial Catalytic Oxidation",
+          "zh": "2. 催化氧化反应"
+        },
+        "description": {
+          "vi": "Chuyển hóa hơi methanol thành khí formaldehyd trên hệ thống phản ứng xúc tác chuyên dụng.",
+          "en": "Converting methanol vapor into formaldehyde gas in a catalytic reactor.",
+          "zh": "在工业催化反应器中将甲醇蒸气氧化转化为甲醛气体。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "3. Tháp hấp thụ tạo dung dịch nước",
+          "en": "3. Aqueous Absorption Column",
+          "zh": "3. 水吸收成液"
+        },
+        "description": {
+          "vi": "Hấp thụ khí formaldehyd bằng nước để thu được dung dịch formalin.",
+          "en": "Absorbing formaldehyde gas into water to form aqueous formalin solution.",
+          "zh": "用工艺水吸收甲醛气体得到甲醛水溶液。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "4. Ổn định nồng độ thương phẩm",
+          "en": "4. Product Stabilization",
+          "zh": "4. 成品稳定化处理"
+        },
+        "description": {
+          "vi": "Điều chỉnh nồng độ 37% và bổ sung chất ổn định methanol chống trùng hợp khi vận chuyển.",
+          "en": "Adjusting to 37% commercial concentration and stabilizing with methanol against polymerization.",
+          "zh": "调节至37%商品浓度并保留/补加甲醇稳定剂以防止储运聚合。"
+        }
+      }
+    ],
+    "economicSignificance": {
+      "vi": "Nguyên liệu thiết yếu để sản xuất nhựa keo dán gỗ (UF, PF, MF), vật liệu xây dựng và hóa chất công nghiệp.",
+      "en": "Essential building block for wood-adhesive resins (UF, PF, MF), engineered wood panels, and industrial chemicals.",
+      "zh": "生产木材胶粘剂树脂（脲醛、酚醛、三聚氰胺甲醛树脂）及化工中间体的基础原料。"
+    }
+  },
+  "applications": {
+    "byIndustry": [
+      {
+        "industry": {
+          "vi": "Sản xuất nhựa keo dán gỗ công nghiệp (UF, PF, MF)",
+          "en": "Wood Adhesive Resin Manufacturing (UF, PF, MF)",
+          "zh": "木材胶粘剂树脂制造（UF/PF/MF）"
+        },
+        "role": {
+          "vi": "Tác nhân tạo mạng polyme cho keo dán ván ép, MDF, ván dăm và đồ gỗ xuất khẩu.",
+          "en": "Cross-linking monomer for plywood, MDF, particleboard, and furniture adhesives.",
+          "zh": "用于胶合板、中密度纤维板和刨花板树脂胶粘剂的缩聚单体。"
+        }
+      },
+      {
+        "industry": {
+          "vi": "Dệt nhuộm & phòng thí nghiệm y sinh",
+          "en": "Textiles & Biomedical/Histology Labs",
+          "zh": "纺织印染与生物医学实验室"
+        },
+        "role": {
+          "vi": "Chất hoàn tất chống nhăn vải (đang được kiểm soát dư lượng chặt chẽ) và dung dịch cố định mẫu mô 10% formalin.",
+          "en": "Resin finishing agent (strictly residue-controlled) and 10% formalin tissue fixative.",
+          "zh": "织物抗皱整理剂（残留受严格管控）及10%福尔马林组织固定液。"
+        }
+      }
+    ],
+    "vietnamAndDongNaiContext": {
+      "vi": "Có nhu cầu lớn tại ngành chế biến gỗ và sản xuất keo dán gỗ xuất khẩu tại Đồng Nai (Tam Phước, Hố Nai, Trảng Bom, Long Thành, Nhơn Trạch), đòi hỏi kiểm soát nghiêm ngặt phát thải hơi formaldehyd theo quy chuẩn an toàn.",
+      "en": "High industrial demand in Dong Nai's wood processing, plywood, and furniture resin plants (Tam Phuoc, Ho Nai, Trang Bom, Long Thanh, Nhon Trach), requiring strict workplace vapor controls.",
+      "zh": "在同奈省（三福、胡奈、壮奔、隆城、仁泽）的木材加工及人造板胶粘剂产业中需求量较大，需严格管控车间甲醛挥发。"
+    }
+  },
+  "degradationAndStorage": {
+    "mechanism": {
+      "vi": "Ở nhiệt độ thấp (<15°C) hoặc khi bay hơi mất chất ổn định methanol, formaldehyd bị trùng hợp tạo kết tủa rắn màu trắng paraformaldehyd; oxy hóa chậm tạo axit fomic làm giảm pH.",
+      "en": "At low temperatures (<15°C) or upon methanol stabilizer loss, formaldehyde polymerizes into white insoluble paraformaldehyde precipitate; slow oxidation forms formic acid, lowering pH.",
+      "zh": "在低温（<15°C）或甲醇稳定剂挥发损失时，甲醛易聚合生成白色不溶的多聚甲醛沉淀；缓慢氧化生成甲酸使pH下降。"
+    },
+    "visualSigns": {
+      "vi": "Dung dịch xuất hiện vẩn đục trắng hoặc cặn bột trắng lắng đáy bình/bồn chứa.",
+      "en": "Solution becomes cloudy white or forms a white powdery/flocculent precipitate at the bottom.",
+      "zh": "溶液出现白色浑浊或底部析出白色絮状/粉末状沉淀。"
+    },
+    "acceleratingFactors": {
+      "vi": "Bảo quản lạnh dưới 15°C, mở nắp làm bay hơi methanol ổn định, hoặc nhiễm kiềm/tạp chất xúc tác trùng hợp.",
+      "en": "Cold storage below 15°C, unsealed containers allowing methanol loss, or alkaline contamination.",
+      "zh": "15°C以下低温储存、容器未密封导致甲醇损失或混入碱性杂质。"
+    },
+    "storageInstructions": {
+      "vi": "Bảo quản ở 15–25°C (không để lạnh dưới 15°C), trong thùng kín chuyên dụng tại kho thông gió tốt, tránh xa chất oxy hóa, axit mạnh, bazơ và nguồn lửa (do chứa methanol).",
+      "en": "Store at 15–25°C (do not store below 15°C) in tightly sealed containers inside a well-ventilated warehouse, isolated from oxidizers, strong acids/bases, and ignition sources.",
+      "zh": "在15–25°C下密封储存于通风良好库房（切勿低于15°C存放），远离氧化剂、强酸强碱及火源。"
+    },
+    "shelfLife": {
+      "vi": "6–12 tháng ở 15–25°C đối với formalin có chất ổn định (kiểm tra hàm lượng hoạt chất và độ đục theo SDS nhà cung cấp).",
+      "en": "6–12 months at 15–25°C for stabilized formalin (verify assay and clarity per supplier SDS).",
+      "zh": "含稳定剂的福尔马林在15–25°C下保质期6–12个月（请以供应商SDS为准）。"
+    }
+  },
+  "operationalRisks": [
+    {
+      "mistake": {
+        "vi": "Bảo quản dung dịch formalin 37% trong kho lạnh hoặc phòng điều hòa nhiệt độ thấp (<15°C).",
+        "en": "Storing 37% formalin in cold rooms or chilled areas (<15°C).",
+        "zh": "将37%福尔马林存放在低于15°C的冷库或低温房间。"
+      },
+      "consequence": {
+        "vi": "Formaldehyd trùng hợp kết tủa trắng paraformaldehyd làm giảm nồng độ dung dịch và tắc nghẽn van, đường ống, đầu bơm.",
+        "en": "Polymerizes into white paraformaldehyde solids, dropping solution strength and clogging valves, pumps, and transfer lines.",
+        "zh": "甲醛聚合析出白色多聚甲醛沉淀，导致有效浓度下降并堵塞阀门、泵体及管道。"
+      },
+      "correctWay": {
+        "vi": "Duy trì nhiệt độ kho từ 15–25°C và đậy kín nắp để giữ nguyên hàm lượng methanol ổn định.",
+        "en": "Maintain storage between 15–25°C and keep containers tightly sealed to retain methanol stabilizer.",
+        "zh": "将储存温度维持在15–25°C并密封容器以防止甲醇稳定剂挥发。"
+      }
+    },
+    {
+      "mistake": {
+        "vi": "Pha loãng hoặc sử dụng formalin ngoài bàn thí nghiệm thông thường không bật tủ hút.",
+        "en": "Diluting or dispensing formalin on an open bench without a fume hood.",
+        "zh": "在普通实验台敞开稀释或分装福尔马林而未开启通风橱。"
+      },
+      "consequence": {
+        "vi": "Hơi formaldehyd (chất gây ung thư nhóm 1 IARC) vượt ngưỡng giới hạn cho phép rất nhanh, gây cay mắt, co thắt phế quản và nguy cơ ung thư vòm họng/mũi.",
+        "en": "Formaldehyde vapor (IARC Group 1 carcinogen) rapidly exceeds exposure limits, causing severe eye/respiratory irritation and long-term cancer risk.",
+        "zh": "甲醛蒸气（IARC 1类致癌物）迅速超标，引发剧烈眼和呼吸道刺激及长期致癌风险。"
+      },
+      "correctWay": {
+        "vi": "Thao tác hoàn toàn trong tủ hút khí độc đạt chuẩn, kết hợp đo kiểm nồng độ hơi khu vực làm việc định kỳ.",
+        "en": "Perform all open handling inside a certified fume hood with periodic workplace vapor monitoring.",
+        "zh": "所有敞开操作均须在合格通风橱内进行，并定期监测作业场所空气浓度。"
+      }
+    }
+  ],
+  "incompatibilitySummary": [
+    {
+      "targetGroup": {
+        "vi": "Chất oxy hóa mạnh (H₂O₂, HNO₃, KMnO₄, hypochlorite)",
+        "en": "Strong oxidizers (H₂O₂, HNO₃, KMnO₄, hypochlorites)",
+        "zh": "强氧化剂（双氧水、硝酸、高锰酸钾、次氯酸盐）"
+      },
+      "hazardWarning": {
+        "vi": "Phản ứng oxy hóa tỏa nhiệt mạnh, nguy cơ cháy nổ và giải phóng khí kích ứng.",
+        "en": "Violent exothermic oxidation with fire/explosion risk and irritating gas evolution.",
+        "zh": "发生剧烈放热氧化反应，存在火灾爆炸及释放刺激性气体风险。"
+      }
+    },
+    {
+      "targetGroup": {
+        "vi": "Axit clohydric (HCl) và chất chứa clo phản ứng",
+        "en": "Hydrochloric acid (HCl) and reactive chlorine donors",
+        "zh": "盐酸及活性含氯化合物"
+      },
+      "hazardWarning": {
+        "vi": "Có thể tạo hợp chất phụ cực độc gây ung thư (bis-clorometyl ete) khi tiếp xúc ở pha hơi/axit.",
+        "en": "Hazardous incompatibility: may form extremely carcinogenic chloro-ether byproducts under acidic vapor contact.",
+        "zh": "存在严重配伍禁忌：酸性条件下接触可能生成剧毒强致癌副产物。"
+      }
+    },
+    {
+      "targetGroup": {
+        "vi": "Bazơ mạnh, amin và phenol",
+        "en": "Strong bases, amines, and phenol",
+        "zh": "强碱、胺类及苯酚"
+      },
+      "hazardWarning": {
+        "vi": "Phản ứng Cannizzaro hoặc phản ứng trùng ngưng tỏa nhiệt mạnh ngoài kiểm soát.",
+        "en": "Can undergo runaway exothermic Cannizzaro or polymerization reactions.",
+        "zh": "可能引发失控放热反应或剧烈缩聚反应。"
+      }
+    }
+  ],
+  "safety": {
+    "mandatoryPpe": {
+      "vi": "Kính bảo hộ chống văng bắn, tấm che mặt, găng tay butyl hoặc nitrile dày kháng hóa chất, áo choàng, mặt nạ lọc hơi formaldehyd chuyên dụng (khi cần) và thao tác trong tủ hút.",
+      "en": "Splash goggles, face shield, butyl or heavy chemical-resistant nitrile gloves, lab coat, formaldehyde-rated respirator cartridges if needed, and fume hood operation.",
+      "zh": "防溅护目镜、防护面罩、丁基橡胶或加厚耐化丁腈手套、实验服，必要时佩戴专用甲醛防毒面具，并在通风橱内操作。"
+    },
+    "ventilationAndEmergencyEquipment": {
+      "vi": "Tủ hút khí độc công suất cao, bồn rửa mắt và vòi tắm khẩn cấp trong vòng 10 giây tiếp cận, cảm biến cảnh báo hơi HCHO.",
+      "en": "High-capacity fume hood, eyewash and safety shower within 10 seconds, and HCHO vapor detection alarm.",
+      "zh": "大风量通风橱、10秒可达的洗眼器和淋浴装置及甲醛气体报警仪。"
+    },
+    "firstAid": {
+      "eye": {
+        "vi": "Rửa mắt ngay lập tức dưới dòng nước sạch liên tục tối thiểu 15–20 phút, mở rộng mí mắt và đưa đi cấp cứu nhãn khoa.",
+        "en": "Flush eyes immediately with running water for at least 15–20 minutes holding eyelids open and seek emergency medical care.",
+        "zh": "立即撑开眼睑用流动清水冲洗至少15–20分钟并立即送眼科就医。"
+      },
+      "skin": {
+        "vi": "Cởi bỏ quần áo nhiễm bẩn, rửa sạch bằng nhiều nước và xà phòng dịu nhẹ trong ít nhất 15 phút; khám y tế nếu bỏng hoặc kích ứng.",
+        "en": "Remove contaminated clothing, wash skin thoroughly with mild soap and copious water for at least 15 minutes; seek medical care for burns or dermatitis.",
+        "zh": "脱去污染衣物，用大量清水和温和肥皂彻底冲洗皮肤至少15分钟，出现灼伤或皮炎请就医。"
+      },
+      "inhalation": {
+        "vi": "Đưa nạn nhân ra ngay nơi thoáng khí, giữ yên tĩnh ở tư thế nửa ngồi nếu khó thở và gọi cấp cứu y tế ngay.",
+        "en": "Move exposed person immediately to fresh air, keep upright/comfortable for breathing, and obtain immediate medical attention.",
+        "zh": "立即将患者移至空气新鲜处保持半卧位以利呼吸，并立刻就医。"
+      },
+      "ingestion": {
+        "vi": "KHÔNG gây nôn. Súc miệng với nước nếu tỉnh táo, cho uống một ít nước hoặc sữa nếu được nhân viên y tế hướng dẫn và chuyển ngay đến bệnh viện.",
+        "en": "Do NOT induce vomiting. Rinse mouth if conscious and transport immediately to hospital emergency care.",
+        "zh": "严禁催吐。若神志清醒可清水漱口，并立即送医院急救。"
+      }
+    },
+    "spillResponse": {
+      "vi": "Thông gió tối đa, mặc PPE đầy đủ và mặt nạ lọc hơi formaldehyd, thấm hút bằng chất hấp thụ trơ hoặc trung hòa chuyên dụng bằng bộ kit sự cố HCHO (ví dụ dung dịch bisulfit chuyên dụng theo SOP), đóng thùng CTNH kín.",
+      "en": "Maximize ventilation, wear full PPE with formaldehyde respirator, absorb with inert sorbent or approved HCHO spill-neutralizing kit per SOP, and seal in hazardous waste drums.",
+      "zh": "加强通风，穿戴全套防护服及甲醛防毒面具，按SOP使用惰性吸附剂或专用甲醛溢漏处理包处置后密封交危废处理。"
+    },
+    "wasteAndQcvn": {
+      "vi": "Chất thải chứa formaldehyd thuộc danh mục chất thải nguy hại; nước thải công nghiệp phải xử lý đạt QCVN 40:2021/BTNMT trước khi xả thải.",
+      "en": "Formaldehyde waste is hazardous waste; industrial wastewater must be treated to comply with QCVN 40:2021/BTNMT discharge limits.",
+      "zh": "含甲醛废液属于危险废物；工业废水须处理达到QCVN 40:2021/BTNMT排放标准。"
+    },
+    "fireProtection": {
+      "vi": "Dung dịch chứa 10–15% methanol có thể cháy (điểm chớp cháy ~50–60°C) và sinh khí CO, HCHO độc hại. Dùng bọt chống cồn, CO₂, bột khô hoặc sương nước làm mát.",
+      "en": "Methanol-stabilized grades are combustible/flammable (flash point ~50–60°C) releasing toxic HCHO/CO fumes. Use alcohol-resistant foam, CO₂, dry chemical, or water spray.",
+      "zh": "含甲醇稳定剂的福尔马林可燃/易燃（闪点约50–60°C）并释放有毒甲醛/一氧化碳气体。使用抗溶性泡沫、二氧化碳、干粉或雾状水灭火。"
+    },
+    "occupationalExposureLimits": {
+      "twa": {
+        "vi": "0,1 ppm (0,12 mg/m³) [ACGIH TLV-TWA]; 0,75 ppm [OSHA PEL] — đối chiếu thêm QCVN 03:2019/BYT",
+        "en": "0.1 ppm (0.12 mg/m³) (ACGIH TLV-TWA); 0.75 ppm (OSHA PEL-TWA)",
+        "zh": "0.1 ppm (0.12 mg/m³) (ACGIH TLV-TWA)；0.75 ppm (OSHA PEL-TWA，并对照QCVN 03:2019/BYT)"
+      },
+      "stel": {
+        "vi": "0,3 ppm (0,37 mg/m³) [ACGIH TLV-STEL]; 2,0 ppm [OSHA PEL-STEL 15 phút]",
+        "en": "0.3 ppm (0.37 mg/m³) (ACGIH TLV-STEL); 2.0 ppm (OSHA 15-min STEL)",
+        "zh": "0.3 ppm (0.37 mg/m³) (ACGIH TLV-STEL)；2.0 ppm (OSHA 15分钟STEL)"
+      },
+      "referenceStandard": "ACGIH TLV / OSHA 29 CFR 1910.1048 / QCVN 03:2019/BYT"
+    }
+  },
+  "vietnamLegal": {
+    "classification": {
+      "vi": "Hóa chất độc hại cao (tác nhân gây ung thư GHS08, độc cấp tính, ăn mòn) thuộc diện quản lý an toàn nghiêm ngặt và khai báo hóa chất theo Luật Hóa chất 69/2025/QH15.",
+      "en": "High-hazard carcinogenic, toxic, and corrosive chemical subject to strict occupational control and chemical declaration under Vietnam Chemical Law 69/2025/QH15.",
+      "zh": "越南《化学品法》69/2025/QH15项下受严格管控的致癌、剧毒及腐蚀性危险化学品。"
+    },
+    "legalBasis": [
+      "Luật Hóa chất 69/2025/QH15",
+      "Nghị định 24/2026/NĐ-CP",
+      "Nghị định 25/2026/NĐ-CP",
+      "Nghị định 26/2026/NĐ-CP"
+    ],
+    "importDeclaration": {
+      "vi": "Bắt buộc khai báo hóa chất nhập khẩu qua Cổng thông tin một cửa quốc gia kèm SDS tiếng Việt theo Nghị định 26/2026/NĐ-CP.",
+      "en": "Mandatory import chemical declaration via the National Single Window with compliant Vietnamese SDS under Decree 26/2026/ND-CP.",
+      "zh": "须依据26/2026/NĐ-CP号议定通过国家单一窗口完成进口申报并随附越文SDS。"
+    },
+    "licensingAndControl": {
+      "vi": "Cơ sở sử dụng phải đáp ứng điều kiện an toàn hóa chất, quản lý phơi nhiễm nghề nghiệp chất gây ung thư và xây dựng biện pháp phòng ngừa ứng phó sự cố theo Nghị định 25/2026/NĐ-CP và 26/2026/NĐ-CP.",
+      "en": "Users must maintain licensed chemical safety conditions, occupational carcinogen exposure controls, and incident prevention plans under Decrees 25/2026/ND-CP and 26/2026/ND-CP.",
+      "zh": "使用单位须具备相应化学品安全条件，落实致癌物职业暴露控制及事故应急预案。"
+    },
+    "mixtureThreshold": {
+      "vi": "Dung dịch/hỗn hợp chứa ≥0,1% formaldehyd kích hoạt phân loại nguy hại gây ung thư (GHS) và cần kiểm tra ngưỡng khai báo cụ thể tại Nghị định 24/2026/NĐ-CP và 26/2026/NĐ-CP.",
+      "en": "Mixtures containing ≥0.1% formaldehyde trigger GHS carcinogenicity classification; verify exact statutory declaration thresholds in Decrees 24/2026/ND-CP and 26/2026/ND-CP.",
+      "zh": "含量≥0.1%的混合物即触发GHS致癌物分类；法定申报与管控阈值请核查24/2026/NĐ-CP和26/2026/NĐ-CP。"
+    },
+    "legalVerifiedAt": "2026-12-26"
+  },
+  "updatedAt": "2026-12-26",
+  "nguon": [
+    {
+      "name": "PubChem Compound Summary — Formaldehyde (CID 712)",
+      "refId": "CID 712",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/712"
+    },
+    {
+      "name": "NIOSH Pocket Guide to Chemical Hazards — Formaldehyde",
+      "refId": "CAS 50-00-0",
+      "url": "https://www.cdc.gov/niosh/npg/npgd0293.html"
+    },
+    {
+      "name": "PRC National Standard GB/T 9009-2011 & GB 12268-2012",
+      "refId": "GB/T 9009-2011"
+    },
+    {
+      "name": "Luật Hóa chất 69/2025/QH15 & QCVN 03:2019/BYT",
+      "refId": "69/2025/QH15"
+    }
+  ]
+}

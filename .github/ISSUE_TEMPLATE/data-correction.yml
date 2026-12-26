@@ -1,0 +1,18 @@
+name: Báo cáo hiệu chỉnh số liệu hóa chất / Pháp lý
+description: Báo lỗi hoặc đề xuất cập nhật hằng số hóa lý, phân loại GHS, hoặc thông tin pháp lý Việt Nam
+labels: ["data-verification", "safety"]
+body:
+  - type: input
+    id: chemical
+    attributes:
+      label: Tên hóa chất & Số CAS
+      placeholder: "Ví dụ: H2SO4 (CAS 7664-93-9)"
+    validations:
+      required: true
+  - type: textarea
+    id: current_vs_expected
+    attributes:
+      label: Nội dung cần hiệu chỉnh & Nguồn đối chiếu (PubChem / GESTIS / SDS / Nghị định)
+      placeholder: "Nêu rõ trường cần sửa, giá trị đúng và link/số hiệu tài liệu tham chiếu..."
+    validations:
+      required: true

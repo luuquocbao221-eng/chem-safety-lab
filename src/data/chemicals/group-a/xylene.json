@@ -1,0 +1,528 @@
+{
+  "id": "xylene",
+  "group": "A",
+  "dataCompleteness": "scaffold",
+  "category": "organic_solvent",
+  "aqueousDilutionSupported": false,
+  "aqueousDilutionNote": {
+    "vi": "Xylene (hỗn hợp đồng phân o-, m-, p-xylen) KHÔNG TAN trong nước (~0,15–0,20 g/L ở 20 °C) và nhẹ hơn nước (~0,864 g/mL), tách lớp nổi trên mặt nước; do đó tính toán pha loãng dung dịch nước không áp dụng.",
+    "en": "Xylene (mixed isomers) is IMMISCIBLE with water (~0.15–0.20 g/L at 20 °C) and lighter than water (~0.864 g/mL), forming a floating flammable organic layer; aqueous dilution calculations are disabled.",
+    "zh": "二甲苯（邻/间/对异构体混合物）不溶于水（20 °C 时溶解度约 0.15–0.20 g/L）且密度小于水（约 0.864 g/mL），会漂浮在水面形成易燃有机层；因此不适用水溶液稀释计算。"
+  },
+  "identity": {
+    "name": {
+      "vi": "Xylene (Hỗn hợp đồng phân Dimetylbenzen)",
+      "en": "Xylene (Mixed Isomers)",
+      "zh": "二甲苯异构体混合物"
+    },
+    "chineseGb": {
+      "hanzi": "二甲苯异构体混合物",
+      "pinyin": "èrjiǎběn yìgòutǐ hùnhéwù",
+      "gbStandardRef": "GB/T 3407-2010 / GB 12268-2012"
+    },
+    "iupacName": "Dimethylbenzene (mixed isomers)",
+    "tradeNames": {
+      "vi": ["Xylene", "Xylol", "Dimetylbenzen", "Dung môi sơn Xylene"],
+      "en": ["Xylenes", "Xylol", "Dimethylbenzene", "Mixed xylenes"],
+      "zh": ["二甲苯", "混合二甲苯", "工业二甲苯"]
+    },
+    "formula": "C6H4(CH3)2",
+    "formulaDisplay": "C₆H₄(CH₃)₂",
+    "smiles": "Cc1ccccc1C",
+    "pubchemCid": 7237,
+    "cas": "1330-20-7",
+    "hsCode": "2902.44.00",
+    "unNumber": "UN1307",
+    "ghs": {
+      "signalWord": "warning",
+      "pictograms": ["GHS02", "GHS07", "GHS08"],
+      "hStatements": [
+        {
+          "code": "H226",
+          "text": {
+            "vi": "Chất lỏng và hơi dễ cháy",
+            "en": "Flammable liquid and vapor",
+            "zh": "易燃液体和蒸气"
+          }
+        },
+        {
+          "code": "H304",
+          "text": {
+            "vi": "Có thể gây tử vong nếu nuốt phải và lọt vào đường hô hấp",
+            "en": "May be fatal if swallowed and enters airways",
+            "zh": "吞咽及进入呼吸道可能致命"
+          }
+        },
+        {
+          "code": "H312+H332",
+          "text": {
+            "vi": "Có hại khi tiếp xúc với da hoặc nếu hít phải",
+            "en": "Harmful in contact with skin or if inhaled",
+            "zh": "皮肤接触或吸入有害"
+          }
+        },
+        {
+          "code": "H315+H319",
+          "text": {
+            "vi": "Gây kích ứng da và kích ứng mắt nghiêm trọng",
+            "en": "Causes skin irritation and serious eye irritation",
+            "zh": "造成皮肤刺激和严重眼刺激"
+          }
+        },
+        {
+          "code": "H335",
+          "text": {
+            "vi": "Có thể gây kích ứng đường hô hấp",
+            "en": "May cause respiratory irritation",
+            "zh": "可能引起呼吸道刺激"
+          }
+        },
+        {
+          "code": "H373",
+          "text": {
+            "vi": "Có thể gây tổn thương các cơ quan (hệ thần kinh trung ương, gan, thận) khi phơi nhiễm kéo dài hoặc lặp lại",
+            "en": "May cause damage to organs (CNS, liver, kidneys) through prolonged or repeated exposure",
+            "zh": "长期或反复接触可能对器官（中枢神经系统、肝、肾）造成损害"
+          }
+        }
+      ],
+      "pStatements": [
+        {
+          "code": "P210",
+          "text": {
+            "vi": "Tránh xa nguồn nhiệt, bề mặt nóng, tia lửa, ngọn lửa trần và các nguồn gây cháy khác. Cấm hút thuốc",
+            "en": "Keep away from heat, hot surfaces, sparks, open flames and other ignition sources. No smoking",
+            "zh": "远离热源、热表面、火花、明火及其他点火源。禁止吸烟"
+          }
+        },
+        {
+          "code": "P243",
+          "text": {
+            "vi": "Thực hiện biện pháp chống phóng tĩnh điện khi chiết rót",
+            "en": "Take precautionary measures against static discharge",
+            "zh": "采取防静电措施"
+          }
+        },
+        {
+          "code": "P260",
+          "text": {
+            "vi": "Không hít hơi hoặc sương dung môi",
+            "en": "Do not breathe vapors or mist",
+            "zh": "不要吸入蒸气或喷雾"
+          }
+        },
+        {
+          "code": "P280",
+          "text": {
+            "vi": "Đeo găng tay chống dung môi thơm (Viton/4H), kính bảo hộ và quần áo bảo hộ",
+            "en": "Wear aromatic-resistant gloves (Viton/4H), eye protection, and protective clothing",
+            "zh": "戴耐芳烃手套（氟橡胶/复合膜）、防护眼镜及防护服"
+          }
+        }
+      ]
+    }
+  },
+  "structure": {
+    "svg2dPath": "structures/2d/xylene.svg",
+    "sdf3dPath": "structures/3d/xylene.sdf",
+    "bondType": {
+      "vi": "Vòng thơm benzen liên hợp (π) gắn hai nhóm thế metyl (-CH₃) ở các vị trí ortho, meta và para",
+      "en": "Conjugated aromatic benzene ring (π-system) bearing two methyl (-CH₃) substituents at ortho, meta, and para positions",
+      "zh": "共轭芳香苯环（π体系）上带有两个甲基（-CH₃）取代基（邻、间、对位异构体混合）"
+    },
+    "molecularGeometry": {
+      "vi": "Vòng thơm 6 cạnh phẳng (cacbon sp²) cùng hai nhóm metyl tứ diện (sp³)",
+      "en": "Planar six-membered aromatic ring (sp²) with two tetrahedral methyl groups (sp³)",
+      "zh": "平面六元芳环（sp²杂化）及两个四面体甲基（sp³杂化）"
+    },
+    "polarity": {
+      "vi": "Không phân cực / phân cực rất yếu (hằng số điện môi ε ≈ 2,3–2,6), không trộn lẫn với nước",
+      "en": "Non-polar / very weakly polar (dielectric constant ε ≈ 2.3–2.6), immiscible with water",
+      "zh": "非极性/极弱极性（介电常数 ε ≈ 2.3–2.6），不溶于水"
+    }
+  },
+  "properties": {
+    "molarMass": 106.168,
+    "appearance": {
+      "vi": "Chất lỏng trong suốt không màu, mùi thơm ngọt hắc của hydrocacbon thơm (bay hơi chậm hơn toluene)",
+      "en": "Clear colorless liquid with a sweet aromatic odor (slower evaporation rate than toluene)",
+      "zh": "无色透明液体，具有芳香烃气味（挥发速度比甲苯慢）"
+    },
+    "density": {
+      "vi": "~0,864 g/mL ở 20 °C (dao động ~0,860–0,875 g/mL tùy tỷ lệ đồng phân)",
+      "en": "~0.864 g/mL at 20 °C (typically ~0.860–0.875 g/mL depending on isomer blend)",
+      "zh": "约 0.864 g/mL（20 °C，随异构体比例在 0.860–0.875 g/mL 间波动）"
+    },
+    "meltingPoint": {
+      "vi": "-47 °C đến 13 °C tùy tỷ lệ đồng phân (m-xylen -47,9 °C; o-xylen -25,2 °C; p-xylen +13,3 °C)",
+      "en": "-47 °C to 13 °C depending on isomer ratio (m-xylene -47.9 °C; o-xylene -25.2 °C; p-xylene +13.3 °C)",
+      "zh": "-47 °C 至 13 °C（取决于异构体组成）"
+    },
+    "boilingPoint": {
+      "vi": "137 – 144 °C (hỗn hợp đồng phân)",
+      "en": "137 – 144 °C (mixed isomers boiling range)",
+      "zh": "137 – 144 °C（混合异构体沸程）"
+    },
+    "solubilityInWater": {
+      "vi": "Thực tế không tan: ~0,15–0,20 g/L ở 20 °C (tách lớp nổi trên mặt nước)",
+      "en": "Practically insoluble: ~0.15–0.20 g/L at 20 °C (floats on water)",
+      "zh": "几乎不溶：20 °C 时约 0.15–0.20 g/L（漂浮于水面）"
+    },
+    "ph": {
+      "vi": "Không áp dụng (dung môi hữu cơ không phân ly)",
+      "en": "Not applicable (non-aqueous non-ionizing organic solvent)",
+      "zh": "不适用（非水溶性非电离有机溶剂）"
+    },
+    "vaporPressure": {
+      "vi": "0,8 – 1,1 kPa ở 20 °C (tùy thành phần đồng phân và etylbenzen)",
+      "en": "0.8 – 1.1 kPa at 20 °C (varies with isomer/ethylbenzene composition)",
+      "zh": "0.8 – 1.1 kPa（20 °C，随异构体及乙苯含量而异）"
+    },
+    "flashPoint": {
+      "vi": "25 – 32 °C (cốc kín; loại dễ cháy nhóm 3 H226)",
+      "en": "25 – 32 °C (closed cup; Flammable Liquid Category 3 H226)",
+      "zh": "25 – 32 °C（闭杯；易燃液体第 3 类 H226）"
+    },
+    "explosiveLimits": {
+      "vi": "1,0 – 7,0% thể tích trong không khí",
+      "en": "1.0 – 7.0% vol in air",
+      "zh": "空气中爆炸极限：1.0 – 7.0%（体积分数）"
+    }
+  },
+  "commercialGrades": {
+    "commonConcentrations": [
+      {
+        "label": {
+          "vi": "Xylene công nghiệp (hỗn hợp đồng phân ≥ 99% C₈ aromatics)",
+          "en": "Industrial Mixed Xylenes (≥99% C₈ aromatics)",
+          "zh": "工业混合二甲苯（≥99% C₈芳烃）"
+        },
+        "massPercent": 99,
+        "molarityApprox": 8.06,
+        "densityAt20C": 0.864
+      }
+    ],
+    "purityGrades": [
+      {
+        "grade": "AR / Histological Grade (≥ 99.0%)",
+        "description": {
+          "vi": "Cần kiểm tra theo SDS của nhà cung cấp (dùng cho mô học, phòng thí nghiệm)",
+          "en": "Verify per supplier SDS (for histology clearing and laboratory use)",
+          "zh": "请以供应商SDS为准（用于病理组织透明及实验室分析）"
+        }
+      },
+      {
+        "grade": "Solvent / Industrial Grade (C₈ aromatics)",
+        "description": {
+          "vi": "Cần kiểm tra theo SDS của nhà cung cấp (thường chứa hỗn hợp o/m/p-xylen và etylbenzen < 20%)",
+          "en": "Verify per supplier SDS (typically o/m/p-xylene blend with ethylbenzene <20%)",
+          "zh": "请以供应商SDS为准（通常含邻/间/对二甲苯及一定比例乙苯）"
+        }
+      }
+    ],
+    "standards": ["GB/T 3407-2010", "ASTM D846", "ACS Reagent Grade"],
+    "conversionTable": [
+      { "massPercent": 99, "densityGPerMl": 0.864, "gPerL": 855.4, "molPerL": 8.06 }
+    ]
+  },
+  "dilutionParams": {
+    "maxCommercialMassPercent": 99.9,
+    "maxCommercialMolarity": 8.13,
+    "molarHeatOfDilutionKjPerMol": 0,
+    "additionOrder": "not_applicable",
+    "additionOrderRule": {
+      "vi": "Không áp dụng pha loãng bằng nước vì xylene không tan trong nước (~0,18 g/L ở 20 °C). Chỉ phối trộn trong hệ dung môi hữu cơ tương thích tại buồng thông gió phòng nổ có nối đất.",
+      "en": "Aqueous dilution is not applicable because xylene is immiscible with water (~0.18 g/L at 20 °C). Blend only with compatible organic solvents inside explosion-proof, grounded ventilation.",
+      "zh": "不适用加水稀释，因二甲苯不溶于水（20 °C 时约 0.18 g/L）。仅在带静电接地的防爆通风条件下与兼容有机溶剂配混。"
+    },
+    "recommendedContainers": {
+      "vi": "Thủy tinh borosilicate, thép cacbon, thép không gỉ 304/316 hoặc phuy kim loại kín có nối đất chống tĩnh điện",
+      "en": "Borosilicate glass, carbon steel, or 304/316 stainless steel drums with static grounding",
+      "zh": "硼硅玻璃、碳钢或 304/316 不锈钢容器（须静电接地）"
+    },
+    "incompatibleContainers": {
+      "vi": "Nhựa HDPE thông thường (thẩm thấu/biến dạng dài hạn), PVC, PS, ABS, cao su tự nhiên và cao su nitrile",
+      "en": "Standard HDPE (permeation/distortion), PVC, PS, ABS, natural rubber, and nitrile rubber",
+      "zh": "普通 HDPE（易渗透变形）、PVC、聚苯乙烯、ABS、天然橡胶及丁腈橡胶"
+    },
+    "requiresFumeHood": true,
+    "requiresIceBathThresholdDeltaT": 30,
+    "requiredPpeIds": ["goggles", "gloves_butyl", "labcoat", "respirator", "fumehood"]
+  },
+  "industrialProduction": {
+    "processName": {
+      "vi": "Reforming xúc tác naphtha dầu mỏ và phân tách phân đoạn thơm C₈ (BTX)",
+      "en": "Catalytic Reforming of Petroleum Naphtha and C₈ Aromatics Separation",
+      "zh": "石油石脑油催化重整及 C₈ 芳烃分离工艺"
+    },
+    "feedstocks": {
+      "vi": "Phân đoạn naphtha dầu mỏ và dòng BTX từ nhà máy lọc – hóa dầu",
+      "en": "Petroleum naphtha and refinery/petrochemical BTX reformate streams",
+      "zh": "石油石脑油及炼化 BTX 重整油馏分"
+    },
+    "overallEquation": "C₈H₁₆ (dimethylcyclohexane) → C₆H₄(CH₃)₂ + 3H₂",
+    "blockDiagramSteps": [
+      {
+        "stepTitle": {
+          "vi": "1. Reforming và trích ly hỗn hợp BTX",
+          "en": "1. Catalytic Reforming and BTX Extraction",
+          "zh": "1. 催化重整与芳烃抽提"
+        },
+        "description": {
+          "vi": "Chuyển hóa phân đoạn naphtha thành dầu reformate giàu thơm và tách phần hydrocacbon không thơm.",
+          "en": "Converts naphtha fractions into aromatics-rich reformate and extracts non-aromatic hydrocarbons.",
+          "zh": "将石脑油馏分转化为富含芳烃的重整油并抽提脱除烷烃。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "2. Chưng cất thu phân đoạn C₈ (hỗn hợp Xylene)",
+          "en": "2. Fractional Distillation of C₈ Xylenes",
+          "zh": "2. C₈ 二甲苯馏分精馏"
+        },
+        "description": {
+          "vi": "Tách riêng benzen (C₆) và toluen (C₇) ở tháp trước, thu dòng sản phẩm hỗn hợp đồng phân xylene (C₈) tinh khiết công nghiệp.",
+          "en": "Removes lighter benzene (C₆) and toluene (C₇) fractions overhead to yield mixed C₈ xylene isomers.",
+          "zh": "脱除较轻的苯（C₆）和甲苯（C₇）馏分后，精馏获得工业混合二甲苯（C₈）。"
+        }
+      }
+    ],
+    "economicSignificance": {
+      "vi": "Là dung môi tốc độ bay hơi trung bình thiết yếu cho ngành sơn công nghiệp, nhựa alkyd/epoxy, và là nguồn nguyên liệu sản xuất p-xylene (PET/sợi polyester) và o-xylene (phthalic anhydride).",
+      "en": "Essential medium-evaporation solvent for industrial coatings and alkyd/epoxy resins, plus feedstock for p-xylene (PET/polyester) and o-xylene (phthalic anhydride).",
+      "zh": "工业涂料及醇酸/环氧树脂的重要中速挥发溶剂，亦是聚酯原料对二甲苯（PX）及苯酐原料邻二甲苯的来源。"
+    }
+  },
+  "applications": {
+    "byIndustry": [
+      {
+        "industry": {
+          "vi": "Sơn công nghiệp, sơn gỗ & nhựa tổng hợp",
+          "en": "Industrial Coatings, Wood Finishing & Synthetic Resins",
+          "zh": "工业涂料、木器漆及合成树脂"
+        },
+        "role": {
+          "vi": "Dung môi chính hòa tan nhựa alkyd, epoxy, acrylic, PU giúp màng sơn dàn đều bóng mịn không bị rỗ bề mặt",
+          "en": "Primary solvent for alkyd, epoxy, acrylic, and PU resins providing smooth film leveling without blushing",
+          "zh": "醇酸、环氧、丙烯酸及聚氨酯树脂主溶剂，赋予漆膜良好流平性与光泽"
+        }
+      },
+      {
+        "industry": {
+          "vi": "Keo dán, mực in & giải phẫu bệnh/mô học",
+          "en": "Adhesives, Printing Inks & Histopathology",
+          "zh": "胶黏剂、油墨及病理组织学"
+        },
+        "role": {
+          "vi": "Dung môi tẩy rửa khuôn/máy in và chất làm trong mẫu mô trong phòng thí nghiệm bệnh viện",
+          "en": "Cleaning solvent for ink/resin equipment and tissue-clearing reagent in histopathology labs",
+          "zh": "油墨树脂设备清洗剂及医院病理实验室组织透明剂"
+        }
+      }
+    ],
+    "vietnamAndDongNaiContext": {
+      "vi": "Tại Đồng Nai (cụm công nghiệp chế biến gỗ Hố Nai – Trảng Bom và các KCN Biên Hòa 2, Amata, Nhơn Trạch), xylene là dung môi sơn – nhựa chủ lực trong sản xuất đồ gỗ nội thất xuất khẩu, sơn kết cấu thép và pha nhựa công nghiệp.",
+      "en": "In Dong Nai (wood-furniture clusters in Ho Nai – Trang Bom and industrial parks in Bien Hoa 2, Amata, Nhon Trach), xylene is a core paint and resin solvent for export wood furniture, steel-structure coatings, and industrial resin plants.",
+      "zh": "在同奈省（虎奈-壮 Bom 木业加工区以及边和二、Amata、仁泽工业园区），二甲苯是出口木制家具涂装、钢结构防腐漆及工业树脂制造的核心溶剂。"
+    }
+  },
+  "degradationAndStorage": {
+    "mechanism": {
+      "vi": "Ổn định hóa học khi đậy kín; tích tụ tĩnh điện khi bơm chảy nhanh qua ống và hấp thụ tạp chất nếu chứa trong vật liệu nhựa không tương thích.",
+      "en": "Chemically stable in sealed storage; generates static charges during high-velocity pumping and leaches/softens incompatible plastics.",
+      "zh": "密封条件下化学性质稳定；高速泵送易产生静电积聚，并会溶胀或溶解不兼容塑料容器。"
+    },
+    "visualSigns": {
+      "vi": "Bình thường trong suốt không màu; đục hoặc có cặn vàng báo hiệu nhiễm nước hoặc rỉ sét từ phuy thép cũ.",
+      "en": "Normally clear and colorless; cloudiness or yellow tint suggests water contamination or rust from aged drums.",
+      "zh": "正常为无色透明；若变浑浊或发黄提示可能进水或旧铁桶锈蚀。"
+    },
+    "acceleratingFactors": {
+      "vi": "Nhiệt độ cao (khi > 25–30 °C tiệm cận hoặc vượt điểm chớp cháy 25–32 °C!), nắp lỏng, bảo quản gần tia lửa.",
+      "en": "High warehouse temperatures (ambient >25–30 °C approaches/exceeds its 25–32 °C flash point!), loose bungs, or nearby ignition sources.",
+      "zh": "库温偏高（> 25–30 °C 时即接近或超过其 25–32 °C 闪点！）、桶盖松动或邻近火源。"
+    },
+    "storageInstructions": {
+      "vi": "Bảo quản trong kho mát thông gió sàn thấp (< 25 °C — dưới điểm chớp cháy!), nối đất phuy kim loại khi chiết rót và tách hoàn toàn khỏi chất oxy hóa mạnh.",
+      "en": "Store in a cool, low-level ventilated flammable warehouse (<25 °C—below flash point!), ground metal drums during transfer, and segregate from strong oxidizers.",
+      "zh": "存于低位排风的阴凉防爆库房（< 25 °C——控制在闪点以下！），分装时金属桶须接地，远离强氧化剂。"
+    },
+    "shelfLife": {
+      "vi": "Cần kiểm tra theo SDS của nhà cung cấp (thường 24–36 tháng trong phuy kim loại kín)",
+      "en": "Verify per supplier SDS (typically 24–36 months in sealed metal drums)",
+      "zh": "请以供应商SDS为准（密封金属桶内通常为 24–36 个月）"
+    }
+  },
+  "operationalRisks": [
+    {
+      "mistake": {
+        "vi": "Gia nhiệt hoặc phun sơn chứa xylene trong xưởng có nhiệt độ môi trường > 30 °C mà thiếu thông gió phòng nổ",
+        "en": "Spraying or warming xylene coatings in workshops above 30 °C without explosion-proof ventilation",
+        "zh": "在环境温度 > 30 °C 且缺乏防爆排风的车间内喷涂或加热含二甲苯涂料"
+      },
+      "consequence": {
+        "vi": "Ở > 25–32 °C xylene vượt điểm chớp cháy, tạo đám hơi nặng tích tụ sát sàn dễ gây cháy nổ buồng sơn và ngộ độc hơi (H332, H373).",
+        "en": "Above 25–32 °C xylene exceeds its flash point, creating heavy floor-level vapor clouds prone to spray-booth explosions and vapor toxicity (H332, H373).",
+        "zh": "超过 25–32 °C 即达二甲苯闪点，贴地积聚的重质蒸气极易引发喷漆房爆燃及中毒危害（H332、H373）。"
+      },
+      "correctWay": {
+        "vi": "Vận hành buồng sơn có hút lọc màng nước/than hoạt tính phòng nổ, nối đất thiết bị phun và giám sát LEL.",
+        "en": "Operate EX-rated spray booths with downdraft exhaust/carbon filtration, ground spray guns, and monitor LEL.",
+        "zh": "使用带防爆下排风/活性炭吸附的规范喷漆房，喷枪接地并监测可燃气体浓度。"
+      }
+    },
+    {
+      "mistake": {
+        "vi": "Xả cặn nước rửa sơn lẫn xylene ra cống thoát nước mưa hoặc không đeo găng kháng dung môi thơm",
+        "en": "Discharging xylene-contaminated paint washings into storm drains or handling without aromatic-rated gloves",
+        "zh": "将含二甲苯洗枪废液排入雨水沟或未佩戴耐芳烃手套操作"
+      },
+      "consequence": {
+        "vi": "Gây ô nhiễm nguồn nước (xylene nổi váng độc thủy sinh), cháy cống và hấp thu qua da gây tổn thương thần kinh – gan thận.",
+        "en": "Pollutes waterways (floating toxic film), risks sewer fires, and causes dermal absorption with CNS/liver/kidney injury.",
+        "zh": "造成水体油膜污染、管网起火风险，并经皮吸收损害神经及肝肾功能。"
+      },
+      "correctWay": {
+        "vi": "Thu gom dung môi rửa súng phun để chưng cất thu hồi hoặc xử lý CTNH; đeo găng Viton/4H và mặt nạ phòng hơi hữu cơ.",
+        "en": "Collect spent wash solvent for recovery or licensed hazardous waste disposal; wear Viton/4H gloves and organic-vapor PPE.",
+        "zh": "收集洗枪废溶剂进行回收或交危废处置；佩戴氟橡胶/4H 手套及有机蒸气防护口罩。"
+      }
+    }
+  ],
+  "incompatibilitySummary": [
+    {
+      "targetGroup": {
+        "vi": "Chất oxy hóa mạnh (HNO₃ đặc, H₂SO₄ bốc khói, KMnO₄, CrO₃, Cl₂)",
+        "en": "Strong oxidizers (conc. HNO₃, fuming H₂SO₄, KMnO₄, CrO₃, Cl₂)",
+        "zh": "强氧化剂（浓硝酸、发烟硫酸、高锰酸钾、三氧化铬、氯气）"
+      },
+      "hazardWarning": {
+        "vi": "Phản ứng oxy hóa tỏa nhiệt dữ dội gây cháy hoặc nổ.",
+        "en": "Violent exothermic oxidation resulting in fire or explosion.",
+        "zh": "发生剧烈氧化放热反应，导致起火或爆炸。"
+      }
+    },
+    {
+      "targetGroup": {
+        "vi": "Nhựa và cao su không kháng dung môi thơm (PVC, PS, cao su tự nhiên/nitrile)",
+        "en": "Non-resistant plastics and rubbers (PVC, PS, natural/nitrile rubber)",
+        "zh": "不耐芳烃塑料与橡胶（PVC、聚苯乙烯、天然/丁腈橡胶）"
+      },
+      "hazardWarning": {
+        "vi": "Phá hủy gioăng đệm, ống dẫn mềm và bao bì gây rò rỉ dung môi cháy.",
+        "en": "Degrades gaskets, hoses, and containers causing flammable solvent leaks.",
+        "zh": "腐蚀密封垫、软管及容器壁，引起易燃溶剂泄漏。"
+      }
+    }
+  ],
+  "safety": {
+    "mandatoryPpe": {
+      "vi": "Kính bảo hộ chống văng bắn, găng tay Viton hoặc 4H/Silver Shield (kiểm tra thời gian thấm trong SDS), quần áo chống tĩnh điện, mặt nạ phòng hơi hữu cơ khi nồng độ cao.",
+      "en": "Chemical splash goggles, Viton or 4H/Silver Shield gloves (verify breakthrough time in SDS), anti-static clothing, organic vapor respirator when needed.",
+      "zh": "防化学护目镜、氟橡胶（Viton）或 4H 复合膜手套（按 SDS 核对渗透时间）、防静电服，高浓度环境下佩戴有机蒸气呼吸器。"
+    },
+    "ventilationAndEmergencyEquipment": {
+      "vi": "Tủ hút hoặc hệ thống hút sàn thấp phòng nổ (hơi xylene nặng gấp ~3,7 lần không khí!), vòi rửa mắt và tắm khẩn cấp.",
+      "en": "Explosion-proof fume hood or low-level exhaust (xylene vapor is ~3.7× heavier than air!), emergency eyewash and safety shower.",
+      "zh": "防爆通风橱或低位排风系统（二甲苯蒸气约为空气 3.7 倍重！），配备紧急洗眼器和淋浴器。"
+    },
+    "firstAid": {
+      "eye": {
+        "vi": "Rửa mắt ngay bằng nước sạch tối thiểu 15 phút, tháo kính áp tròng nếu dễ làm; khám bác sĩ nếu còn kích ứng.",
+        "en": "Irrigate eyes immediately with water for at least 15 minutes; seek medical care if irritation persists.",
+        "zh": "立即用清水冲洗眼睛至少 15 分钟；若持续不适请就医。"
+      },
+      "skin": {
+        "vi": "Cởi bỏ quần áo dính dung môi ngay, rửa sạch bằng xà phòng và nước ấm.",
+        "en": "Remove contaminated clothing immediately and wash skin thoroughly with soap and warm water.",
+        "zh": "立即脱去污染衣物，用肥皂和温水彻底清洗皮肤。"
+      },
+      "inhalation": {
+        "vi": "Đưa nạn nhân ra không khí thoáng, giữ nghỉ ngơi; gọi cấp cứu nếu khó thở, chóng mặt hoặc rối loạn nhịp tim.",
+        "en": "Move to fresh air and keep at rest; seek urgent medical care if breathing trouble, dizziness, or arrhythmia occurs.",
+        "zh": "转移至空气新鲜处静卧；若出现呼吸困难、头晕或心律异常须立即急救。"
+      },
+      "ingestion": {
+        "vi": "KHÔNG gây nôn (nguy cơ sặc vào phổi gây tử vong H304!); đưa đi cấp cứu ngay.",
+        "en": "Do NOT induce vomiting (fatal aspiration risk H304!); obtain immediate emergency medical care.",
+        "zh": "严禁催吐（存在致命误吸风险 H304！）；立即送医急救。"
+      }
+    },
+    "spillResponse": {
+      "vi": "Ngắt nguồn lửa và thiết bị không phòng nổ; không xả nước (xylene nổi váng!); thấm hút bằng cát khô, vermiculite hoặc tấm thấm dầu chuyên dụng, thu vào phuy kim loại nối đất.",
+      "en": "Eliminate ignition sources and non-EX gear; never flush with water (xylene floats!); absorb with dry sand, vermiculite, or hydrophobic oil pads and place in grounded metal drums.",
+      "zh": "切断火源及非防爆设备；严禁用水冲洗（二甲苯浮于水面！）；用干砂、蛭石或疏水吸油棉吸附后装入接地金属桶。"
+    },
+    "wasteAndQcvn": {
+      "vi": "Xylene thải và cặn sơn thu gom vào thùng chất thải nguy hại giao đơn vị có phép; cấm xả ra cống thoát nước để bảo đảm ngưỡng hydrocacbon/COD theo QCVN 40:2021/BTNMT.",
+      "en": "Collect waste xylene and paint sludge in licensed hazardous-waste drums; strictly prohibited from drains under QCVN 40:2021/BTNMT.",
+      "zh": "废二甲苯及漆渣须交由有资质危废单位处置；严禁排入下水道以符合 QCVN 40:2021/BTNMT。"
+    },
+    "fireProtection": {
+      "vi": "Dùng bọt chữa cháy (AFFF), CO₂ hoặc bột khô; làm mát phuy chứa bằng nước phun sương từ xa, không phun tia nước thẳng vào chất lỏng đang cháy.",
+      "en": "Use foam (AFFF), CO₂, or dry chemical; cool drums from a safe distance with water spray—avoid solid water jets on burning pools.",
+      "zh": "使用泡沫（AFFF）、二氧化碳或干粉灭火；远距离喷雾状水冷却桶体，严禁向燃烧液池直冲水柱。"
+    },
+    "occupationalExposureLimits": {
+      "twa": {
+        "vi": "100 mg/m³ (QCVN 03:2019/BYT: TWA 100 mg/m³; ACGIH TLV-TWA 20 ppm cho Xylene)",
+        "en": "100 mg/m³ (QCVN 03:2019/BYT TWA 100 mg/m³; ACGIH TLV-TWA 20 ppm)",
+        "zh": "100 mg/m³（QCVN 03:2019/BYT TWA 限值；ACGIH TLV-TWA 20 ppm）"
+      },
+      "stel": {
+        "vi": "300 mg/m³ (QCVN 03:2019/BYT: STEL 300 mg/m³)",
+        "en": "300 mg/m³ (QCVN 03:2019/BYT STEL 300 mg/m³)",
+        "zh": "300 mg/m³（QCVN 03:2019/BYT STEL 限值）"
+      },
+      "referenceStandard": "QCVN 03:2019/BYT & ACGIH TLV"
+    }
+  },
+  "vietnamLegal": {
+    "classification": {
+      "vi": "Hóa chất sản xuất, kinh doanh có điều kiện; dung môi thơm dễ cháy và gây hại sức khỏe khi hít/tiếp xúc da kéo dài.",
+      "en": "Conditional industrial chemical in Vietnam; flammable aromatic solvent with chronic inhalation/dermal health hazards.",
+      "zh": "越南附条件生产经营化学品；易燃芳烃溶剂，长期吸入或皮肤接触具健康危害。"
+    },
+    "legalBasis": [
+      "Luật Hóa chất số 69/2025/QH15",
+      "Nghị định 24/2026/NĐ-CP",
+      "Nghị định 25/2026/NĐ-CP",
+      "Nghị định 26/2026/NĐ-CP",
+      "QCVN 03:2019/BYT"
+    ],
+    "importDeclaration": {
+      "vi": "Khai báo hóa chất nhập khẩu qua Cổng thông tin một cửa quốc gia (HS 2902.44.00) theo Nghị định 24/2026/NĐ-CP và 26/2026/NĐ-CP.",
+      "en": "Import declaration via National Single Window required (HS 2902.44.00) under Decrees 24/2026/ND-CP & 26/2026/ND-CP.",
+      "zh": "须依据第 24/2026/NĐ-CP 及 26/2026/NĐ-CP 号议定通过国家单一窗口申报进口（HS 2902.44.00）。"
+    },
+    "licensingAndControl": {
+      "vi": "Cơ sở kinh doanh và sử dụng phải đáp ứng điều kiện an toàn PCCC kho dung môi dễ cháy, nối đất tĩnh điện, quan trắc môi trường lao động và lập biện pháp ứng phó sự cố hóa chất.",
+      "en": "Facilities require flammable-solvent fire safety compliance, static grounding, workplace air monitoring, and chemical incident prevention plans.",
+      "zh": "生产储存单位须满足易燃溶剂消防防爆条件、静电接地、职业卫生空气监测及化学品应急预案要求。"
+    },
+    "mixtureThreshold": {
+      "vi": "Hỗn hợp chứa xylene ≥ 12,5% thường phân loại độc tính cấp qua da/hít (H312/H332) và kích ứng da mắt; kiểm tra ngưỡng theo GHS và Nghị định 24/2026/NĐ-CP.",
+      "en": "Mixtures ≥12.5% xylene commonly classify Acute Tox. 4 (H312/H332) and Skin/Eye Irrit.; verify exact cut-offs per GHS and Decree 24/2026/ND-CP.",
+      "zh": "含二甲苯 ≥ 12.5% 的混合物通常划为急性经皮/吸入毒性 4 类（H312/H332）及皮肤/眼刺激性；请对照 GHS 及第 24/2026/NĐ-CP 号议定。"
+    },
+    "legalVerifiedAt": "2026-12-26"
+  },
+  "updatedAt": "2026-12-26",
+  "nguon": [
+    {
+      "name": "PubChem Compound Summary for CID 7237 (Xylenes)",
+      "refId": "CID 7237",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/7237"
+    },
+    {
+      "name": "IFA GESTIS Substance Database (Xylene, all isomers, CAS 1330-20-7)",
+      "refId": "GESTIS 010320",
+      "url": "https://gestis-database.dguv.de/data?name=010320"
+    },
+    {
+      "name": "ILO / WHO ICSC 0084 - Xylene (mixed isomers)",
+      "refId": "ICSC 0084",
+      "url": "https://www.ilo.org/dyn/icsc/showcard.display?p_card_id=0084"
+    }
+  ]
+}

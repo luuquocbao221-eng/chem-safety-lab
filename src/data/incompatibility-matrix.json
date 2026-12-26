@@ -1,0 +1,704 @@
+{
+  "groups": [
+    {
+      "id": "strong_acids",
+      "label": {
+        "vi": "Axit vô cơ & hữu cơ mạnh",
+        "en": "Strong Inorganic & Organic Acids",
+        "zh": "强无机酸与强有机酸"
+      },
+      "examples": {
+        "vi": "H₂SO₄, HCl, HNO₃, CH₃COOH đặc (axit axetic băng)",
+        "en": "H₂SO₄, HCl, HNO₃, Glacial CH₃COOH",
+        "zh": "硫酸 (H₂SO₄)、盐酸 (HCl)、硝酸 (HNO₃)、冰乙酸 (CH₃COOH)"
+      }
+    },
+    {
+      "id": "strong_alkalis",
+      "label": {
+        "vi": "Kiềm mạnh (Bazơ ăn mòn)",
+        "en": "Strong Alkalis (Corrosive Bases)",
+        "zh": "强碱（腐蚀性碱类）"
+      },
+      "examples": {
+        "vi": "NaOH (xút), KOH (potash ăn da)",
+        "en": "NaOH (Caustic Soda), KOH (Caustic Potash)",
+        "zh": "氢氧化钠 (NaOH)、氢氧化钾 (KOH)"
+      }
+    },
+    {
+      "id": "hypochlorites",
+      "label": {
+        "vi": "Hypoclorit / Nước Javel",
+        "en": "Hypochlorites / Bleach Solutions",
+        "zh": "次氯酸盐 / 漂白水"
+      },
+      "examples": {
+        "vi": "Dung dịch NaOCl công nghiệp, Ca(OCl)₂",
+        "en": "Industrial NaOCl solutions, Ca(OCl)₂",
+        "zh": "工业次氯酸钠溶液 (NaOCl)、次氯酸钙"
+      }
+    },
+    {
+      "id": "ammonia",
+      "label": {
+        "vi": "Dung dịch Amoniac",
+        "en": "Aqueous Ammonia Solutions",
+        "zh": "氨水溶液"
+      },
+      "examples": {
+        "vi": "NH₃·H₂O (NH₄OH 25–28%)",
+        "en": "NH₃·H₂O (NH₄OH 25–28%)",
+        "zh": "氨水 (NH₃·H₂O, 25–28%)"
+      }
+    },
+    {
+      "id": "strong_oxidizers",
+      "label": {
+        "vi": "Chất oxy hóa mạnh",
+        "en": "Strong Oxidizing Agents",
+        "zh": "强氧化剂"
+      },
+      "examples": {
+        "vi": "H₂O₂ ≥30%, KMnO₄, HNO₃ đặc",
+        "en": "H₂O₂ ≥30%, KMnO₄, Concentrated HNO₃",
+        "zh": "过氧化氢 (H₂O₂ ≥30%)、高锰酸钾 (KMnO₄)、浓硝酸"
+      }
+    },
+    {
+      "id": "organic_solvents",
+      "label": {
+        "vi": "Dung môi hữu cơ dễ cháy",
+        "en": "Flammable Organic Solvents",
+        "zh": "易燃有机溶剂"
+      },
+      "examples": {
+        "vi": "Methanol, Ethanol, IPA, Acetone, Toluene, Xylene, MEK",
+        "en": "Methanol, Ethanol, IPA, Acetone, Toluene, Xylene, MEK",
+        "zh": "甲醇、乙醇、异丙醇、丙酮、甲苯、二甲苯、丁酮 (MEK)"
+      }
+    },
+    {
+      "id": "active_metals",
+      "label": {
+        "vi": "Kim loại nhẹ / hoạt động & bột kim loại",
+        "en": "Active Light Metals & Metal Powders",
+        "zh": "活泼轻金属及金属粉末"
+      },
+      "examples": {
+        "vi": "Al, Zn, Mg, Fe bẩn / mạt kim loại",
+        "en": "Al, Zn, Mg, contaminated Fe / metal turnings",
+        "zh": "铝 (Al)、锌 (Zn)、镁 (Mg)、铁屑及金属粉末"
+      }
+    },
+    {
+      "id": "cyanides_sulfides",
+      "label": {
+        "vi": "Xyanua & Sulfide (Nhóm cảnh báo kho)",
+        "en": "Cyanides & Sulfides (Warehouse Alert Group)",
+        "zh": "氰化物与硫化物（仓库重点警示类）"
+      },
+      "examples": {
+        "vi": "Muối cyanide vô cơ, Na₂S / K₂S (kiểm soát đặc biệt)",
+        "en": "Inorganic cyanide salts, Na₂S / K₂S (strictly controlled)",
+        "zh": "无机氰化物盐类、硫化钠 (Na₂S) / 硫化钾（严格管控）"
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "groupA": "strong_acids",
+      "groupB": "strong_acids",
+      "severity": "caution",
+      "hazardCategory": "violent_exotherm",
+      "warningSummary": {
+        "vi": "Thận trọng giữa các phân nhóm axit: axit có tính oxy hóa/háo nước mạnh (HNO₃ đặc, H₂SO₄ đặc) tiếp xúc với axit hữu cơ (CH₃COOH) hoặc HCl có thể tỏa nhiệt mạnh, sinh hơi ăn mòn NOₓ/HCl.",
+        "en": "Caution across acid subclasses: oxidizing or dehydrating acids (conc. HNO₃, conc. H₂SO₄) contacting organic acids (CH₃COOH) or HCl can generate intense heat and corrosive NOₓ/HCl fumes.",
+        "zh": "酸类亚组间需谨慎：强氧化性或脱水性酸（浓硝酸、浓硫酸）与有机酸（乙酸）或盐酸接触可产生剧烈放热并释放腐蚀性氮氧化物/氯化氢气体。"
+      },
+      "storageRule": {
+        "vi": "Lưu trữ trong tủ chống ăn mòn có khay hứng tràn riêng (secondary containment ≥110% thể tích bình lớn nhất); tách riêng axit hữu cơ và axit oxy hóa mạnh (HNO₃) sang ngăn/khay độc lập, thông gió tốt.",
+        "en": "Store in corrosion-resistant cabinets with dedicated secondary containment (≥110% of largest container); segregate oxidizing acids (HNO₃) and organic acids on separate trays with local ventilation.",
+        "zh": "存放于带独立防泄漏托盘（容积≥最大容器110%）的耐腐蚀柜内；将强氧化性酸（如硝酸）与有机酸分盘隔离并保持良好通风。"
+      }
+    },
+    {
+      "groupA": "strong_acids",
+      "groupB": "strong_alkalis",
+      "severity": "incompatible",
+      "hazardCategory": "violent_exotherm",
+      "warningSummary": {
+        "vi": "NGUY HIỂM TỎA NHIỆT DỮ DỘI: Phản ứng trung hòa axit mạnh – kiềm mạnh giải phóng lượng nhiệt rất lớn tức thì, gây sôi trào, bắn tóe dung dịch ăn mòn và mù hơi axit/kiềm.",
+        "en": "VIOLENT EXOTHERM HAZARD: Rapid acid-base neutralization releases intense heat instantaneously, causing violent boiling, corrosive splashing, and hazardous mist.",
+        "zh": "剧烈放热危险：强酸与强碱中和反应会瞬间释放大量热量，导致剧烈沸腾、腐蚀性液体飞溅及酸碱雾扩散。"
+      },
+      "storageRule": {
+        "vi": "Tách biệt hoàn toàn sang tủ axit và tủ kiềm riêng biệt (không dùng chung khay hứng tràn hoặc đường ống thu gom tràn đổ); khoảng cách an toàn tối thiểu ≥ 1–3 m tùy quy mô kho theo TCVN 5507.",
+        "en": "Segregate completely into dedicated acid and alkali cabinets (never share secondary containment or spill drains); maintain minimum separation distance (≥1–3 m per warehouse scale and TCVN 5507).",
+        "zh": "必须分置于独立的酸柜与碱柜中（严禁共用防泄漏托盘或地沟排液）；依据TCVN 5507及库区规模保持至少1–3米隔离距离。"
+      }
+    },
+    {
+      "groupA": "strong_acids",
+      "groupB": "hypochlorites",
+      "severity": "incompatible",
+      "hazardCategory": "toxic_gas",
+      "warningSummary": {
+        "vi": "NGUY HIỂM KHÍ ĐỘC: Tiếp xúc giữa axit và dung dịch hypoclorit (nước Javel) giải phóng tức thì khí clo (Cl₂) độc hại, ăn mòn đường hô hấp nặng và có thể gây ngạt tử vong trong không gian kín.",
+        "en": "TOXIC GAS HAZARD: Contact between acids and hypochlorite (bleach) solutions rapidly liberates toxic, corrosive chlorine (Cl₂) gas, posing severe respiratory injury and fatal asphyxiation risks.",
+        "zh": "剧毒气体危险：酸类与次氯酸盐（漂白水）接触会迅速释放剧毒且强腐蚀性的氯气 (Cl₂)，在密闭空间可导致严重呼吸道损伤甚至窒息死亡。"
+      },
+      "storageRule": {
+        "vi": "Cấm tuyệt đối lưu trữ chung khay hoặc gần khu vực xả axit. Đặt nước Javel ở khu vực mát riêng biệt, có khay hứng tràn độc lập, cách xa khu axit tối thiểu 3 m và thông gió cưỡng bức.",
+        "en": "Strictly forbid co-storage or shared containment. Keep hypochlorites in a cool, separately bunded area at least 3 m away from all acids with forced exhaust ventilation.",
+        "zh": "严禁混存或共用防泄漏围堰。次氯酸盐须存放于阴凉、独立围堰区内，距所有酸类至少3米，并配备强制排风。"
+      }
+    },
+    {
+      "groupA": "strong_acids",
+      "groupB": "ammonia",
+      "severity": "incompatible",
+      "hazardCategory": "violent_exotherm",
+      "warningSummary": {
+        "vi": "NGUY HIỂM TỎA NHIỆT & HƠI KHÍ ĐỘC: Phản ứng giữa axit mạnh và dung dịch amoniac tỏa nhiệt mạnh, gây sôi bắn tóe và phát tán đám mây hơi amoniac/mù muối ăn mòn gây kích ứng phổi cấp.",
+        "en": "VIOLENT EXOTHERM & CORROSIVE FUME HAZARD: Strong acids react vigorously with aqueous ammonia, generating heat, splashing, and dense corrosive ammonia/salt aerosols.",
+        "zh": "剧烈放热与腐蚀性烟雾危险：强酸与氨水反应剧烈放热，引发沸腾飞溅并产生浓重刺激性氨雾及腐蚀性气溶胶。"
+      },
+      "storageRule": {
+        "vi": "Lưu trữ NH₃·H₂O trong tủ kiềm thông gió mát riêng biệt, tuyệt đối không đặt chung tủ hoặc chung khay hứng tràn với axit vô cơ/hữu cơ.",
+        "en": "Store aqueous ammonia in a cool, ventilated alkali cabinet completely separate from inorganic and organic acid cabinets and containment trays.",
+        "zh": "将氨水存放于阴凉通风的专用碱柜内，严禁与任何无机酸或有机酸同柜或共用接漏盘。"
+      }
+    },
+    {
+      "groupA": "strong_acids",
+      "groupB": "strong_oxidizers",
+      "severity": "incompatible",
+      "hazardCategory": "fire_explosion",
+      "warningSummary": {
+        "vi": "NGUY HIỂM CHÁY NỔ & TỎA NHIỆT: Hỗn hợp axit đặc (như H₂SO₄ hoặc axit hữu cơ CH₃COOH) với chất oxy hóa mạnh (KMnO₄, H₂O₂ ≥30%) có thể gây tỏa nhiệt dữ dội, tự bốc cháy hoặc tạo hợp chất peroxit/oxit dễ nổ.",
+        "en": "FIRE, EXPLOSION & EXOTHERM HAZARD: Concentrated acids (e.g., H₂SO₄ or organic CH₃COOH) contacting strong oxidizers (KMnO₄, H₂O₂ ≥30%) can trigger violent exotherm, spontaneous ignition, or explosive compounds.",
+        "zh": "火灾爆炸与放热危险：浓酸（如浓硫酸或乙酸）与强氧化剂（高锰酸钾、≥30%过氧化氢）接触可能引起剧烈放热、自燃或生成爆炸性物质。"
+      },
+      "storageRule": {
+        "vi": "Tách riêng chất oxy hóa mạnh vào tủ chống cháy chuyên dụng cho chất oxy hóa, có khay hứng tràn trơ (HDPE/thép không gỉ sạch), cách ly hoàn toàn khỏi axit hữu cơ và axit khử/axit sulfuric.",
+        "en": "Segregate strong oxidizers into a dedicated oxidizer cabinet with inert secondary containment, completely isolated from organic acids and dehydrating mineral acids.",
+        "zh": "将强氧化剂存放于专用防火防腐蚀氧化剂柜中，采用惰性材质接漏盘，与有机酸及浓硫酸等完全隔离。"
+      }
+    },
+    {
+      "groupA": "strong_acids",
+      "groupB": "organic_solvents",
+      "severity": "incompatible",
+      "hazardCategory": "fire_explosion",
+      "warningSummary": {
+        "vi": "NGUY HIỂM CHÁY NỔ: Axit khoáng mạnh (đặc biệt HNO₃ và H₂SO₄ đặc) phản ứng tỏa nhiệt mạnh với dung môi hữu cơ dễ cháy (cồn, xeton, hydrocacbon thơm), có nguy cơ bắt cháy, nổ bình hoặc sinh hơi độc.",
+        "en": "FIRE & EXPLOSION HAZARD: Strong mineral acids (especially HNO₃ and conc. H₂SO₄) react exothermically with flammable organic solvents (alcohols, ketones, aromatics), risking ignition, vessel rupture, or toxic fumes.",
+        "zh": "火灾与爆炸危险：强无机酸（尤其是硝酸和浓硫酸）与易燃有机溶剂（醇类、酮类、芳烃）可发生剧烈放热反应，存在起火、容器爆裂或产生有毒蒸汽的风险。"
+      },
+      "storageRule": {
+        "vi": "Lưu trữ dung môi dễ cháy trong tủ chống cháy chuẩn FM/NFPA (có tiếp địa), tách biệt hoàn toàn với tủ axit bằng khoảng cách tối thiểu ≥ 3 m hoặc vách ngăn chống cháy.",
+        "en": "Store flammable solvents in grounded FM/NFPA flammable-liquid safety cabinets, separated from acid storage by ≥ 3 m or fire-rated barriers.",
+        "zh": "易燃溶剂须存于带静电接地线的防爆安全柜内，与酸类储存区保持≥3米安全距离或设置防火隔墙。"
+      }
+    },
+    {
+      "groupA": "strong_acids",
+      "groupB": "active_metals",
+      "severity": "incompatible",
+      "hazardCategory": "fire_explosion",
+      "warningSummary": {
+        "vi": "NGUY HIỂM KHÍ HYDRO DỄ NỔ: Axit mạnh ăn mòn nhanh kim loại hoạt động (Al, Zn, Mg, Fe), giải phóng khí hydro (H₂) rất dễ cháy nổ khi tích tụ và đồng thời tỏa nhiệt làm tăng áp suất bình chứa.",
+        "en": "FLAMMABLE HYDROGEN EXPLOSION HAZARD: Strong acids rapidly corrode active metals (Al, Zn, Mg, Fe), evolving highly flammable hydrogen (H₂) gas and heat that can cause explosion or container rupture.",
+        "zh": "易燃氢气爆炸危险：强酸剧烈腐蚀活泼金属（铝、锌、镁、铁），释放极易燃易爆的氢气 (H₂) 并伴随放热，易引发爆炸或容器破裂。"
+      },
+      "storageRule": {
+        "vi": "Cấm đựng axit trong thùng kim loại không lót chống ăn mòn; tách rời khu bảo quản bột/phoi kim loại khỏi khu axit, thông gió liên tục và chống phát sinh tia lửa.",
+        "en": "Never store acids in unlined metal drums; keep active metal powders and turnings isolated from acid zones with continuous ventilation and spark-free controls.",
+        "zh": "严禁使用无防腐内衬的金属桶盛装强酸；金属粉末及碎屑须与酸区严格隔离，保持持续通风并防止火花。"
+      }
+    },
+    {
+      "groupA": "strong_acids",
+      "groupB": "cyanides_sulfides",
+      "severity": "incompatible",
+      "hazardCategory": "toxic_gas",
+      "warningSummary": {
+        "vi": "CẢNH BÁO CỰC KỲ NGUY HIỂM — KHÍ ĐỘC TỬ VONG: Chỉ cần tiếp xúc vi lượng với axit, muối xyanua hoặc sulfide giải phóng ngay khí hydro xyanua (HCN) hoặc hydro sulfua (H₂S) cực độc, gây tử vong nhanh chóng.",
+        "en": "EXTREME LETHAL GAS HAZARD: Even trace acid contact with cyanide or sulfide salts immediately liberates lethal hydrogen cyanide (HCN) or hydrogen sulfide (H₂S) gas.",
+        "zh": "极度致命毒气危险：氰化物或硫化物一旦与酸类微量接触，即刻释放剧毒致死性氰化氢 (HCN) 或硫化氢 (H₂S) 气体。"
+      },
+      "storageRule": {
+        "vi": "Cách ly tuyệt đối trong kho/tủ khóa độc lập có biển cảnh báo hóa chất độc hại theo Nghị định 25/2026/NĐ-CP; tuyệt đối không đặt trong cùng phòng hoặc cùng hệ thống thoát nước với bất kỳ loại axit nào.",
+        "en": "Isolate in a dedicated locked toxic-chemical cabinet/room per Decree 25/2026/ND-CP; never share a room, secondary containment, or drainage system with any acid.",
+        "zh": "依据第25/2026/NĐ-CP号法令存于独立上锁的有毒化学品专用库/柜中，严禁与任何酸类同室存放或共用排水系统。"
+      }
+    },
+    {
+      "groupA": "strong_alkalis",
+      "groupB": "strong_alkalis",
+      "severity": "compatible",
+      "hazardCategory": "none",
+      "warningSummary": {
+        "vi": "Tương thích về mặt hóa học khi bảo quản chung nhóm kiềm mạnh (NaOH, KOH). Tuy nhiên vẫn cần tránh ẩm, khí CO₂ (gây kết tủa cacbonat) và tránh pha trộn trực tiếp gây tỏa nhiệt.",
+        "en": "Chemically compatible for co-storage within the strong alkalis group (NaOH, KOH). Still protect from moisture, CO₂ absorption, and inadvertent dilution heat.",
+        "zh": "同属强碱类（NaOH、KOH）化学相容性良好，但仍需防潮、防止吸收二氧化碳变质，并避免直接混合产生溶解热。"
+      },
+      "storageRule": {
+        "vi": "Lưu trữ trong bao bì HDPE kín hoặc thép không gỉ phù hợp, đặt trên khay hứng tràn chống kiềm (PP/HDPE), tránh dùng vật liệu nhôm/kẽm.",
+        "en": "Store in tightly sealed HDPE or compatible stainless containers inside alkali-resistant (PP/HDPE) secondary containment; never use aluminum or zinc containers.",
+        "zh": "存放于密封良好的高密度聚乙烯 (HDPE) 或兼容不锈钢容器内，置于耐碱防泄漏托盘（PP/HDPE）上，禁用铝或锌质容器。"
+      }
+    },
+    {
+      "groupA": "strong_alkalis",
+      "groupB": "hypochlorites",
+      "severity": "caution",
+      "hazardCategory": "pressure_rupture",
+      "warningSummary": {
+        "vi": "Thận trọng: Nước Javel thương mại thường có NaOH ổn định pH, nên tương thích ở nồng độ thấp, nhưng thêm kiềm đặc gây tỏa nhiệt làm đẩy nhanh phân hủy NaOCl và giải phóng khí O₂ gây tăng áp.",
+        "en": "Caution: Commercial NaOCl contains trace NaOH stabilizer, but mixing with concentrated alkali generates heat that accelerates hypochlorite decomposition and oxygen pressure buildup.",
+        "zh": "注意：工业次氯酸钠虽含少量氢氧化钠稳定剂，但与浓碱混合会放热并加速次氯酸盐分解，释放氧气导致容器内压升高。"
+      },
+      "storageRule": {
+        "vi": "Bảo quản trên khay hứng tràn riêng trong khu vực mát, tránh ánh sáng trực tiếp; không xả chung đường ống kín và luôn kiểm tra nắp thông hơi của can NaOCl.",
+        "en": "Keep on separate secondary containment in a cool, dark area; avoid closed-line mixing and verify vented caps on NaOCl drums.",
+        "zh": "置于阴凉避光处的独立防泄漏托盘上；避免在密闭管道中混合，并检查次氯酸钠桶的透气阀盖。"
+      }
+    },
+    {
+      "groupA": "strong_alkalis",
+      "groupB": "ammonia",
+      "severity": "caution",
+      "hazardCategory": "toxic_gas",
+      "warningSummary": {
+        "vi": "Thận trọng khí NH₃: Kiềm mạnh làm giảm độ tan và đẩy khí amoniac (NH₃) thoát ra mạnh từ dung dịch NH₃·H₂O, gây tăng áp suất hơi, kích ứng mắt/hô hấp nặng và nguy cơ phồng nổ bình.",
+        "en": "Caution — Ammonia Gas Release: Strong alkalis salt out dissolved NH₃ from aqueous ammonia, sharply increasing vapor pressure, toxic inhalation risk, and container overpressure.",
+        "zh": "注意氨气逸出：强碱会降低氨的溶解度，促使氨水快速释放刺激性氨气 (NH₃)，增加蒸气压、吸入中毒及容器超压风险。"
+      },
+      "storageRule": {
+        "vi": "Tách riêng dung dịch amoniac vào khu mát, thông gió cưỡng bức; không để chung khay hứng tràn với xút vảy/xút đặc phát nhiệt khi gặp ẩm.",
+        "en": "Keep aqueous ammonia in a cool, forced-ventilated zone; do not share spill trays with solid/concentrated caustics that generate heat on moisture contact.",
+        "zh": "将氨水存放于阴凉且强制通风的区域；勿与遇湿放热的固体或浓强碱共用防泄漏托盘。"
+      }
+    },
+    {
+      "groupA": "strong_alkalis",
+      "groupB": "strong_oxidizers",
+      "severity": "caution",
+      "hazardCategory": "violent_exotherm",
+      "warningSummary": {
+        "vi": "Thận trọng phân hủy tỏa nhiệt: Kiềm mạnh xúc tác phản ứng phân hủy nhanh hydro peroxit (H₂O₂) giải phóng lượng lớn nhiệt và khí oxy (O₂), dễ gây sôi trào hoặc nổ áp suất kín.",
+        "en": "Caution — Exothermic Decomposition: Strong alkalis catalyze rapid decomposition of hydrogen peroxide (H₂O₂), releasing heat and oxygen gas that can cause boil-over or pressure rupture.",
+        "zh": "注意放热分解：强碱会催化过氧化氢 (H₂O₂) 迅速分解，释放大量热量和氧气，易引起沸溢或密闭容器超压爆裂。"
+      },
+      "storageRule": {
+        "vi": "Tách biệt tủ kiềm và tủ chất oxy hóa (đặc biệt H₂O₂ ≥30%); sử dụng khay hứng tràn riêng biệt và tránh nhiễm chéo dụng cụ lấy mẫu.",
+        "en": "Segregate alkali and oxidizer cabinets (especially H₂O₂ ≥30%); use dedicated secondary containment and never share transfer scoops or pumps.",
+        "zh": "将强碱柜与强氧化剂柜（尤其是≥30% H₂O₂）分开设置；使用独立防泄漏托盘，严禁混用取样工具或泵。"
+      }
+    },
+    {
+      "groupA": "strong_alkalis",
+      "groupB": "organic_solvents",
+      "severity": "caution",
+      "hazardCategory": "fire_explosion",
+      "warningSummary": {
+        "vi": "Thận trọng cháy nổ & phản ứng tỏa nhiệt: Kiềm mạnh có thể gây trùng hợp tỏa nhiệt với xeton (Acetone, MEK) hoặc thủy phân este/dung môi halogen hóa, phát sinh nhiệt và hơi dung môi dễ cháy.",
+        "en": "Caution — Exotherm & Flammability: Strong alkalis can trigger exothermic condensation/polymerization with ketones (Acetone, MEK) or react with halogenated/ester solvents, generating heat and flammable vapors.",
+        "zh": "注意放热与易燃风险：强碱可引发酮类（丙酮、MEK）放热缩合/聚合或与卤代/酯类溶剂反应，产生热量及易燃蒸汽。"
+      },
+      "storageRule": {
+        "vi": "Không lưu trữ kiềm ăn mòn trong tủ dung môi dễ cháy; duy trì khoảng cách tối thiểu ≥ 2–3 m và khay hứng tràn tách biệt.",
+        "en": "Do not store corrosive alkalis inside flammable solvent cabinets; maintain ≥ 2–3 m separation and separate spill containment.",
+        "zh": "严禁将腐蚀性碱类存放在易燃溶剂柜内；保持≥2–3米隔离距离并使用独立接漏盘。"
+      }
+    },
+    {
+      "groupA": "strong_alkalis",
+      "groupB": "active_metals",
+      "severity": "incompatible",
+      "hazardCategory": "fire_explosion",
+      "warningSummary": {
+        "vi": "NGUY HIỂM KHÍ HYDRO DỄ NỔ: Kiềm mạnh phản ứng dữ dội với kim loại lưỡng tính/hoạt động (Al, Zn, Mg) khi có mặt ẩm, tỏa nhiệt và sinh khí hydro (H₂) dễ cháy nổ, đồng thời ăn mòn thủng vật chứa nhôm.",
+        "en": "HYDROGEN EXPLOSION HAZARD: Strong alkalis react vigorously with amphoteric/active metals (Al, Zn, Mg) in the presence of moisture, generating heat, flammable hydrogen (H₂) gas, and rapid vessel failure.",
+        "zh": "氢气爆炸危险：强碱在有水或潮湿条件下与两性/活泼金属（铝、锌、镁）剧烈反应，产生热量及易燃易爆氢气 (H₂)，并会腐蚀穿孔铝制容器。"
+      },
+      "storageRule": {
+        "vi": "Cấm tuyệt đối đựng NaOH/KOH trong bồn, can hoặc dùng phụ kiện bằng nhôm, kẽm, hợp kim nhẹ; cách ly hoàn toàn khỏi khu chứa bột/mạt kim loại.",
+        "en": "Strictly forbid aluminum, zinc, or light-alloy drums, valves, or scoops for NaOH/KOH; keep fully isolated from metal powders and turnings.",
+        "zh": "严禁使用铝、锌或轻合金容器、阀门或工具盛装/接触NaOH或KOH；与金属粉末及碎屑严格隔离。"
+      }
+    },
+    {
+      "groupA": "strong_alkalis",
+      "groupB": "cyanides_sulfides",
+      "severity": "caution",
+      "hazardCategory": "toxic_gas",
+      "warningSummary": {
+        "vi": "Thận trọng quản lý kho độc: Dù môi trường kiềm giúp ổn định ion cyanide/sulfide không bay hơi thành HCN/H₂S, việc để chung với kiềm thường làm tăng rủi ro nhầm lẫn thao tác, tỏa nhiệt khi gặp ẩm hoặc hấp thụ CO₂ làm giảm pH bề mặt.",
+        "en": "Warehouse Toxicity Caution: Although alkaline pH stabilizes cyanide/sulfide ions, co-storage with general alkalis increases handling mix-up, moisture-heat, and surface carbonation hazards.",
+        "zh": "仓库剧毒管控警示：尽管碱性条件可抑制氰化物/硫化物释放有毒气体，但与普通碱类混存会增加误操作、遇湿放热及表面碳酸化风险。"
+      },
+      "storageRule": {
+        "vi": "Lưu giữ xyanua/sulfide trong tủ khóa kiểm soát đặc biệt riêng biệt theo Nghị định 25/2026/NĐ-CP, tách khỏi khu cấp phát kiềm thông thường.",
+        "en": "Keep cyanides and sulfides in a separate locked, access-controlled toxic cabinet per Decree 25/2026/ND-CP, isolated from routine alkali dispensing areas.",
+        "zh": "依据第25/2026/NĐ-CP号法令将氰化物与硫化物存于独立上锁的剧毒专柜中，与常规碱类领用区隔离。"
+      }
+    },
+    {
+      "groupA": "hypochlorites",
+      "groupB": "hypochlorites",
+      "severity": "caution",
+      "hazardCategory": "pressure_rupture",
+      "warningSummary": {
+        "vi": "Thận trọng tự phân hủy tăng áp: Dung dịch NaOCl tự phân hủy theo thời gian, đặc biệt khi nóng hoặc có ánh sáng/tạp kim loại, giải phóng khí oxy (O₂) làm phồng hoặc vỡ can đóng kín hoàn toàn.",
+        "en": "Caution — Self-Decomposition Pressure: NaOCl slowly decomposes—accelerated by heat, UV light, or trace metal impurities—evolving oxygen gas that can bulge or burst sealed containers.",
+        "zh": "注意自发分解超压：次氯酸钠溶液会随时间缓慢分解，遇热、光照或微量金属杂质时会加速分解并释放氧气，导致完全密封的容器鼓胀破裂。"
+      },
+      "storageRule": {
+        "vi": "Sử dụng can HDPE tối màu có nắp thông hơi (vented cap), đặt nơi mát < 25–30°C, tránh ánh nắng trực tiếp và xếp trên khay hứng tràn riêng.",
+        "en": "Use opaque HDPE drums fitted with vented caps; store cool (< 25–30°C) away from sunlight on dedicated secondary containment.",
+        "zh": "采用带透气阀盖的避光HDPE桶盛装，存放于阴凉（<25–30°C）、避光处并置于专用防泄漏托盘上。"
+      }
+    },
+    {
+      "groupA": "hypochlorites",
+      "groupB": "ammonia",
+      "severity": "incompatible",
+      "hazardCategory": "toxic_gas",
+      "warningSummary": {
+        "vi": "NGUY HIỂM KHÍ ĐỘC CHLORAMIN & CHÁY NỔ: Trộn hoặc để rò rỉ tiếp xúc giữa nước Javel (NaOCl) và dung dịch amoniac tạo ra khí chloramin cực độc gây tổn thương phổi cấp và có thể hình thành nitơ triclorua không bền dễ nổ.",
+        "en": "TOXIC CHLORAMINE & EXPLOSION HAZARD: Contact between hypochlorite bleach and ammonia generates toxic chloramine vapors causing acute lung injury and potentially unstable, explosive nitrogen trichloride.",
+        "zh": "剧毒氯胺气体与爆炸危险：次氯酸钠漂白水与氨水接触会产生剧毒氯胺气体（导致急性肺损伤），并可能生成极不稳定的爆炸性三氯化氮。"
+      },
+      "storageRule": {
+        "vi": "Cấm tuyệt đối lưu trữ chung hoặc vệ sinh nối tiếp không xả rửa sạch; tách xa khu chứa NH₃·H₂O tối thiểu ≥ 3 m với thông gió cưỡng bức độc lập.",
+        "en": "Strictly forbid co-storage or sequential cleaning without thorough flushing; maintain ≥ 3 m separation from aqueous ammonia with independent ventilation.",
+        "zh": "严禁混存或未彻底冲洗即交替使用进行清洁；与氨水储存区保持≥3米隔离并配备独立排风。"
+      }
+    },
+    {
+      "groupA": "hypochlorites",
+      "groupB": "strong_oxidizers",
+      "severity": "caution",
+      "hazardCategory": "pressure_rupture",
+      "warningSummary": {
+        "vi": "Thận trọng phản ứng oxy hóa – khử giải phóng khí: Tuy đều là chất oxy hóa, nhưng NaOCl tiếp xúc với H₂O₂ gây phản ứng tỏa nhiệt nhanh và giải phóng ồ ạt khí oxy (O₂), dễ gây trào bọt và vỡ bình kín.",
+        "en": "Caution — Rapid Oxygen Evolution: Although both are oxidizers, NaOCl contacting H₂O₂ reacts rapidly with heat and vigorous O₂ gas evolution, risking boil-over and vessel overpressure.",
+        "zh": "注意剧烈放氧超压：虽同属氧化剂，但次氯酸钠与过氧化氢接触会迅速放热并释放大量氧气，易引发喷溅和容器超压。"
+      },
+      "storageRule": {
+        "vi": "Đặt NaOCl trên khay hứng tràn riêng biệt với khu chứa H₂O₂ và KMnO₄; không dùng chung bơm, phễu hay ống chiết rót.",
+        "en": "Keep NaOCl on separate secondary containment trays from H₂O₂ and KMnO₄; dedicate separate pumps, funnels, and transfer lines.",
+        "zh": "次氯酸钠须与过氧化氢、高锰酸钾分置不同防泄漏托盘；严禁共用泵、漏斗或输液管线。"
+      }
+    },
+    {
+      "groupA": "hypochlorites",
+      "groupB": "organic_solvents",
+      "severity": "incompatible",
+      "hazardCategory": "fire_explosion",
+      "warningSummary": {
+        "vi": "NGUY HIỂM CHÁY NỔ & HƠI ĐỘC: Hypoclorit là chất oxy hóa mạnh phản ứng tỏa nhiệt với dung môi hữu cơ (cồn, acetone, toluene...), có nguy cơ bốc cháy, nổ bình chứa hoặc tạo sản phẩm clo hóa độc hại.",
+        "en": "FIRE & TOXIC VAPOR HAZARD: Hypochlorites react exothermically with flammable organic solvents (alcohols, acetone, toluene), creating fire/explosion risks and toxic chlorinated vapors.",
+        "zh": "火灾爆炸与有毒蒸汽危险：次氯酸盐作为强氧化剂可与有机溶剂（醇、丙酮、甲苯等）剧烈放热反应，引发起火、容器爆裂或生成有毒氯代副产物。"
+      },
+      "storageRule": {
+        "vi": "Cách ly hoàn toàn với tủ dung môi dễ cháy (khoảng cách ≥ 3 m hoặc vách ngăn chống cháy), tránh rò rỉ tiếp xúc vật liệu hữu cơ dễ cháy như gỗ, mùn cưa, giẻ lau.",
+        "en": "Completely isolate from flammable solvent cabinets (≥ 3 m or fire barrier) and keep away from combustible organics such as wood pallets, sawdust, and rags.",
+        "zh": "与易燃溶剂柜完全隔离（≥3米或设防火隔墙），避免泄漏接触木托盘、锯末或抹布等可燃有机物。"
+      }
+    },
+    {
+      "groupA": "hypochlorites",
+      "groupB": "active_metals",
+      "severity": "incompatible",
+      "hazardCategory": "pressure_rupture",
+      "warningSummary": {
+        "vi": "NGUY HIỂM PHÂN HỦY TĂNG ÁP & ĂN MÒN: Kim loại và ion kim loại (Fe, Cu, Al, Zn) xúc tác mạnh quá trình phân hủy NaOCl giải phóng khí O₂ gây nổ áp suất, đồng thời bị ăn mòn rỗ thủng nhanh.",
+        "en": "PRESSURE RUPTURE & CORROSION HAZARD: Metals and metal ions (Fe, Cu, Al, Zn) catalyze violent NaOCl decomposition releasing O₂ gas pressure while undergoing rapid pitting corrosion.",
+        "zh": "超压爆裂与腐蚀危险：金属及金属离子（铁、铜、铝、锌）会强烈催化次氯酸钠分解并释放氧气导致超压爆裂，同时金属自身发生快速点蚀穿孔。"
+      },
+      "storageRule": {
+        "vi": "Tuyệt đối chỉ dùng vật liệu nhựa HDPE/PVC/PP hoặc titan phù hợp; không sử dụng thùng sắt/nhôm, van đồng thau hay dụng cụ kim loại thường.",
+        "en": "Use only compatible HDPE, PVC, PP, or titanium wetted parts; forbid steel/aluminum drums, brass valves, or common metal tools.",
+        "zh": "仅限使用兼容的HDPE、PVC、PP或钛材质组件；严禁使用铁桶、铝桶、黄铜阀门或普通金属工具。"
+      }
+    },
+    {
+      "groupA": "hypochlorites",
+      "groupB": "cyanides_sulfides",
+      "severity": "incompatible",
+      "hazardCategory": "toxic_gas",
+      "warningSummary": {
+        "vi": "NGUY HIỂM KHÍ ĐỘC & PHẢN ỨNG DỮ DỘI: Tiếp xúc trực tiếp không kiểm soát giữa hypoclorit đậm đặc và xyanua/sulfide gây oxy hóa tỏa nhiệt mạnh, có thể giải phóng khí xyanogen clorua (CNCl) hoặc khí lưu huỳnh cực độc.",
+        "en": "TOXIC GAS & VIOLENT REACTION HAZARD: Uncontrolled contact between concentrated hypochlorites and cyanides/sulfides causes violent exothermic oxidation, potentially releasing lethal cyanogen chloride (CNCl) or toxic sulfur gases.",
+        "zh": "剧毒气体与剧烈反应危险：高浓度次氯酸盐与氰化物/硫化物非受控接触会发生剧烈放热氧化反应，可能释放剧毒氯化氰 (CNCl) 或含硫毒气。"
+      },
+      "storageRule": {
+        "vi": "Lưu trữ cách ly hoàn toàn trong hai khu vực tách biệt; mọi quy trình xử lý chất thải công nghiệp phải có thiết kế chuyên biệt và kiểm soát pH tự động.",
+        "en": "Store in completely separate, isolated zones; any authorized industrial waste treatment must follow engineered, pH-controlled procedures.",
+        "zh": "必须存放于完全隔离的不同区域；任何合规工业废水处理均须严格按工程设计与自动pH控制规程执行。"
+      }
+    },
+    {
+      "groupA": "ammonia",
+      "groupB": "ammonia",
+      "severity": "caution",
+      "hazardCategory": "pressure_rupture",
+      "warningSummary": {
+        "vi": "Thận trọng áp suất hơi cao: Dung dịch NH₃·H₂O dễ bay hơi mạnh khi nhiệt độ môi trường tăng (như kho xưởng mùa nóng), tạo áp suất trong bình kín và phóng thích hơi khai độc gây cay mắt, bỏng hô hấp.",
+        "en": "Caution — High Vapor Pressure: Aqueous ammonia readily off-gasses NH₃ as ambient temperature rises, building internal drum pressure and releasing pungent, corrosive vapors.",
+        "zh": "注意高蒸气压：环境温度升高时氨水极易挥发释放刺激性氨气，导致密闭容器内压升高并带来灼伤眼睛及呼吸道的风险。"
+      },
+      "storageRule": {
+        "vi": "Bảo quản nơi râm mát (< 25°C), thông gió cưỡng bức hút thấp/cao phù hợp, mở nắp chậm trong tủ hút khi sử dụng.",
+        "en": "Store in a cool (< 25°C), mechanically ventilated area; open containers slowly inside a fume hood.",
+        "zh": "存放于阴凉（<25°C）且机械通风良好的区域；使用时应在通风橱内缓慢开启容器。"
+      }
+    },
+    {
+      "groupA": "ammonia",
+      "groupB": "strong_oxidizers",
+      "severity": "incompatible",
+      "hazardCategory": "fire_explosion",
+      "warningSummary": {
+        "vi": "NGUY HIỂM CHÁY NỔ: Dung dịch amoniac phản ứng mạnh hoặc gây nổ khi tiếp xúc với chất oxy hóa mạnh (H₂O₂ ≥30%, KMnO₄, HNO₃ đặc), giải phóng nhiệt lớn, khí N₂/O₂ và nguy cơ cháy.",
+        "en": "FIRE & EXPLOSION HAZARD: Aqueous ammonia reacts vigorously or explosively with strong oxidizers (H₂O₂ ≥30%, KMnO₄, conc. HNO₃), liberating heat, N₂/O₂ gases, and fire hazards.",
+        "zh": "火灾与爆炸危险：氨水与强氧化剂（≥30%过氧化氢、高锰酸钾、浓硝酸）接触可发生剧烈或爆炸性反应，释放大量热量及气体并引发燃烧。"
+      },
+      "storageRule": {
+        "vi": "Cách ly hoàn toàn khỏi tủ chất oxy hóa (khoảng cách ≥ 3 m), dùng khay hứng tràn độc lập và không dùng chung hệ thống hút khí cục bộ dễ phản ứng.",
+        "en": "Isolate completely from oxidizer storage (≥ 3 m separation) with independent secondary containment and separate exhaust paths.",
+        "zh": "与氧化剂储存区完全隔离（≥3米），配备独立防泄漏托盘及独立排风系统。"
+      }
+    },
+    {
+      "groupA": "ammonia",
+      "groupB": "organic_solvents",
+      "severity": "caution",
+      "hazardCategory": "fire_explosion",
+      "warningSummary": {
+        "vi": "Thận trọng cháy & phản ứng tỏa nhiệt: Hơi amoniac (bản thân khí NH₃ có giới hạn cháy nổ ở nồng độ cao) làm tăng nguy cơ ăn mòn/cháy trong tủ dung môi và phản ứng tỏa nhiệt với anđehit hoặc một số xeton.",
+        "en": "Caution — Flammability & Reactivity: Ammonia vapors add corrosion and flammability hazards in solvent cabinets and react exothermically with aldehydes and certain reactive solvents.",
+        "zh": "注意易燃与反应危险：氨气在溶剂柜内会加剧腐蚀与燃爆风险，并可与醛类及部分活性有机溶剂发生放热反应。"
+      },
+      "storageRule": {
+        "vi": "Đặt NH₃·H₂O trong tủ kiềm ăn mòn thông gió riêng, không đặt chung tủ chống cháy chứa dung môi hữu cơ hoặc formalin.",
+        "en": "Keep aqueous ammonia in a ventilated corrosive-alkali cabinet, separate from flammable-solvent or formalin cabinets.",
+        "zh": "将氨水存放于通风的耐腐蚀碱柜内，勿与易燃溶剂或福尔马林同柜存放。"
+      }
+    },
+    {
+      "groupA": "ammonia",
+      "groupB": "active_metals",
+      "severity": "incompatible",
+      "hazardCategory": "fire_explosion",
+      "warningSummary": {
+        "vi": "NGUY HIỂM ĂN MÒN PHỨC HỢP & KHÍ HYDRO: Amoniac ăn mòn nhanh đồng, hợp kim đồng (đồng thau/đồng đỏ), kẽm, nhôm (và tạo phức nhạy nổ với bạc/thủy ngân), làm hỏng vật chứa và giải phóng khí dễ cháy.",
+        "en": "CORROSION & EXPLOSION HAZARD: Aqueous ammonia rapidly corrodes copper, brass, zinc, and aluminum (and forms shock-sensitive complexes with silver/mercury), compromising containment and evolving flammable gas.",
+        "zh": "腐蚀与爆炸危险：氨水会迅速腐蚀铜、黄铜、锌和铝（并与银/汞形成撞击敏感的爆炸性络合物），损坏容器并释放易燃气体。"
+      },
+      "storageRule": {
+        "vi": "Không dùng bồn, đường ống, van bằng đồng, đồng thau, kẽm hoặc nhôm; chỉ dùng HDPE, thủy tinh hoặc thép không gỉ phù hợp, cách ly khu bột kim loại.",
+        "en": "Forbid copper, brass, zinc, or aluminum drums, pipes, or valves; use only HDPE, glass, or compatible stainless steel away from metal powders.",
+        "zh": "严禁使用铜、黄铜、锌或铝制容器、管路及阀门；仅用HDPE、玻璃或兼容不锈钢，并与金属粉末区隔离。"
+      }
+    },
+    {
+      "groupA": "ammonia",
+      "groupB": "cyanides_sulfides",
+      "severity": "caution",
+      "hazardCategory": "toxic_gas",
+      "warningSummary": {
+        "vi": "Thận trọng chồng chéo khí độc: Cả hai nhóm đều tiềm ẩn nguy cơ phát tán khí độc đường hô hấp khi có sự cố; việc để chung gây cản trở ứng cứu tràn đổ và tăng nguy cơ thao tác nhầm lẫn.",
+        "en": "Caution — Overlapping Inhalation Hazards: Both groups pose acute toxic vapor risks during spills; co-storage complicates emergency response and increases handling mix-up hazards.",
+        "zh": "注意叠加吸入毒害：两组物质在泄漏时均会带来急性有毒气体吸入风险，混存将增加应急处置难度与误操作风险。"
+      },
+      "storageRule": {
+        "vi": "Giữ xyanua/sulfide trong tủ khóa độc lập dành riêng cho hóa chất độc kiểm soát đặc biệt, tách khỏi dung dịch NH₃·H₂O.",
+        "en": "Keep cyanides and sulfides in a separate locked toxic-chemical cabinet isolated from aqueous ammonia.",
+        "zh": "将氰化物与硫化物存放于独立上锁的有毒化学品专用柜中，与氨水隔离。"
+      }
+    },
+    {
+      "groupA": "strong_oxidizers",
+      "groupB": "strong_oxidizers",
+      "severity": "caution",
+      "hazardCategory": "fire_explosion",
+      "warningSummary": {
+        "vi": "Thận trọng giữa các phân nhóm oxy hóa: Chất oxy hóa peroxit (H₂O₂) và permanganat (KMnO₄) hoặc axit oxy hóa (HNO₃) có thể phản ứng dữ dội với nhau nếu lẫn tạp, gây phân hủy tỏa nhiệt và nổ áp suất.",
+        "en": "Caution across oxidizer subclasses: Peroxides (H₂O₂) and permanganates (KMnO₄) or oxidizing acids (HNO₃) can violently decompose one another on contact, causing intense heat and pressure rupture.",
+        "zh": "强氧化剂亚组间须谨慎：过氧化物 (H₂O₂) 与高锰酸钾 (KMnO₄) 或氧化性酸（硝酸）接触可引发剧烈催化分解、高热及超压爆裂。"
+      },
+      "storageRule": {
+        "vi": "Phân khay riêng cho từng chất oxy hóa (tách riêng H₂O₂, KMnO₄ rắn và HNO₃ lỏng), đặt trên khay hứng tràn không cháy, tránh bụi hữu cơ và kim loại.",
+        "en": "Segregate individual oxidizer subclasses onto separate non-combustible spill trays (separating liquid H₂O₂, solid KMnO₄, and HNO₃), free from organic dust and metals.",
+        "zh": "按亚组将过氧化氢液体、高锰酸钾固体与硝酸分开放置于不燃防泄漏托盘上，远离有机粉尘及金属。"
+      }
+    },
+    {
+      "groupA": "strong_oxidizers",
+      "groupB": "organic_solvents",
+      "severity": "incompatible",
+      "hazardCategory": "fire_explosion",
+      "warningSummary": {
+        "vi": "NGUY HIỂM CHÁY NỔ NGHIÊM TRỌNG: Chất oxy hóa mạnh (H₂O₂ ≥30%, KMnO₄, HNO₃ đặc) cung cấp oxy làm dung môi hữu cơ dễ cháy bùng phát hỏa hoạn dữ dội hoặc tự kích nổ ngay cả khi không có nguồn lửa ngoài.",
+        "en": "SEVERE FIRE & EXPLOSION HAZARD: Strong oxidizers (H₂O₂ ≥30%, KMnO₄, conc. HNO₃) vigorously support combustion and can spontaneously ignite or explosively react with flammable organic solvents.",
+        "zh": "严重火灾与爆炸危险：强氧化剂（≥30% H₂O₂、KMnO₄、浓硝酸）可引发易燃有机溶剂剧烈燃烧、甚至在无外部火源下发生自燃或爆炸。"
+      },
+      "storageRule": {
+        "vi": "Cách ly tuyệt đối giữa kho/tủ chất oxy hóa và tủ dung môi dễ cháy (khoảng cách tối thiểu ≥ 3–5 m hoặc tường ngăn cháy theo TCVN 5507); cấm dùng pallet gỗ hoặc vật thấm hút hữu cơ.",
+        "en": "Strictly separate oxidizer storage from flammable-solvent cabinets (≥ 3–5 m or fire-rated wall per TCVN 5507); forbid wooden pallets or combustible absorbents.",
+        "zh": "氧化剂区与易燃溶剂柜必须严格隔离（依据TCVN 5507保持≥3–5米或设防火墙）；严禁使用木托盘或可燃吸液材料。"
+      }
+    },
+    {
+      "groupA": "strong_oxidizers",
+      "groupB": "active_metals",
+      "severity": "incompatible",
+      "hazardCategory": "fire_explosion",
+      "warningSummary": {
+        "vi": "NGUY HIỂM CHÁY NỔ DỮ DỘI: Bột kim loại hoạt động (Al, Mg, Zn) hoặc kim loại bẩn tiếp xúc chất oxy hóa mạnh gây phân hủy xúc tác tức thì (với H₂O₂) hoặc cháy nổ nhiệt độ rất cao (với KMnO₄/HNO₃).",
+        "en": "VIOLENT FIRE & EXPLOSION HAZARD: Active metal powders (Al, Mg, Zn) or contaminated metals contacting strong oxidizers trigger rapid catalytic decomposition (H₂O₂) or intense pyrotechnic-like ignition.",
+        "zh": "剧烈燃爆危险：活泼金属粉末（铝、镁、锌）或受污染金属与强氧化剂接触会引发剧烈催化分解（如H₂O₂）或极高温度的爆燃反应。"
+      },
+      "storageRule": {
+        "vi": "Cấm lưu trữ chung; giữ bột kim loại trong hộp kín chống ẩm ở khu riêng biệt và dùng khay hứng tràn bằng nhựa trơ/thủy tinh sạch cho chất oxy hóa.",
+        "en": "Forbid co-storage; keep metal powders in dry, sealed containers in a separate zone and use clean inert plastic/glass containment for oxidizers.",
+        "zh": "严禁混存；金属粉末须密封防潮存于独立区域，氧化剂须使用洁净惰性塑料或玻璃材质接漏盘。"
+      }
+    },
+    {
+      "groupA": "strong_oxidizers",
+      "groupB": "cyanides_sulfides",
+      "severity": "incompatible",
+      "hazardCategory": "violent_exotherm",
+      "warningSummary": {
+        "vi": "NGUY HIỂM TỎA NHIỆT & KHÍ ĐỘC: Chất oxy hóa mạnh phản ứng tỏa nhiệt dữ dội với xyanua và sulfide, làm tăng nguy cơ cháy nổ và phát tán hơi khí độc hại trong sự cố rò rỉ.",
+        "en": "VIOLENT EXOTHERM & TOXIC RELEASE HAZARD: Strong oxidizers react violently and exothermically with cyanides and sulfides, creating fire/explosion and toxic off-gassing hazards.",
+        "zh": "剧烈放热与毒气释放危险：强氧化剂与氰化物及硫化物可发生剧烈放热反应，带来火灾爆炸及有毒气体扩散风险。"
+      },
+      "storageRule": {
+        "vi": "Cách ly tuyệt đối trong kho độc khóa riêng và kho chất oxy hóa riêng; tuyệt đối không đặt gần nhau hoặc chung tuyến xử lý tràn đổ.",
+        "en": "Keep strictly isolated in separate locked toxic and oxidizer storage rooms/cabinets with zero shared spill routes.",
+        "zh": "必须分置于完全独立上锁的剧毒专库与氧化剂专库中，严禁共用任何防泄漏通道。"
+      }
+    },
+    {
+      "groupA": "organic_solvents",
+      "groupB": "organic_solvents",
+      "severity": "caution",
+      "hazardCategory": "fire_explosion",
+      "warningSummary": {
+        "vi": "Thận trọng cháy nổ hơi dung môi: Hơi dung môi dễ cháy (Methanol, Acetone, Toluene, MEK...) nặng hơn không khí, dễ lan tỏa dọc mặt sàn và bắt cháy bởi tia lửa tĩnh điện nếu không tiếp địa.",
+        "en": "Caution — Flammable Vapor Accumulation: Flammable solvent vapors are heavier than air, travel along floors, and can ignite from static sparks without grounding/bonding.",
+        "zh": "注意易燃蒸汽积聚：多数有机溶剂蒸汽比空气重，易沿地面扩散，若未静电接地则极易被静电火花引燃。"
+      },
+      "storageRule": {
+        "vi": "Bảo quản trong tủ chống cháy đạt chuẩn có thông gió phù hợp, nối tiếp địa và đẳng thế (grounding & bonding) khi sang chiết từ phuy 200 L; cách xa nguồn nhiệt/tia lửa.",
+        "en": "Store in approved flammable-liquid safety cabinets; enforce grounding and bonding during drum transfers and eliminate all ignition sources.",
+        "zh": "存放于合规防爆安全柜内，从200升铁桶倒料时必须严格执行静电接地与等电位跨接，远离一切火源。"
+      }
+    },
+    {
+      "groupA": "organic_solvents",
+      "groupB": "active_metals",
+      "severity": "caution",
+      "hazardCategory": "fire_explosion",
+      "warningSummary": {
+        "vi": "Thận trọng tia lửa & bụi nổ: Va chạm dụng cụ kim loại tạo tia lửa hoặc bụi kim loại hoạt động (Mg, Al) gặp ẩm/cồn có thể giải phóng khí dễ cháy và kích nổ hơi dung môi hữu cơ.",
+        "en": "Caution — Sparks & Combustible Dust: Metal tool sparks or reactive metal dusts (Mg, Al) contacting moisture/alcohols can evolve hydrogen and ignite flammable solvent vapors.",
+        "zh": "注意机械火花与粉尘爆炸：金属工具撞击火花或活泼金属粉尘（镁、铝）遇水/醇可产生氢气并引燃易燃有机溶剂蒸汽。"
+      },
+      "storageRule": {
+        "vi": "Dùng dụng cụ không phát tia lửa (non-sparking tools) tại khu dung môi; bảo quản bột kim loại ở kho khô ráo tách biệt khỏi tủ dung môi dễ cháy.",
+        "en": "Use non-sparking tools in solvent zones; store reactive metal powders in a dry cabinet separated from flammable liquid storage.",
+        "zh": "在溶剂区使用防爆无火花工具；活泼金属粉末须存放于干燥独立区域，远离易燃溶剂柜。"
+      }
+    },
+    {
+      "groupA": "organic_solvents",
+      "groupB": "cyanides_sulfides",
+      "severity": "incompatible",
+      "hazardCategory": "toxic_gas",
+      "warningSummary": {
+        "vi": "NGUY HIỂM KHÓI ĐỘC KHI HỎA HOẠN: Nếu dung môi dễ cháy bùng phát lửa gần khu chứa xyanua/sulfide, nhiệt độ cao và nước chữa cháy nhiễm axit nhẹ sẽ tạo đám mây khí HCN/SO₂/H₂S cực độc, cản trở nghiêm trọng công tác cứu hỏa.",
+        "en": "LETHAL FIRE-SMOKE HAZARD: Fire involving flammable solvents near cyanides/sulfides generates lethal HCN, SO₂, or H₂S smoke and severely endangers firefighting operations.",
+        "zh": "火灾剧毒烟雾危险：易燃溶剂若在氰化物/硫化物附近起火，高温及灭火水可能导致致命氰化氢、二氧化硫或硫化氢毒烟扩散，严重危及消防救援。"
+      },
+      "storageRule": {
+        "vi": "Cách ly hoàn toàn tủ khóa hóa chất độc khỏi kho dung môi dễ cháy; không bố trí xyanua/sulfide trong vùng nguy cơ cháy cao.",
+        "en": "Strictly separate locked toxic-chemical storage from flammable-solvent zones; never place cyanides or sulfides inside high-fire-load areas.",
+        "zh": "将上锁剧毒专柜与易燃溶剂区彻底隔离，严禁将氰化物或硫化物置于高火灾荷载区域内。"
+      }
+    },
+    {
+      "groupA": "active_metals",
+      "groupB": "active_metals",
+      "severity": "caution",
+      "hazardCategory": "fire_explosion",
+      "warningSummary": {
+        "vi": "Thận trọng cháy bụi kim loại & ẩm: Bột hoặc mạt kim loại mịn (Mg, Al, Zn) dễ bắt cháy, khó dập bằng nước (vì sinh thêm khí H₂ gây nổ mạnh hơn) và có thể tự nóng khi ẩm bẩn.",
+        "en": "Caution — Metal Dust & Moisture Hazard: Fine metal powders/turnings (Mg, Al, Zn) present combustible dust hazards, react with water/moisture to evolve H₂, and cannot be extinguished with water.",
+        "zh": "注意金属粉尘与遇湿危险：细金属粉末或碎屑（镁、铝、锌）具有可燃粉尘爆炸风险，遇水会生成氢气加剧爆炸，切忌用水灭火。"
+      },
+      "storageRule": {
+        "vi": "Bảo quản khô ráo trong thùng kín nhãn rõ ràng, trang bị chất chữa cháy đám cháy loại D (bột khô chuyên dụng cho kim loại), tuyệt đối tránh nước và độ ẩm cao.",
+        "en": "Store dry in tightly sealed labeled containers; equip storage with Class D dry-powder fire extinguishers and keep strictly free from water/moisture.",
+        "zh": "干燥密封存放并明确标识，配备适用于金属火灾的D类干粉灭火器，严防进水或受潮。"
+      }
+    },
+    {
+      "groupA": "active_metals",
+      "groupB": "cyanides_sulfides",
+      "severity": "caution",
+      "hazardCategory": "toxic_gas",
+      "warningSummary": {
+        "vi": "Thận trọng nhiễm bẩn & phản ứng ẩm: Bụi kim loại ẩm hoặc gỉ bẩn có thể làm tăng nguy cơ phát sinh khí độc hoặc hình thành cặn muối kim loại nhạy cảm khi lưu trữ chung với xyanua/sulfide.",
+        "en": "Caution — Moisture & Residue Hazard: Moist or contaminated metal dusts stored near cyanides/sulfides increase toxic gas and hazardous residue risks.",
+        "zh": "注意受潮与残留风险：潮湿或受污染金属粉尘与氰化物/硫化物混存会增加有毒气体及危险金属盐残留风险。"
+      },
+      "storageRule": {
+        "vi": "Giữ bột kim loại ở kho vật tư khô riêng, tách biệt hoàn toàn với tủ khóa bảo quản hóa chất độc xyanua/sulfide.",
+        "en": "Keep metal powders in a separate dry materials cabinet completely isolated from locked cyanide/sulfide toxic storage.",
+        "zh": "将金属粉末存放于独立的干燥物料柜内，与上锁的氰化物/硫化物剧毒柜完全隔离。"
+      }
+    },
+    {
+      "groupA": "cyanides_sulfides",
+      "groupB": "cyanides_sulfides",
+      "severity": "caution",
+      "hazardCategory": "toxic_gas",
+      "warningSummary": {
+        "vi": "Thận trọng cực cao — Nhóm hóa chất độc kiểm soát đặc biệt: Xyanua và sulfide tuyệt đối không được tiếp xúc với độ ẩm cao, CO₂ trong không khí ẩm hoặc vết axit vì có thể phóng thích từ từ khí HCN/H₂S cực độc.",
+        "en": "High Caution — Strictly Controlled Toxins: Cyanides and sulfides must be kept bone-dry and sealed from humid air/CO₂ or trace acidity to prevent slow toxic HCN/H₂S release.",
+        "zh": "高度警示——严格管控剧毒类：氰化物与硫化物必须绝对干燥密封保存，防止接触潮湿空气中的二氧化碳或微量酸性物质而缓慢释放剧毒HCN/H₂S气体。"
+      },
+      "storageRule": {
+        "vi": "Khóa hai lớp, kiểm soát xuất nhập chặt chẽ theo Luật Hóa chất 69/2025/QH15 & Nghị định 25/2026/NĐ-CP; đặt trên khay khô ráo có thông gió hút độc lập và cảm biến khí HCN/H₂S; kiểm tra tương thích nội nhóm theo SDS nhà cung cấp.",
+        "en": "Store under double-lock inventory control per Chemical Law 69/2025/QH15 & Decree 25/2026/ND-CP on dry containment with dedicated exhaust and HCN/H₂S gas detectors; verify intra-group compatibility per supplier SDS.",
+        "zh": "依据《化学品法》69/2025/QH15及第25/2026/NĐ-CP号法令实行双锁双人领用管理；置于干燥托盘上，配备独立排风与HCN/H₂S气体报警器，并请以供应商SDS为准核对组内相容性。"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-26",
+  "nguon": [
+    {
+      "name": "GESTIS Substance Database (IFA, Germany)",
+      "url": "https://gestis-database.dguv.de/",
+      "note": "Chemical reactivity, incompatibility, and storage classification reference"
+    },
+    {
+      "name": "NOAA CAMEO Chemicals Reactivity Matrix",
+      "url": "https://cameochemicals.noaa.gov/",
+      "note": "Reactive chemical group pairwise hazard predictions"
+    },
+    {
+      "name": "TCVN 5507:2002 & Nghị định 25/2026/NĐ-CP (Luật Hóa chất 69/2025/QH15)",
+      "refId": "TCVN 5507:2002 / NĐ 25/2026/NĐ-CP",
+      "note": "Quy chuẩn an toàn trong sản xuất, kinh doanh, sử dụng, bảo quản và vận chuyển hóa chất nguy hiểm tại Việt Nam"
+    }
+  ]
+}

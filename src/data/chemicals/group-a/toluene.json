@@ -1,0 +1,536 @@
+{
+  "id": "toluene",
+  "group": "A",
+  "dataCompleteness": "scaffold",
+  "category": "organic_solvent",
+  "aqueousDilutionSupported": false,
+  "aqueousDilutionNote": {
+    "vi": "Toluene thực tế KHÔNG TAN trong nước (~0,52 g/L ở 20 °C) và nhẹ hơn nước (0,867 g/mL), tạo lớp dung môi dễ cháy nổi trên mặt nước; do đó tính năng tính toán pha loãng nước bị tắt có chủ đích.",
+    "en": "Toluene is practically IMMISCIBLE with water (~0.52 g/L at 20 °C) and less dense than water (0.867 g/mL), forming a separate flammable floating layer; aqueous dilution calculations are intentionally disabled.",
+    "zh": "甲苯实际不溶于水（20 °C 时溶解度约 0.52 g/L）且密度小于水（0.867 g/mL），会漂浮在水面形成易燃有机相；因此本系统已禁用其水溶液稀释计算。"
+  },
+  "identity": {
+    "name": {
+      "vi": "Toluene (Metylbenzen)",
+      "en": "Toluene",
+      "zh": "甲苯"
+    },
+    "chineseGb": {
+      "hanzi": "甲苯",
+      "pinyin": "jiǎběn",
+      "gbStandardRef": "GB/T 3405-2010 / GB 12268-2012"
+    },
+    "iupacName": "Methylbenzene",
+    "tradeNames": {
+      "vi": ["Toluene", "Toluol", "Metylbenzen", "Dung môi pha sơn Toluene"],
+      "en": ["Toluene", "Methylbenzene", "Toluol", "Phenylmethane"],
+      "zh": ["甲苯", "甲基苯", "工业甲苯"]
+    },
+    "formula": "C6H5CH3",
+    "formulaDisplay": "C₆H₅CH₃",
+    "smiles": "Cc1ccccc1",
+    "pubchemCid": 1140,
+    "cas": "108-88-3",
+    "hsCode": "2902.30.00",
+    "unNumber": "UN1294",
+    "ghs": {
+      "signalWord": "danger",
+      "pictograms": ["GHS02", "GHS07", "GHS08"],
+      "hStatements": [
+        {
+          "code": "H225",
+          "text": {
+            "vi": "Chất lỏng và hơi rất dễ cháy",
+            "en": "Highly flammable liquid and vapor",
+            "zh": "高度易燃液体和蒸气"
+          }
+        },
+        {
+          "code": "H304",
+          "text": {
+            "vi": "Có thể gây tử vong nếu nuốt phải và lọt vào đường hô hấp (viêm phổi hóa chất)",
+            "en": "May be fatal if swallowed and enters airways (aspiration hazard)",
+            "zh": "吞咽及进入呼吸道可能致命"
+          }
+        },
+        {
+          "code": "H315",
+          "text": {
+            "vi": "Gây kích ứng da",
+            "en": "Causes skin irritation",
+            "zh": "造成皮肤刺激"
+          }
+        },
+        {
+          "code": "H336",
+          "text": {
+            "vi": "Có thể gây buồn ngủ hoặc chóng mặt",
+            "en": "May cause drowsiness or dizziness",
+            "zh": "可能引起昏昏欲睡或眩晕"
+          }
+        },
+        {
+          "code": "H361d",
+          "text": {
+            "vi": "Nghi ngờ gây hại cho thai nhi",
+            "en": "Suspected of damaging the unborn child",
+            "zh": "怀疑对胎儿造成伤害"
+          }
+        },
+        {
+          "code": "H373",
+          "text": {
+            "vi": "Có thể gây tổn thương các cơ quan (hệ thần kinh trung ương, thính giác) khi phơi nhiễm kéo dài hoặc lặp lại",
+            "en": "May cause damage to organs (central nervous system, auditory system) through prolonged or repeated exposure",
+            "zh": "长期或反复接触可能对器官（中枢神经系统、听觉系统）造成损害"
+          }
+        }
+      ],
+      "pStatements": [
+        {
+          "code": "P210",
+          "text": {
+            "vi": "Tránh xa nguồn nhiệt, bề mặt nóng, tia lửa, ngọn lửa trần và các nguồn gây cháy khác. Cấm hút thuốc",
+            "en": "Keep away from heat, hot surfaces, sparks, open flames and other ignition sources. No smoking",
+            "zh": "远离热源、热表面、火花、明火及其他点火源。禁止吸烟"
+          }
+        },
+        {
+          "code": "P243",
+          "text": {
+            "vi": "Thực hiện biện pháp phòng ngừa chống phóng tĩnh điện (nối đất đẳng thế)",
+            "en": "Take precautionary measures against static discharge (bond and ground)",
+            "zh": "采取防静电措施（静电跨接与接地）"
+          }
+        },
+        {
+          "code": "P260",
+          "text": {
+            "vi": "Không hít hơi dung môi",
+            "en": "Do not breathe vapors",
+            "zh": "不要吸入蒸气"
+          }
+        },
+        {
+          "code": "P280",
+          "text": {
+            "vi": "Đeo găng tay chống dung môi thơm (Viton/PVA/4H), kính bảo hộ và mặt nạ phòng hơi hữu cơ khi cần",
+            "en": "Wear aromatic-resistant gloves (Viton/PVA/4H), eye protection, and organic vapor respirator as required",
+            "zh": "戴耐芳烃手套（氟橡胶/聚乙烯醇/复合膜）、防护眼镜，必要时佩戴有机蒸气呼吸器"
+          }
+        },
+        {
+          "code": "P301+P310",
+          "text": {
+            "vi": "NẾU NUỐT PHẢI: Gọi ngay trung tâm chống độc/bác sĩ. KHÔNG gây nôn",
+            "en": "IF SWALLOWED: Immediately call a POISON CENTER/doctor. Do NOT induce vomiting",
+            "zh": "如误吞咽：立即呼叫中毒控制中心或医生，切勿催吐"
+          }
+        }
+      ]
+    }
+  },
+  "structure": {
+    "svg2dPath": "structures/2d/toluene.svg",
+    "sdf3dPath": "structures/3d/toluene.sdf",
+    "bondType": {
+      "vi": "Vòng thơm benzen liên hợp (π) gắn một nhóm thế metyl (-CH₃)",
+      "en": "Conjugated aromatic benzene ring (π-system) substituted with one methyl (-CH₃) group",
+      "zh": "共轭芳香苯环（π体系）连接一个甲基（-CH₃）取代基"
+    },
+    "molecularGeometry": {
+      "vi": "Vòng thơm 6 cạnh phẳng (cacbon sp²) và nhóm metyl tứ diện (sp³)",
+      "en": "Planar six-membered aromatic ring (sp² carbons) with a tetrahedral methyl group (sp³)",
+      "zh": "六元芳环呈平面构型（sp²杂化），甲基呈四面体构型（sp³杂化）"
+    },
+    "polarity": {
+      "vi": "Không phân cực / phân cực rất yếu (momen lưỡng cực ~0,36 D), không trộn lẫn với nước",
+      "en": "Non-polar / very weakly polar (dipole moment ~0.36 D), immiscible with water",
+      "zh": "非极性/极弱极性分子（偶极矩约 0.36 D），不溶于水"
+    }
+  },
+  "properties": {
+    "molarMass": 92.141,
+    "appearance": {
+      "vi": "Chất lỏng trong suốt không màu, mùi thơm ngọt hắc đặc trưng của hydrocacbon thơm",
+      "en": "Clear colorless liquid with a sweet, pungent aromatic hydrocarbon odor",
+      "zh": "无色透明液体，具有特征性芳烃甜香刺激气味"
+    },
+    "density": {
+      "vi": "0,867 g/mL ở 20 °C",
+      "en": "0.867 g/mL at 20 °C",
+      "zh": "0.867 g/mL（20 °C）"
+    },
+    "meltingPoint": {
+      "vi": "-95,0 °C",
+      "en": "-95.0 °C",
+      "zh": "-95.0 °C"
+    },
+    "boilingPoint": {
+      "vi": "110,6 °C",
+      "en": "110.6 °C",
+      "zh": "110.6 °C"
+    },
+    "solubilityInWater": {
+      "vi": "Thực tế không tan: ~0,52 g/L ở 20 °C (tách lớp nổi trên mặt nước)",
+      "en": "Practically insoluble: ~0.52 g/L at 20 °C (forms an upper organic layer)",
+      "zh": "几乎不溶：20 °C 时约 0.52 g/L（分层漂浮于水面之上）"
+    },
+    "ph": {
+      "vi": "Không áp dụng (dung môi hữu cơ không phân ly trong nước)",
+      "en": "Not applicable (non-aqueous, non-ionizing organic solvent)",
+      "zh": "不适用（非水溶性非电离有机溶剂）"
+    },
+    "vaporPressure": {
+      "vi": "2,9 kPa ở 20 °C",
+      "en": "2.9 kPa at 20 °C",
+      "zh": "2.9 kPa（20 °C）"
+    },
+    "flashPoint": {
+      "vi": "4 °C (cốc kín)",
+      "en": "4 °C (closed cup)",
+      "zh": "4 °C（闭杯）"
+    },
+    "explosiveLimits": {
+      "vi": "1,1 – 7,1% thể tích trong không khí",
+      "en": "1.1 – 7.1% vol in air",
+      "zh": "空气中爆炸极限：1.1 – 7.1%（体积分数）"
+    }
+  },
+  "commercialGrades": {
+    "commonConcentrations": [
+      {
+        "label": {
+          "vi": "Toluene công nghiệp / tinh khiết 99,5% w/w",
+          "en": "Industrial / Technical Toluene 99.5% w/w",
+          "zh": "工业/试剂级甲苯 99.5% w/w"
+        },
+        "massPercent": 99.5,
+        "molarityApprox": 9.36,
+        "densityAt20C": 0.867
+      }
+    ],
+    "purityGrades": [
+      {
+        "grade": "AR / HPLC (≥ 99.8%)",
+        "description": {
+          "vi": "Cần kiểm tra theo SDS của nhà cung cấp (hàm lượng benzen vết cực thấp, khan nước)",
+          "en": "Verify per supplier SDS (ultra-low trace benzene and low moisture)",
+          "zh": "请以供应商SDS为准（极低痕量苯杂质及低水分）"
+        }
+      },
+      {
+        "grade": "Industrial / Nitration Grade (≥ 99.5%)",
+        "description": {
+          "vi": "Cần kiểm tra theo SDS của nhà cung cấp (dùng cho sơn phủ, keo dán, mực in)",
+          "en": "Verify per supplier SDS (for paints, coatings, adhesives, and printing inks)",
+          "zh": "请以供应商SDS为准（用于涂料、油漆、胶黏剂及油墨）"
+        }
+      }
+    ],
+    "standards": ["GB/T 3405-2010", "ASTM D841", "ACS Reagent Grade"],
+    "conversionTable": [
+      { "massPercent": 99.5, "densityGPerMl": 0.867, "gPerL": 862.7, "molPerL": 9.36 }
+    ]
+  },
+  "dilutionParams": {
+    "maxCommercialMassPercent": 99.9,
+    "maxCommercialMolarity": 9.41,
+    "molarHeatOfDilutionKjPerMol": 0,
+    "additionOrder": "not_applicable",
+    "additionOrderRule": {
+      "vi": "Không áp dụng pha loãng với nước vì toluene không tan trong nước (~0,52 g/L ở 20 °C). Không xả hoặc trộn toluene với nước thải sinh hoạt.",
+      "en": "Aqueous dilution is not applicable because toluene is immiscible with water (~0.52 g/L at 20 °C). Do not dilute or flush into aqueous drains.",
+      "zh": "不适用加水稀释，因甲苯不溶于水（20 °C 时约 0.52 g/L）。严禁向水体或排水管稀释倾倒。"
+    },
+    "recommendedContainers": {
+      "vi": "Thủy tinh borosilicate, thép cacbon, thép không gỉ 304/316 hoặc phuy kim loại kín CÓ NỐI ĐẤT CHỐNG TĨNH ĐIỆN",
+      "en": "Borosilicate glass, carbon steel, or 304/316 stainless steel drums with BONDED & GROUNDED static control",
+      "zh": "硼硅玻璃、碳钢或 304/316 不锈钢容器，且必须配备静电跨接与接地"
+    },
+    "incompatibleContainers": {
+      "vi": "Nhựa HDPE thông thường (thẩm thấu và biến dạng dài hạn), PVC, polystyrene, ABS, cao su tự nhiên và cao su nitrile",
+      "en": "Standard HDPE (long-term permeation/distortion), PVC, polystyrene, ABS, natural rubber, and nitrile rubber",
+      "zh": "普通 HDPE（长期储存易渗透变形）、PVC、聚苯乙烯、ABS、天然橡胶及丁腈橡胶"
+    },
+    "requiresFumeHood": true,
+    "requiresIceBathThresholdDeltaT": 30,
+    "requiredPpeIds": ["goggles", "gloves_butyl", "labcoat", "respirator", "fumehood"]
+  },
+  "industrialProduction": {
+    "processName": {
+      "vi": "Reforming xúc tác naphtha dầu mỏ và trích ly hợp chất thơm (BTX)",
+      "en": "Catalytic Reforming of Petroleum Naphtha and BTX Extraction",
+      "zh": "石油石脑油催化重整及芳烃抽提工艺（BTX）"
+    },
+    "feedstocks": {
+      "vi": "Phân đoạn naphtha dầu mỏ và khí hydro tuần hoàn",
+      "en": "Petroleum naphtha feedstock and recycle hydrogen",
+      "zh": "石油石脑油原料及循环氢气"
+    },
+    "overallEquation": "C₇H₁₄ (methylcyclohexane) → C₆H₅CH₃ + 3H₂",
+    "blockDiagramSteps": [
+      {
+        "stepTitle": {
+          "vi": "1. Reforming tạo hỗn hợp BTX",
+          "en": "1. Catalytic Reforming to BTX Reformate",
+          "zh": "1. 催化重整生成 BTX 重整油"
+        },
+        "description": {
+          "vi": "Chuyển hóa hydrocacbon naphthen/parafin thành hỗn hợp giàu benzen, toluen và xylen.",
+          "en": "Converts naphthene and paraffin hydrocarbons into an aromatics-rich BTX stream.",
+          "zh": "将环烷烃与烷烃转化为富含苯、甲苯、二甲苯的芳烃重整产物。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "2. Trích ly và chưng cất phân đoạn",
+          "en": "2. Solvent Extraction and Fractional Distillation",
+          "zh": "2. 芳烃抽提与分馏精制"
+        },
+        "description": {
+          "vi": "Tách phần hydrocacbon thơm khỏi parafin bằng dung môi trích ly, sau đó chưng cất tách riêng phân đoạn toluen tinh khiết ≥ 99,5%.",
+          "en": "Separates aromatics from non-aromatics via extraction and fractionates high-purity (≥99.5%) toluene.",
+          "zh": "通过溶剂抽提分离芳烃与非芳烃，再经分馏塔精馏得到 ≥99.5% 甲苯。"
+        }
+      }
+    ],
+    "economicSignificance": {
+      "vi": "Dung môi thơm chủ lực không thể thay thế trong nhiều công thức sơn phủ công nghiệp, keo dán giày da và sản xuất hóa chất trung gian (TDI cho mút xốp PU).",
+      "en": "Key aromatic solvent in industrial coatings and footwear adhesives, and precursor for toluene diisocyanate (TDI) in polyurethane foams.",
+      "zh": "工业涂料、制鞋胶黏剂的核心芳烃溶剂，也是聚氨酯泡沫原料甲苯二异氰酸酯（TDI）的重要前体。"
+    }
+  },
+  "applications": {
+    "byIndustry": [
+      {
+        "industry": {
+          "vi": "Sơn phủ công nghiệp, gỗ nội thất & mực in",
+          "en": "Industrial Coatings, Wood Finishing & Printing Inks",
+          "zh": "工业涂料、木器涂装及印刷油墨"
+        },
+        "role": {
+          "vi": "Dung môi hòa tan nhựa alkyd, PU, nitrocellulose và điều chỉnh độ nhớt phun sơn",
+          "en": "Dissolves alkyd, PU, and nitrocellulose resins and adjusts spray-coating viscosity",
+          "zh": "溶解醇酸、聚氨酯及硝基树脂并调节喷涂黏度"
+        }
+      },
+      {
+        "industry": {
+          "vi": "Keo dán da giày, cao su & hóa chất trung gian",
+          "en": "Footwear Adhesives, Rubber & Chemical Intermediates",
+          "zh": "制鞋胶黏剂、橡胶及化工中间体"
+        },
+        "role": {
+          "vi": "Dung môi pha keo dán đế giày (keo vàng) và tổng hợp TDI, axit benzoic",
+          "en": "Solvent for neoprene/rubber footwear adhesives and synthesis of TDI and benzoic acid",
+          "zh": "氯丁橡胶鞋用胶黏剂溶剂及 TDI、苯甲酸合成原料"
+        }
+      }
+    ],
+    "vietnamAndDongNaiContext": {
+      "vi": "Tại Đồng Nai (các KCN Biên Hòa 1 & 2, Amata, Long Bình, Hố Nai, Trảng Bom), toluene tiêu thụ khối lượng lớn trong các nhà máy sản xuất sơn – mực in, gỗ xuất khẩu và gia công giày da. Cần đặc biệt kiểm soát nguy cơ TĨNH ĐIỆN khi bơm rót và tuân thủ quy định TIỀN CHẤT Nhóm 2.",
+      "en": "In Dong Nai (Bien Hoa 1 & 2, Amata, Long Binh, Ho Nai, Trang Bom industrial parks), toluene is consumed in large volumes by paint/ink, wood-furniture, and footwear plants, requiring strict static-electricity control during pumping and Group 2 precursor compliance.",
+      "zh": "在同奈省各工业园区（边和一/二、Amata、隆平、虎奈、壮 Bom），甲苯大量用于涂料油墨、木制家具及制鞋厂；泵送分装时须严防静电积聚，并遵守第二类前体管控规定。"
+    }
+  },
+  "degradationAndStorage": {
+    "mechanism": {
+      "vi": "Ổn định hóa học trong điều kiện kín bình thường; tuy nhiên có độ dẫn điện cực thấp nên dễ tích tụ điện tích tĩnh điện nguy hiểm khi khuấy trộn, lọc hoặc bơm chảy qua đường ống.",
+      "en": "Chemically stable in sealed storage; however, its very low electrical conductivity causes dangerous static charge accumulation during pumping, filtering, or splashing transfer.",
+      "zh": "密封储存下化学性质稳定；但因电导率极低，在泵送、过滤或飞溅灌装过程中极易积聚危险静电。"
+    },
+    "visualSigns": {
+      "vi": "Bình thường không màu; nếu ngả vàng hoặc đục có thể do nhiễm bẩn nước, cặn rỉ thùng thép hoặc nhựa bị hòa tan.",
+      "en": "Normally colorless; yellowing or cloudiness indicates moisture ingress, drum rust, or leached plasticizer/resin.",
+      "zh": "正常为无色透明；若变黄或浑浊多因进水、铁桶锈蚀或溶入塑料溶出物所致。"
+    },
+    "acceleratingFactors": {
+      "vi": "Nhiệt độ cao làm tăng áp suất hơi; lưu trữ trong bao bì nhựa không tương thích làm thôi nhiễm và thẩm thấu hơi.",
+      "en": "Elevated temperature increases vapor pressure; incompatible plastic containers cause vapor permeation and container softening.",
+      "zh": "高温会增大蒸气压；使用不兼容塑料容器会导致蒸气渗透及桶体软化。"
+    },
+    "storageInstructions": {
+      "vi": "Lưu trữ trong phuy kim loại hoặc kho bồn chuyên dụng phòng nổ, mát và thông gió cưỡng bức sàn thấp; bắt buộc nối đất đẳng thế toàn bộ đường ống/phuy khi chiết rót, tránh xa chất oxy hóa mạnh và quản lý khóa sổ theo diện tiền chất.",
+      "en": "Store in grounded metal drums or EX-rated tanks with low-level ventilation; bond and ground all transfer equipment; segregate from strong oxidizers and lock under precursor inventory controls.",
+      "zh": "存于带低位排风的防爆金属桶库或专用储罐；分装管道和桶体须全部静电接地与跨接；远离强氧化剂并按前体物上锁管理。"
+    },
+    "shelfLife": {
+      "vi": "Cần kiểm tra theo SDS của nhà cung cấp (thường 24–36 tháng trong phuy kim loại niêm phong kín)",
+      "en": "Verify per supplier SDS (typically 24–36 months in sealed metal drums)",
+      "zh": "请以供应商SDS为准（密封金属桶内通常为 24–36 个月）"
+    }
+  },
+  "operationalRisks": [
+    {
+      "mistake": {
+        "vi": "Bơm chuyển hoặc rót tự do (splash filling) toluene vào can nhựa hoặc phuy không nối đất trong xưởng sơn Đồng Nai",
+        "en": "Splash-filling or pumping toluene into plastic jerrycans or ungrounded drums in coating workshops",
+        "zh": "在涂料车间未作静电接地即向塑料桶或铁桶高位喷溅灌装甲苯"
+      },
+      "consequence": {
+        "vi": "Phóng tia lửa tĩnh điện kích nổ hỗn hợp hơi toluene – không khí (LEL chỉ 1,1%), gây hỏa hoạn bùng phát dữ dội.",
+        "en": "Static spark discharge ignites the toluene-air mixture (LEL only 1.1%), causing catastrophic flash fires and explosions.",
+        "zh": "静电放电火花引燃甲苯蒸气混合气（爆炸下限仅 1.1%），引发剧烈闪燃和爆炸事故。"
+      },
+      "correctWay": {
+        "vi": "Dùng phuy/can dẫn điện nối đất đẳng thế, dùng ống rót ngập đáy (dip tube) và khống chế tốc độ dòng chảy an toàn.",
+        "en": "Use conductive bonded/grounded containers, submerged fill pipes (dip tubes), and controlled low transfer flow rates.",
+        "zh": "使用带静电跨接和接地的导电金属容器，采用液下插底管加注并控制流速。"
+      }
+    },
+    {
+      "mistake": {
+        "vi": "Đeo găng tay cao su nitrile mỏng thông thường hoặc rửa tay trực tiếp bằng toluene sau khi pha sơn",
+        "en": "Wearing thin disposable nitrile gloves or washing paint off bare hands with toluene",
+        "zh": "佩戴普通薄丁腈手套操作，或直接用甲苯洗手去漆"
+      },
+      "consequence": {
+        "vi": "Toluene xuyên qua nitrile rất nhanh và hấp thu qua da, gây viêm da mất mỡ và tích lũy độc tính thần kinh/sinh sản (H361d, H373).",
+        "en": "Toluene rapidly permeates thin nitrile and absorbs through skin, causing defatting dermatitis and systemic neuro/reproductive toxicity (H361d, H373).",
+        "zh": "甲苯迅速穿透薄丁腈手套并经皮吸收，引发脱脂性皮炎及神经/生殖系统蓄积毒性（H361d、H373）。"
+      },
+      "correctWay": {
+        "vi": "Dùng găng chuyên dụng chống dung môi thơm (Viton, PVA hoặc 4H/Silver Shield) và chỉ tẩy rửa da bằng xà phòng – nước ấm chuyên dụng.",
+        "en": "Use aromatic-rated gloves (Viton, PVA, or 4H/Silver Shield) and clean skin only with soap and water/hand cleanser.",
+        "zh": "佩戴耐芳烃专用手套（氟橡胶、PVA 或 4H 复合膜），严禁用溶剂洗手，仅使用专业洗手液与温水清洁。"
+      }
+    }
+  ],
+  "incompatibilitySummary": [
+    {
+      "targetGroup": {
+        "vi": "Chất oxy hóa mạnh (HNO₃ đặc, H₂SO₄ bốc khói, KMnO₄, CrO₃, Cl₂, perclorat)",
+        "en": "Strong oxidizers (conc. HNO₃, fuming H₂SO₄, KMnO₄, CrO₃, Cl₂, perchlorates)",
+        "zh": "强氧化剂（浓硝酸、发烟硫酸、高锰酸钾、三氧化铬、氯气、高氯酸盐）"
+      },
+      "hazardWarning": {
+        "vi": "Phản ứng oxy hóa tỏa nhiệt mãnh liệt, nguy cơ cháy nổ tức thì.",
+        "en": "Violent exothermic reaction with immediate fire and explosion hazard.",
+        "zh": "发生剧烈氧化放热反应，存在即时起火和爆炸风险。"
+      }
+    },
+    {
+      "targetGroup": {
+        "vi": "Nhựa, cao su không kháng dung môi thơm (PVC, PS, cao su tự nhiên)",
+        "en": "Non-resistant plastics and elastomers (PVC, PS, natural rubber)",
+        "zh": "不耐芳烃塑料与橡胶（PVC、聚苯乙烯、天然橡胶）"
+      },
+      "hazardWarning": {
+        "vi": "Làm trương nở, mềm nhũn hoặc hòa tan gây rò rỉ đường ống/van đệm.",
+        "en": "Causes rapid swelling, softening, or dissolution leading to seal and hose failure.",
+        "zh": "导致快速溶胀、软化或溶解，引发密封件及软管泄漏失效。"
+      }
+    }
+  ],
+  "safety": {
+    "mandatoryPpe": {
+      "vi": "Kính bảo hộ chống văng bắn, găng tay Viton hoặc 4H/PVA (lưu ý butyl/nitrile thông thường có thời gian thấm ngắn — cần kiểm tra bảng kháng hóa chất), quần áo chống tĩnh điện, mặt nạ lọc hơi hữu cơ (khi thông gió không đảm bảo < TWA).",
+      "en": "Chemical splash goggles, Viton or 4H/PVA gloves (standard nitrile/butyl break through quickly—verify chemical resistance chart), anti-static garments, and organic-vapor respirator if airborne levels approach OEL.",
+      "zh": "防化学护目镜、氟橡胶（Viton）或 4H/PVA 手套（普通丁腈/丁基穿透时间较短，需核对耐化表）、防静电服，超限值时佩戴有机蒸气防毒面具。"
+    },
+    "ventilationAndEmergencyEquipment": {
+      "vi": "Tủ hút hoặc buồng phun sơn phòng nổ hút tầng thấp (hơi nặng gấp ~3,2 lần không khí!), cảm biến LEL và vòi rửa mắt/tắm khẩn cấp.",
+      "en": "Explosion-proof fume hood or paint-booth downdraft exhaust (vapor ~3.2× heavier than air!), LEL detectors, and eyewash/safety shower.",
+      "zh": "防爆通风橱或喷漆房低位抽排系统（蒸气约为空气 3.2 倍重！）、LEL 气体报警器及紧急洗眼淋浴器。"
+    },
+    "firstAid": {
+      "eye": {
+        "vi": "Rửa mắt ngay bằng nước sạch ít nhất 15 phút; chuyển khám bác sĩ nếu còn đau rát.",
+        "en": "Flush eyes with water for at least 15 minutes; seek medical evaluation if irritation persists.",
+        "zh": "立即用清水冲洗眼睛至少 15 分钟；若仍有刺激请就医。"
+      },
+      "skin": {
+        "vi": "Cởi bỏ quần áo nhiễm toluene (nguy cơ cháy và hấp thu qua da), rửa sạch da bằng xà phòng và nước ấm.",
+        "en": "Remove contaminated clothing immediately (fire and dermal absorption risk); wash skin thoroughly with soap and warm water.",
+        "zh": "立即脱去污染衣物（防起火及经皮吸收），用肥皂和温水彻底清洗皮肤。"
+      },
+      "inhalation": {
+        "vi": "Đưa nạn nhân ra không khí thoáng, giữ ấm yên tĩnh; nếu bất tỉnh, cho thở oxy và gọi cấp cứu ngay (không dùng adrenalin tùy tiện vì nguy cơ loạn nhịp tim).",
+        "en": "Move to fresh air and keep calm; administer oxygen if needed and call emergency medical services (caution with catecholamines due to cardiac sensitization).",
+        "zh": "转移至空气新鲜处静卧保暖；必要时给氧并立即呼叫急救（注意芳烃可能引起心肌对儿茶酚胺敏感性增高）。"
+      },
+      "ingestion": {
+        "vi": "TUYỆT ĐỐI KHÔNG gây nôn (nguy cơ sặc vào phổi gây viêm phổi hóa chất tử vong H304!); đưa đi cấp cứu ngay lập tức.",
+        "en": "DO NOT induce vomiting (fatal chemical pneumonitis aspiration risk H304!); transport to emergency hospital immediately.",
+        "zh": "严禁催吐（存在致命性吸入性化学肺炎风险 H304！）；立即送医急救。"
+      }
+    },
+    "spillResponse": {
+      "vi": "Cô lập khu vực, cắt điện không phòng nổ và mọi nguồn lửa; không xịt nước xả trôi (toluene nổi trên nước làm cháy lan rộng!). Dùng cát khô, vermiculite hoặc tấm thấm dầu chuyên dụng (hydrophobic), thu gom vào thùng kim loại nối đất.",
+      "en": "Isolate area and shut off non-EX power and ignition sources; NEVER flush with water (toluene floats and spreads fire!). Absorb with dry sand, vermiculite, or hydrophobic oil-only pads and seal in grounded metal drums.",
+      "zh": "隔离区域并切断非防爆电源及一切火源；严禁用水冲刷（甲苯浮于水面会扩大燃烧面积！）。用干砂、蛭石或疏水吸油棉吸附，收集至接地金属桶。"
+    },
+    "wasteAndQcvn": {
+      "vi": "Toluene thải và cặn sơn là chất thải nguy hại dễ cháy; thu hồi tái sinh hoặc thiêu đốt tại đơn vị CTNH có phép. Không xả nước lẫn toluene ra hệ thống thoát nước (kiểm soát chỉ tiêu hydrocacbon/COD theo QCVN 40:2021/BTNMT).",
+      "en": "Spent toluene and paint sludge are ignitable hazardous waste; recover or incinerate via licensed contractors. Never release to drains (QCVN 40:2021/BTNMT compliance).",
+      "zh": "废甲苯及漆渣属易燃危废；须交由有资质单位回收或焚烧处置，严禁排入排水管网（QCVN 40:2021/BTNMT）。"
+    },
+    "fireProtection": {
+      "vi": "Dùng bọt chữa cháy (AFFF/bọt kháng cồn), bình CO₂ hoặc bột khô; dùng nước phun sương để làm mát bồn/phuy, tuyệt đối không phun tia nước thẳng vào vũng toluene đang cháy.",
+      "en": "Use foam (AFFF/alcohol-resistant foam), CO₂, or dry chemical; apply water spray only to cool drums/tanks—never direct solid water jets onto burning pools.",
+      "zh": "使用抗溶/水成膜泡沫、二氧化碳或干粉灭火；仅可用雾状水冷却储罐或桶体，严禁向燃烧液面喷射直流水柱。"
+    },
+    "occupationalExposureLimits": {
+      "twa": {
+        "vi": "100 mg/m³ (QCVN 03:2019/BYT: TWA 100 mg/m³; ACGIH TLV-TWA 20 ppm)",
+        "en": "100 mg/m³ (QCVN 03:2019/BYT TWA 100 mg/m³; ACGIH TLV-TWA 20 ppm)",
+        "zh": "100 mg/m³（QCVN 03:2019/BYT TWA 限值；ACGIH TLV-TWA 20 ppm）"
+      },
+      "stel": {
+        "vi": "300 mg/m³ (QCVN 03:2019/BYT: STEL 300 mg/m³)",
+        "en": "300 mg/m³ (QCVN 03:2019/BYT STEL 300 mg/m³)",
+        "zh": "300 mg/m³（QCVN 03:2019/BYT STEL 限值）"
+      },
+      "referenceStandard": "QCVN 03:2019/BYT & ACGIH TLV"
+    }
+  },
+  "vietnamLegal": {
+    "classification": {
+      "vi": "Tiền chất công nghiệp Nhóm 2 (hóa chất cần kiểm soát đặc biệt) và chất lỏng rất dễ cháy, độc tính sinh sản/thần kinh theo pháp luật Việt Nam.",
+      "en": "Group 2 controlled industrial drug precursor, highly flammable liquid, and reproductive/CNS hazard under Vietnamese law.",
+      "zh": "越南第二类工业易制毒前体管控化学品、高度易燃液体及具生殖/神经毒性化学品。"
+    },
+    "legalBasis": [
+      "Luật Hóa chất số 69/2025/QH15",
+      "Nghị định 24/2026/NĐ-CP",
+      "Nghị định 25/2026/NĐ-CP",
+      "Nghị định 26/2026/NĐ-CP",
+      "QCVN 03:2019/BYT"
+    ],
+    "importDeclaration": {
+      "vi": "Bắt buộc có Giấy phép xuất/nhập khẩu tiền chất công nghiệp và khai báo qua Cổng thông tin một cửa quốc gia (HS 2902.30.00) theo Nghị định 24/2026/NĐ-CP & 26/2026/NĐ-CP.",
+      "en": "Requires industrial precursor import/export permit and National Single Window declaration (HS 2902.30.00) under Decrees 24/2026/ND-CP & 26/2026/ND-CP.",
+      "zh": "须依据第 24/2026/NĐ-CP 及 26/2026/NĐ-CP 号议定申领工业前体进出口许可证并完成国家单一窗口申报（HS 2902.30.00）。"
+    },
+    "licensingAndControl": {
+      "vi": "Doanh nghiệp mua bán, sử dụng phải lập sổ theo dõi xuất – nhập – tồn tiền chất, lưu giữ chứng từ đầu ra/mục đích sử dụng, báo cáo cơ quan quản lý và có kho chống cháy nổ đạt chuẩn.",
+      "en": "Traders and users must keep strict precursor stock ledgers, end-use records, regulatory reports, and certified explosion-proof storage.",
+      "zh": "经营及使用单位须严格记录前体进销存台账、合法用途档案、定期申报，并具备合格防爆仓库。"
+    },
+    "mixtureThreshold": {
+      "vi": "Hỗn hợp chứa toluene thuộc kiểm soát tiền chất theo ngưỡng quy định của Nghị định 24/2026/NĐ-CP & 26/2026/NĐ-CP; về phân loại GHS: ≥ 3% phân loại độc tính sinh sản Repr. 2 (H361d), ≥ 10% STOT RE 2 (H373).",
+      "en": "Toluene mixtures are subject to precursor thresholds under Decrees 24/2026/ND-CP & 26/2026/ND-CP; GHS classification cut-offs: ≥3% Repr. 2 (H361d), ≥10% STOT RE 2 (H373).",
+      "zh": "含甲苯混合物须核对第 24/2026/NĐ-CP 及 26/2026/NĐ-CP 号议定前体管控阈值；GHS 分类阈值：≥ 3% 划为 Repr. 2（H361d），≥ 10% 为 STOT RE 2（H373）。"
+    },
+    "legalVerifiedAt": "2026-12-26"
+  },
+  "updatedAt": "2026-12-26",
+  "nguon": [
+    {
+      "name": "PubChem Compound Summary for CID 1140 (Toluene)",
+      "refId": "CID 1140",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/1140"
+    },
+    {
+      "name": "IFA GESTIS Substance Database (Toluene, CAS 108-88-3)",
+      "refId": "GESTIS 010310",
+      "url": "https://gestis-database.dguv.de/data?name=010310"
+    },
+    {
+      "name": "ILO / WHO ICSC 0078 - Toluene",
+      "refId": "ICSC 0078",
+      "url": "https://www.ilo.org/dyn/icsc/showcard.display?p_card_id=0078"
+    }
+  ]
+}

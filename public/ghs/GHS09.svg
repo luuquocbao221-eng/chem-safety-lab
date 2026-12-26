@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="GHS09 - Environment">
+  <title>GHS09 - Environment</title>
+  <polygon points="64,7 121,64 64,121 7,64" fill="#ffffff" stroke="#dc2626" stroke-width="8" stroke-linejoin="miter"/>
+  <g>
+    <!-- Ground / water horizon -->
+    <path d="M32,76 Q52,73 64,76 T96,76" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/>
+    <!-- Dead tree (left) -->
+    <g stroke="#0f172a" stroke-linecap="round" fill="none">
+      <path d="M48,75 L48,50" stroke-width="4.2"/>
+      <path d="M48,60 L38,49 M48,55 L58,45 M48,50 L43,39 M48,50 L53,39 M42,53 L36,53 M54,49 L60,49" stroke-width="2.3"/>
+    </g>
+    <!-- Dead fish (right) -->
+    <g fill="#0f172a" transform="rotate(-12 77 73)">
+      <path d="M62,73 C67,66 80,66 86,73 C80,80 67,80 62,73 Z"/>
+      <polygon points="84,73 92,67 92,79"/>
+      <polygon points="73,68 77,63 79,68"/>
+      <circle cx="67.5" cy="72" r="2" fill="#ffffff"/>
+    </g>
+  </g>
+</svg>

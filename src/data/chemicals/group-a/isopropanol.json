@@ -1,0 +1,512 @@
+{
+  "id": "isopropanol",
+  "group": "A",
+  "dataCompleteness": "scaffold",
+  "category": "organic_solvent",
+  "aqueousDilutionSupported": true,
+  "identity": {
+    "name": {
+      "vi": "Isopropanol (IPA / Propan-2-ol)",
+      "en": "Isopropanol (2-Propanol)",
+      "zh": "异丙醇"
+    },
+    "chineseGb": {
+      "hanzi": "异丙醇",
+      "pinyin": "yìbǐngchún",
+      "gbStandardRef": "GB/T 7814-2017 / GB 12268-2012"
+    },
+    "iupacName": "Propan-2-ol",
+    "tradeNames": {
+      "vi": ["IPA", "Cồn isopropyl", "2-Propanol", "Dung môi lau bản mạch IPA"],
+      "en": ["Isopropyl alcohol", "IPA", "2-Propanol", "Rubbing alcohol"],
+      "zh": ["异丙醇", "IPA", "2-丙醇", "二甲基甲醇"]
+    },
+    "formula": "C3H7OH",
+    "formulaDisplay": "C₃H₇OH",
+    "smiles": "CC(C)O",
+    "pubchemCid": 3776,
+    "cas": "67-63-0",
+    "hsCode": "2905.12.00",
+    "unNumber": "UN1219",
+    "ghs": {
+      "signalWord": "danger",
+      "pictograms": ["GHS02", "GHS07"],
+      "hStatements": [
+        {
+          "code": "H225",
+          "text": {
+            "vi": "Chất lỏng và hơi rất dễ cháy",
+            "en": "Highly flammable liquid and vapor",
+            "zh": "高度易燃液体和蒸气"
+          }
+        },
+        {
+          "code": "H319",
+          "text": {
+            "vi": "Gây kích ứng mắt nghiêm trọng",
+            "en": "Causes serious eye irritation",
+            "zh": "造成严重眼刺激"
+          }
+        },
+        {
+          "code": "H336",
+          "text": {
+            "vi": "Có thể gây buồn ngủ hoặc chóng mặt",
+            "en": "May cause drowsiness or dizziness",
+            "zh": "可能引起昏昏欲睡或眩晕"
+          }
+        }
+      ],
+      "pStatements": [
+        {
+          "code": "P210",
+          "text": {
+            "vi": "Tránh xa nguồn nhiệt, bề mặt nóng, tia lửa, ngọn lửa trần và các nguồn gây cháy khác. Cấm hút thuốc",
+            "en": "Keep away from heat, hot surfaces, sparks, open flames and other ignition sources. No smoking",
+            "zh": "远离热源、热表面、火花、明火及其他点火源。禁止吸烟"
+          }
+        },
+        {
+          "code": "P261",
+          "text": {
+            "vi": "Tránh hít hơi dung môi",
+            "en": "Avoid breathing vapors",
+            "zh": "避免吸入蒸气"
+          }
+        },
+        {
+          "code": "P280",
+          "text": {
+            "vi": "Đeo găng tay bảo hộ (nitrile/butyl) và kính bảo vệ mắt",
+            "en": "Wear protective gloves (nitrile/butyl) and eye protection",
+            "zh": "戴防护手套（丁腈/丁基橡胶）和防护眼镜"
+          }
+        },
+        {
+          "code": "P305+P351+P338",
+          "text": {
+            "vi": "NẾU DÍNH MẮT: Rửa cẩn thận bằng nước trong vài phút. Tháo kính áp tròng nếu có thể và tiếp tục rửa",
+            "en": "IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses if present and easy to do",
+            "zh": "如进入眼睛：用水小心冲洗几分钟。如戴隐形眼镜且可方便取出，取出并继续冲洗"
+          }
+        }
+      ]
+    }
+  },
+  "structure": {
+    "svg2dPath": "structures/2d/isopropanol.svg",
+    "sdf3dPath": "structures/3d/isopropanol.sdf",
+    "bondType": {
+      "vi": "Liên kết cộng hóa trị với nhóm hydroxyl (-OH) bậc hai gắn tại cacbon C-2 giữa hai nhóm metyl",
+      "en": "Covalent bonding with a secondary hydroxyl (-OH) group attached to the C-2 carbon flanked by two methyl groups",
+      "zh": "共价键合，仲羟基（-OH）连接于两个甲基之间的 C-2 碳原子上"
+    },
+    "molecularGeometry": {
+      "vi": "Tứ diện tại các nguyên tử Cacbon (sp³) và góc gập tại nguyên tử Oxy",
+      "en": "Tetrahedral at carbon centers (sp³) and bent around oxygen",
+      "zh": "碳原子呈四面体构型（sp³杂化），氧原子呈折线形"
+    },
+    "polarity": {
+      "vi": "Dung môi protic phân cực trung bình (ε ≈ 19,9 ở 25 °C), hòa tan tốt cả nước và dầu mỡ nhẹ",
+      "en": "Moderately polar protic solvent (ε ≈ 19.9 at 25 °C), dissolving both water and light oils/flux",
+      "zh": "中等极性质子溶剂（25 °C 时介电常数 ε ≈ 19.9），对水和轻质油脂均有良好溶解力"
+    }
+  },
+  "properties": {
+    "molarMass": 60.096,
+    "appearance": {
+      "vi": "Chất lỏng trong suốt không màu, mùi cồn gắt đặc trưng, bay hơi nhanh không để lại cặn",
+      "en": "Clear colorless liquid with a sharp rubbing-alcohol odor, evaporates rapidly leaving minimal residue",
+      "zh": "无色透明液体，具典型刺激性醇味，挥发迅速且几乎无残留"
+    },
+    "density": {
+      "vi": "0,7863 g/mL (99,5%) / 0,7855 g/mL (100%) ở 20 °C",
+      "en": "0.7863 g/mL (99.5%) / 0.7855 g/mL (100%) at 20 °C",
+      "zh": "0.7863 g/mL（99.5%）/ 0.7855 g/mL（100%，20 °C）"
+    },
+    "meltingPoint": {
+      "vi": "-89,5 °C",
+      "en": "-89.5 °C",
+      "zh": "-89.5 °C"
+    },
+    "boilingPoint": {
+      "vi": "82,6 °C (tinh khiết); 80,4 °C (hỗn hợp đẳng phí 87,7% w/w với nước)",
+      "en": "82.6 °C (anhydrous); 80.4 °C (87.7% w/w water azeotrope)",
+      "zh": "82.6 °C（无水）；80.4 °C（87.7% w/w 水共沸物）"
+    },
+    "solubilityInWater": {
+      "vi": "Tan vô hạn trong nước, tỏa nhiệt nhẹ (~13 kJ/mol ở vô cùng loãng) và có co thể tích nhẹ",
+      "en": "Completely miscible with water with mild exothermic heat (~13 kJ/mol) and slight volume contraction",
+      "zh": "与水以任意比例混溶，伴随轻微放热（约 13 kJ/mol）及轻微体积收缩"
+    },
+    "ph": {
+      "vi": "Trung tính (~7,0 trong nước)",
+      "en": "Neutral (~7.0 in water)",
+      "zh": "中性（水溶液中约 7.0）"
+    },
+    "vaporPressure": {
+      "vi": "4,4 kPa ở 20 °C",
+      "en": "4.4 kPa at 20 °C",
+      "zh": "4.4 kPa（20 °C）"
+    },
+    "flashPoint": {
+      "vi": "12 °C (cốc kín, 99,5%); ~18–21 °C (dung dịch IPA 70%)",
+      "en": "12 °C (closed cup, 99.5%); ~18–21 °C (70% IPA solution)",
+      "zh": "12 °C（闭杯，99.5%）；约 18–21 °C（70% IPA 溶液）"
+    },
+    "explosiveLimits": {
+      "vi": "2,0 – 12,7% thể tích trong không khí",
+      "en": "2.0 – 12.7% vol in air",
+      "zh": "空气中爆炸极限：2.0 – 12.7%（体积分数）"
+    }
+  },
+  "commercialGrades": {
+    "commonConcentrations": [
+      {
+        "label": {
+          "vi": "IPA lau sạch / sát khuẩn 70% w/w",
+          "en": "Cleanroom / Sanitizing IPA 70% w/w",
+          "zh": "洁净室/擦拭级异丙醇 70% w/w"
+        },
+        "massPercent": 70,
+        "molarityApprox": 9.98,
+        "densityAt20C": 0.8569
+      },
+      {
+        "label": {
+          "vi": "IPA tinh khiết điện tử 99,5% w/w",
+          "en": "Electronic / Technical Grade IPA 99.5% w/w",
+          "zh": "电子/工业级异丙醇 99.5% w/w"
+        },
+        "massPercent": 99.5,
+        "molarityApprox": 13.02,
+        "densityAt20C": 0.7863
+      }
+    ],
+    "purityGrades": [
+      {
+        "grade": "Electronic / SEMI Grade (≥ 99.9%)",
+        "description": {
+          "vi": "Cần kiểm tra theo SDS của nhà cung cấp (hàm lượng ion kim loại vết ppb và độ ẩm cực thấp)",
+          "en": "Verify per supplier SDS (ppb-level trace metals and ultra-low moisture)",
+          "zh": "请以供应商SDS为准（ppb 级痕量金属离子及极低水分）"
+        }
+      },
+      {
+        "grade": "Industrial / Technical (99.5% & 70%)",
+        "description": {
+          "vi": "Cần kiểm tra theo SDS của nhà cung cấp (dùng cho vệ sinh linh kiện điện tử, in ấn, sơn)",
+          "en": "Verify per supplier SDS (for PCB/electronics cleaning, printing, and coatings)",
+          "zh": "请以供应商SDS为准（用于电子/PCB 清洗、印刷及涂料）"
+        }
+      }
+    ],
+    "standards": ["GB/T 7814-2017", "SEMI C41", "ACS Reagent Grade"],
+    "conversionTable": [
+      { "massPercent": 10, "densityGPerMl": 0.9825, "gPerL": 98.3, "molPerL": 1.635 },
+      { "massPercent": 50, "densityGPerMl": 0.9056, "gPerL": 452.8, "molPerL": 7.535 },
+      { "massPercent": 70, "densityGPerMl": 0.8569, "gPerL": 599.8, "molPerL": 9.981 },
+      { "massPercent": 99.5, "densityGPerMl": 0.7863, "gPerL": 782.4, "molPerL": 13.019 }
+    ]
+  },
+  "dilutionParams": {
+    "maxCommercialMassPercent": 100,
+    "maxCommercialMolarity": 13.1,
+    "molarHeatOfDilutionKjPerMol": 13,
+    "additionOrder": "solute_to_water",
+    "additionOrderRule": {
+      "vi": "Rót IPA vào nước khử khoáng (DI water) trong tủ hút hoặc khu vực thông gió phòng nổ; khuấy đều nhẹ nhàng và kiểm tra tỷ trọng nếu pha IPA 70% cho phòng sạch.",
+      "en": "Add IPA into deionized (DI) water inside a fume hood or explosion-proof ventilated area; mix gently and verify density when preparing 70% cleanroom IPA.",
+      "zh": "在通风橱或防爆排风区内将异丙醇缓慢加入去离子水中；混匀后可核对密度以配制洁净室用 70% IPA。"
+    },
+    "recommendedContainers": {
+      "vi": "Thủy tinh borosilicate, thép không gỉ 304/316 hoặc can HDPE chống tĩnh điện",
+      "en": "Borosilicate glass, 304/316 stainless steel, or static-dissipative HDPE containers",
+      "zh": "硼硅玻璃、304/316 不锈钢或防静电 HDPE 容器"
+    },
+    "incompatibleContainers": {
+      "vi": "Nhựa PVC mềm, PS, polycarbonate (dễ nứt ứng suất), nhôm nóng và chất dẻo thông thường",
+      "en": "Plasticized PVC, polystyrene, polycarbonate (stress-cracking), hot aluminum",
+      "zh": "增塑 PVC、聚苯乙烯、聚碳酸酯（易应力开裂）及高温铝材"
+    },
+    "requiresFumeHood": true,
+    "requiresIceBathThresholdDeltaT": 30,
+    "requiredPpeIds": ["goggles", "gloves_nitrile", "labcoat", "fumehood"]
+  },
+  "industrialProduction": {
+    "processName": {
+      "vi": "Hydrat hóa propilen công nghiệp (trực tiếp hoặc gián tiếp) hoặc hydro hóa axeton",
+      "en": "Industrial Propene Hydration or Acetone Hydrogenation",
+      "zh": "工业丙烯水合法或丙酮加氢法制异丙醇"
+    },
+    "feedstocks": {
+      "vi": "Khí propilen (C₃H₆) và nước (H₂O), hoặc axeton (C₃H₆O) và hydro (H₂)",
+      "en": "Propylene (C₃H₆) and water (H₂O), or acetone (C₃H₆O) and hydrogen (H₂)",
+      "zh": "丙烯（C₃H₆）与水（H₂O），或丙酮（C₃H₆O）与氢气（H₂）"
+    },
+    "overallEquation": "CH₃CH=CH₂ + H₂O → (CH₃)₂CHOH",
+    "blockDiagramSteps": [
+      {
+        "stepTitle": {
+          "vi": "1. Cộng hợp nước vào propilen",
+          "en": "1. Propene Hydration Reaction",
+          "zh": "1. 丙烯水合反应"
+        },
+        "description": {
+          "vi": "Thực hiện phản ứng cộng hợp nước vào liên kết đôi của propilen để tạo rượu bậc hai isopropanol thô.",
+          "en": "Hydrates the propylene double bond in a catalytic reactor to produce crude 2-propanol.",
+          "zh": "丙烯双键水合转化生成粗异丙醇。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "2. Chưng cất đẳng phí và tinh chế",
+          "en": "2. Azeotropic Distillation and Purification",
+          "zh": "2. 共沸精馏与脱水提纯"
+        },
+        "description": {
+          "vi": "Tách hỗn hợp đẳng phí nước-IPA bằng hệ thống chưng cất tinh luyện để đạt IPA ≥ 99,5% (hoặc cấp điện tử 99,9%).",
+          "en": "Breaks the IPA-water azeotrope and purifies product to ≥99.5% technical or 99.9% electronic grade.",
+          "zh": "打破异丙醇-水共沸并精馏脱水，制得 ≥99.5% 工业级或 99.9% 电子级产品。"
+        }
+      }
+    ],
+    "economicSignificance": {
+      "vi": "Dung môi làm sạch bay hơi nhanh hàng đầu trong ngành sản xuất điện tử, bán dẫn, quang học và mực in công nghiệp.",
+      "en": "Premier fast-evaporating cleaning solvent for electronics, semiconductors, optics, and industrial printing.",
+      "zh": "电子制造、半导体、光学元件及工业印刷领域最重要的快干清洗溶剂。"
+    }
+  },
+  "applications": {
+    "byIndustry": [
+      {
+        "industry": {
+          "vi": "Sản xuất điện tử, bo mạch PCB & linh kiện quang học",
+          "en": "Electronics, PCB Assembly & Optical Manufacturing",
+          "zh": "电子制造、PCB 组装及光学加工"
+        },
+        "role": {
+          "vi": "Tẩy rửa chất trợ hàn (flux), dầu mỡ và làm khô nhanh không đọng vết nước trên bo mạch",
+          "en": "Flux removal, precision degreasing, and spot-free drying of circuit boards and optical lenses",
+          "zh": "去除助焊剂残留、精密脱脂及电路板无水渍快速干燥"
+        }
+      },
+      {
+        "industry": {
+          "vi": "Dược phẩm, mỹ phẩm & phòng sạch",
+          "en": "Pharmaceuticals, Cosmetics & Cleanrooms",
+          "zh": "医药、化妆品及洁净室"
+        },
+        "role": {
+          "vi": "Pha dung dịch IPA 70% lau khử khuẩn bề mặt thiết bị phòng sạch và tổng hợp dược chất",
+          "en": "70% IPA cleanroom surface disinfectant and pharmaceutical intermediate solvent",
+          "zh": "配制 70% IPA 洁净室表面消毒擦拭液及医药中间体溶剂"
+        }
+      }
+    ],
+    "vietnamAndDongNaiContext": {
+      "vi": "Tại các khu công nghiệp Đồng Nai (Amata, Long Thành, Nhơn Trạch, Biên Hòa 2), IPA là dung môi chủ lực tại hàng loạt nhà máy lắp ráp linh kiện điện tử, bo mạch PCB, đầu nối cáp và ống kính quang học; thường dùng ở dạng tinh khiết 99,5–99,9% hoặc pha 70% bằng nước DI.",
+      "en": "In Dong Nai industrial parks (Amata, Long Thanh, Nhon Trach, Bien Hoa 2), IPA is the workhorse cleaning solvent across electronics, PCB, connector, and optical-component factories, typically supplied at 99.5–99.9% or diluted to 70% with DI water.",
+      "zh": "在同奈省各工业区（Amata、隆城、仁泽、边和二），异丙醇是电子元器件、PCB 电路板、连接器及光学镜片制造厂的主力清洗溶剂，常以 99.5–99.9% 纯度或用去离子水稀释至 70% 使用。"
+    }
+  },
+  "degradationAndStorage": {
+    "mechanism": {
+      "vi": "Vì là rượu bậc hai, khi tiếp xúc lâu dài với oxy không khí và ánh sáng (đặc biệt sau khi mở nắp để quá hạn), IPA có thể tự oxy hóa chậm tạo PEROXIT HỮU CƠ không bền gây nguy cơ nổ khi chưng cất hoặc cô cạn.",
+      "en": "As a secondary alcohol, prolonged exposure to air and light (especially in opened aged bottles) can slowly autoxidize IPA into shock-sensitive ORGANIC PEROXIDES, posing an explosion hazard upon distillation or evaporation to dryness.",
+      "zh": "作为仲醇，异丙醇在开封后若长期接触空气和光照，可能缓慢发生自氧化生成不稳定的有机过氧化物，在蒸馏或蒸干时存在爆炸危险。"
+    },
+    "visualSigns": {
+      "vi": "Thường trong suốt không đổi màu ở giai đoạn đầu; nồng độ peroxit cao chỉ phát hiện qua que thử peroxit (peroxide test strip) hoặc kết tinh trắng lắng ở đáy/nắp chai rất cũ.",
+      "en": "Usually remains clear initially; elevated peroxide levels require peroxide test strips for detection, while heavily aged bottles may show white crystals near cap/bottom.",
+      "zh": "初期通常保持无色透明；过氧化物升高需用过氧化物试纸检测，严重老化的瓶底或瓶口可能出现白色结晶。"
+    },
+    "acceleratingFactors": {
+      "vi": "Ánh sáng mặt trời/UV, khoảng không khí lớn trong chai dùng dở, thời gian lưu kho lâu sau khi mở nắp (> 6–12 tháng) và nhiệt độ cao.",
+      "en": "Sunlight/UV exposure, large air headspace in partially used bottles, extended post-opening age (>6–12 months), and warm storage.",
+      "zh": "日光/紫外线照射、半满瓶内大量空气顶空、开封后存放过久（> 6–12 个月）及高温。"
+    },
+    "storageInstructions": {
+      "vi": "Ghi rõ ngày nhận và ngày mở nắp lên nhãn chai; bảo quản nơi mát tối trong tủ chống cháy nổ; kiểm tra que thử peroxit định kỳ với chai mở quá 6 tháng và không bao giờ cô cạn IPA cũ.",
+      "en": "Mark date received and date opened on container labels; store in cool dark flammable cabinets; test aged opened bottles (>6 months) with peroxide strips and never evaporate old IPA to dryness.",
+      "zh": "在瓶身标注收货及开封日期；存于阴凉避光防爆柜中；对开封超过 6 个月的试剂定期进行过氧化物试纸检测，严禁将陈旧 IPA 蒸干。"
+    },
+    "shelfLife": {
+      "vi": "Cần kiểm tra theo SDS của nhà cung cấp (khuyến nghị kiểm tra peroxit sau 6–12 tháng kể từ ngày mở nắp)",
+      "en": "Verify per supplier SDS (peroxide testing recommended 6–12 months after opening)",
+      "zh": "请以供应商SDS为准（建议开封后 6–12 个月起定期检测过氧化物）"
+    }
+  },
+  "operationalRisks": [
+    {
+      "mistake": {
+        "vi": "Chưng cất thu hồi hoặc đun cô cạn chai IPA cũ đã mở nắp nhiều năm mà không thử peroxit",
+        "en": "Distilling or evaporating aged, long-opened IPA to dryness without testing for peroxides",
+        "zh": "未检测过氧化物即对开封多年的陈旧异丙醇进行蒸馏回收或蒸干"
+      },
+      "consequence": {
+        "vi": "Peroxit hữu cơ tích tụ bị cô đặc ở đáy bình có thể phát nổ dữ dội khi gia nhiệt hoặc ma sát.",
+        "en": "Concentrated organic peroxides in the distillation heel can detonate violently upon heating or friction.",
+        "zh": "釜底浓缩的有机过氧化物在受热或摩擦下可能发生剧烈爆炸。"
+      },
+      "correctWay": {
+        "vi": "Luôn thử que peroxit (< 25 ppm) trước khi gia nhiệt/chưng cất và thải bỏ an toàn các chai quá hạn.",
+        "en": "Always run peroxide test strips (<25 ppm) before heating or distillation and safely dispose of expired stock.",
+        "zh": "加热或蒸馏前务必进行过氧化物试纸检测（< 25 ppm），过期存货应安全报废。"
+      }
+    },
+    {
+      "mistake": {
+        "vi": "Sử dụng IPA trong dây chuyền lau bản mạch kín mà không có hút cục bộ hoặc xả tĩnh điện",
+        "en": "Using IPA on enclosed PCB cleaning lines without local exhaust ventilation or static grounding",
+        "zh": "在缺乏局部排风或静电接地的密闭 PCB 清洗工位大量使用异丙醇"
+      },
+      "consequence": {
+        "vi": "Hơi IPA nặng hơn không khí (~2,07 lần) tích tụ sát mặt bàn gây cháy nổ hoặc gây choáng váng, buồn ngủ cho công nhân (H336).",
+        "en": "IPA vapor (~2.07× heavier than air) accumulates at bench level risking flash fire or operator narcosis/dizziness (H336).",
+        "zh": "异丙醇蒸气比空气重（约 2.07 倍），易在操作台面沉积引发闪燃或导致作业人员头晕嗜睡（H336）。"
+      },
+      "correctWay": {
+        "vi": "Lắp đặt chụp hút đẩy ngang/hút đáy phòng nổ tại bàn thao tác và nối đất khay rửa kim loại.",
+        "en": "Install explosion-proof slot/downdraft exhaust at workbenches and ground metal cleaning trays.",
+        "zh": "在工作台面设置防爆侧吸或下排风装置，并对金属清洗槽进行静电接地。"
+      }
+    }
+  ],
+  "incompatibilitySummary": [
+    {
+      "targetGroup": {
+        "vi": "Chất oxy hóa mạnh (HNO₃, H₂O₂ đậm đặc, KMnO₄, CrO₃, NaOCl)",
+        "en": "Strong oxidizers (HNO₃, conc. H₂O₂, KMnO₄, CrO₃, NaOCl)",
+        "zh": "强氧化剂（硝酸、浓过氧化氢、高锰酸钾、三氧化铬、次氯酸钠）"
+      },
+      "hazardWarning": {
+        "vi": "Phản ứng oxy hóa tỏa nhiệt mạnh tạo axeton hoặc cháy nổ.",
+        "en": "Vigorous exothermic oxidation forming acetone or causing fire/explosion.",
+        "zh": "发生剧烈氧化放热反应生成丙酮并可能引起起火或爆炸。"
+      }
+    },
+    {
+      "targetGroup": {
+        "vi": "Kim loại kiềm (Na, K) và nhôm nóng",
+        "en": "Alkali metals (Na, K) and hot aluminum",
+        "zh": "碱金属（钠、钾）及热铝"
+      },
+      "hazardWarning": {
+        "vi": "Giải phóng khí hydro dễ cháy và gây bắt lửa hơi IPA.",
+        "en": "Liberates flammable hydrogen gas and can ignite IPA vapor.",
+        "zh": "释放易燃氢气并可能引燃异丙醇蒸气。"
+      }
+    }
+  ],
+  "safety": {
+    "mandatoryPpe": {
+      "vi": "Kính bảo hộ chống văng bắn, găng tay nitrile hoặc butyl (tùy thời gian tiếp xúc, kiểm tra SDS), áo choàng phòng nổ/chống tĩnh điện.",
+      "en": "Chemical splash goggles, nitrile or butyl gloves (verify breakthrough time per SDS), anti-static lab coat.",
+      "zh": "防化学护目镜、丁腈或丁基橡胶手套（按 SDS 确认渗透时间）、防静电实验服。"
+    },
+    "ventilationAndEmergencyEquipment": {
+      "vi": "Tủ hút phòng nổ hoặc hệ thống hút cục bộ tại bàn vệ sinh linh kiện; vòi rửa mắt khẩn cấp.",
+      "en": "Explosion-proof fume hood or local exhaust ventilation at cleaning benches; emergency eyewash station.",
+      "zh": "防爆通风橱或清洗工位局部排风系统；配备紧急洗眼器。"
+    },
+    "firstAid": {
+      "eye": {
+        "vi": "Rửa mắt ngay bằng nước sạch tối thiểu 15 phút, giữ mở mí mắt; khám bác sĩ nếu đau rát kéo dài.",
+        "en": "Flush eyes with water for at least 15 minutes holding eyelids open; seek medical care if irritation persists.",
+        "zh": "立即撑开眼睑用清水冲洗至少 15 分钟；若疼痛持续请就医。"
+      },
+      "skin": {
+        "vi": "Rửa với nước và xà phòng; cởi bỏ quần áo thấm dung môi tránh nguy cơ cháy.",
+        "en": "Wash with water and soap; remove solvent-wet clothing to prevent fire hazard.",
+        "zh": "用清水和肥皂清洗；脱去沾染溶剂的衣物以防起火。"
+      },
+      "inhalation": {
+        "vi": "Đưa nạn nhân ra không khí thoáng, nghỉ ngơi; gọi y tế nếu có biểu hiện choáng váng, buồn nôn kéo dài.",
+        "en": "Move to fresh air and rest; seek medical attention if dizziness or nausea persists.",
+        "zh": "转移至空气新鲜处休息；若头晕或恶心持续请就医。"
+      },
+      "ingestion": {
+        "vi": "Không gây nôn; súc miệng và gọi cấp cứu y tế ngay (IPA chuyển hóa thành axeton gây ức chế thần kinh trung ương).",
+        "en": "Do NOT induce vomiting; rinse mouth and seek immediate medical care (IPA metabolizes to acetone causing CNS depression).",
+        "zh": "切勿催吐；漱口并立即就医（异丙醇代谢为丙酮，可引起中枢神经系统抑制）。"
+      }
+    },
+    "spillResponse": {
+      "vi": "Ngắt mọi nguồn lửa/thiết bị không phòng nổ, thông gió; thấm hút bằng vật liệu trơ chống tĩnh điện và thu vào thùng kín chuyên dụng.",
+      "en": "Eliminate ignition sources and non-rated electrical gear, ventilate; absorb with inert anti-static pads and seal in proper waste containers.",
+      "zh": "切断一切火源及非防爆电器并通风；用防静电惰性吸油棉吸附并密封于专用废液桶。"
+    },
+    "wasteAndQcvn": {
+      "vi": "Giẻ lau thấm IPA và dung môi thải điện tử phải thu gom vào thùng đậy kín chống cháy nổ và xử lý theo quy định chất thải nguy hại; không xả cống tránh vượt COD QCVN 40:2021/BTNMT.",
+      "en": "IPA-soaked wipes and spent solvent must be collected in sealed flammable-waste containers as hazardous waste; do not discharge to drains (COD compliance under QCVN 40:2021/BTNMT).",
+      "zh": "沾有异丙醇的擦拭布及废溶剂须密闭收集于防爆危废桶并按危险废物处置；严禁排入下水道（QCVN 40:2021/BTNMT）。"
+    },
+    "fireProtection": {
+      "vi": "Dùng bọt chữa cháy kháng cồn (AR-AFFF), CO₂ hoặc bột khô; dùng nước phun sương làm mát thùng chứa (tránh tia nước thẳng).",
+      "en": "Use alcohol-resistant foam (AR-AFFF), CO₂, or dry chemical; use water spray to cool containers (avoid solid water streams).",
+      "zh": "使用抗溶性泡沫、二氧化碳或干粉灭火；用雾状水冷却容器（避免使用直流水柱）。"
+    },
+    "occupationalExposureLimits": {
+      "twa": {
+        "vi": "400 mg/m³ (QCVN 03:2019/BYT cho Isopropanol: TWA 400 mg/m³; ACGIH TLV-TWA 200 ppm)",
+        "en": "400 mg/m³ (QCVN 03:2019/BYT TWA 400 mg/m³; ACGIH TLV-TWA 200 ppm)",
+        "zh": "400 mg/m³（QCVN 03:2019/BYT TWA 限值；ACGIH TLV-TWA 200 ppm）"
+      },
+      "stel": {
+        "vi": "800 mg/m³ (QCVN 03:2019/BYT: STEL 800 mg/m³; ACGIH TLV-STEL 400 ppm)",
+        "en": "800 mg/m³ (QCVN 03:2019/BYT STEL 800 mg/m³; ACGIH TLV-STEL 400 ppm)",
+        "zh": "800 mg/m³（QCVN 03:2019/BYT STEL 限值；ACGIH TLV-STEL 400 ppm）"
+      },
+      "referenceStandard": "QCVN 03:2019/BYT & ACGIH TLV"
+    }
+  },
+  "vietnamLegal": {
+    "classification": {
+      "vi": "Hóa chất sản xuất, kinh doanh có điều kiện; chất lỏng rất dễ cháy (H225) thuộc diện quản lý PCCC dung môi công nghiệp.",
+      "en": "Conditional industrial chemical in Vietnam; highly flammable liquid (H225) subject to industrial solvent fire-safety regulations.",
+      "zh": "越南附条件生产经营化学品；高度易燃液体（H225），受工业溶剂消防安全法规监管。"
+    },
+    "legalBasis": [
+      "Luật Hóa chất số 69/2025/QH15",
+      "Nghị định 24/2026/NĐ-CP",
+      "Nghị định 25/2026/NĐ-CP",
+      "Nghị định 26/2026/NĐ-CP",
+      "QCVN 03:2019/BYT"
+    ],
+    "importDeclaration": {
+      "vi": "Thực hiện khai báo hóa chất nhập khẩu trên Cổng thông tin một cửa quốc gia (mã HS 2905.12.00) theo Nghị định 24/2026/NĐ-CP & 26/2026/NĐ-CP.",
+      "en": "Import declaration via National Single Window required (HS 2905.12.00) under Decrees 24/2026/ND-CP & 26/2026/ND-CP.",
+      "zh": "须依据第 24/2026/NĐ-CP 及 26/2026/NĐ-CP 号议定通过国家单一窗口办理进口申报（HS 2905.12.00）。"
+    },
+    "licensingAndControl": {
+      "vi": "Đảm bảo kho lưu trữ thông gió, thiết bị điện phòng nổ, nối đất tĩnh điện và có biện pháp phòng ngừa ứng phó sự cố hóa chất theo quy mô tồn trữ.",
+      "en": "Requires ventilated explosion-proof storage, static grounding, and chemical incident prevention plans commensurate with storage volume.",
+      "zh": "须具备通风防爆库房、静电接地设施并按储存量编制化学品事故应急预案。"
+    },
+    "mixtureThreshold": {
+      "vi": "Hỗn hợp chứa IPA ≥ 10% gây kích ứng mắt (H319), ≥ 20% có thể gây buồn ngủ/chóng mặt (H336) theo GHS và Nghị định 24/2026/NĐ-CP.",
+      "en": "Mixtures ≥10% IPA classify Eye Irrit. 2 (H319) and ≥20% may classify STOT SE 3 (H336) per GHS and Decree 24/2026/ND-CP.",
+      "zh": "按 GHS 及第 24/2026/NĐ-CP 号议定，含异丙醇 ≥ 10% 划为眼刺激 2 类（H319），≥ 20% 划为 STOT SE 3（H336）。"
+    },
+    "legalVerifiedAt": "2026-12-26"
+  },
+  "updatedAt": "2026-12-26",
+  "nguon": [
+    {
+      "name": "PubChem Compound Summary for CID 3776 (Isopropyl Alcohol)",
+      "refId": "CID 3776",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/3776"
+    },
+    {
+      "name": "IFA GESTIS Substance Database (2-Propanol, CAS 67-63-0)",
+      "refId": "GESTIS 010770",
+      "url": "https://gestis-database.dguv.de/data?name=010770"
+    },
+    {
+      "name": "ILO / WHO ICSC 0554 - 2-Propanol",
+      "refId": "ICSC 0554",
+      "url": "https://www.ilo.org/dyn/icsc/showcard.display?p_card_id=0554"
+    }
+  ]
+}

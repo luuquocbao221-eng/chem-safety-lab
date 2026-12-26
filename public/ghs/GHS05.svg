@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="GHS05 - Corrosion">
+  <title>GHS05 - Corrosion</title>
+  <polygon points="64,7 121,64 64,121 7,64" fill="#ffffff" stroke="#dc2626" stroke-width="8" stroke-linejoin="miter"/>
+  <g fill="#0f172a">
+    <!-- Left test tube -->
+    <g transform="rotate(-50 47 47)">
+      <rect x="35" y="42" width="24" height="9" rx="4.5" fill="none" stroke="#0f172a" stroke-width="2.6"/>
+      <path d="M36,44 L48,44 L48,50 L36,50 Z"/>
+    </g>
+    <!-- Right test tube -->
+    <g transform="rotate(50 81 47)">
+      <rect x="69" y="42" width="24" height="9" rx="4.5" fill="none" stroke="#0f172a" stroke-width="2.6"/>
+      <path d="M80,44 L92,44 L92,50 L80,50 Z"/>
+    </g>
+    <!-- Droplets -->
+    <path d="M47,58 C49,61 49,64 47,64 C45,64 45,61 47,58 Z"/>
+    <path d="M47,66 C49,69 49,72 47,72 C45,72 45,69 47,66 Z"/>
+    <path d="M81,58 C83,61 83,64 81,64 C79,64 79,61 81,58 Z"/>
+    <path d="M81,66 C83,69 83,72 81,72 C79,72 79,69 81,66 Z"/>
+    <!-- Corroded metal bar (left) -->
+    <path d="M34,76 L43,76 C44,80 50,80 51,76 L60,76 L60,84 L34,84 Z"/>
+    <!-- Corrosion rays on bar -->
+    <line x1="42" y1="73" x2="39" y2="70" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="52" y1="73" x2="55" y2="70" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+    <!-- Corroded hand (right) -->
+    <path d="M67,77 L77,77 C78,81 84,81 85,77 L93,77 C95,77 96,79 94,80 L89,80 L94,82 C96,83 95,85 93,85 L87,84 L91,86 C93,87 92,89 90,89 L84,87 L87,89 C88,90 87,92 85,91 L76,88 C72,87 69,85 67,85 Z"/>
+    <line x1="76" y1="74" x2="73" y2="71" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="86" y1="74" x2="89" y2="71" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+</svg>

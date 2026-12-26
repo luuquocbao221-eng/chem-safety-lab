@@ -1,0 +1,693 @@
+{
+  "id": "naocl",
+  "group": "A",
+  "dataCompleteness": "full",
+  "category": "oxidizer",
+  "aqueousDilutionSupported": true,
+  "aqueousDilutionNote": {
+    "vi": "Dung dịch NaOCl thương mại thường chứa lượng nhỏ NaOH dư để ổn định pH và NaCl đồng sản phẩm, do đó tỷ trọng thực tế và hàm lượng clo hoạt tính có thể dao động theo lô; cần kiểm tra theo SDS của nhà cung cấp.",
+    "en": "Commercial NaOCl solutions contain residual NaOH stabilizer and co-product NaCl, so actual density and available chlorine vary slightly by batch; verify per supplier SDS.",
+    "zh": "工业次氯酸钠溶液通常含少量过量氢氧化钠稳定剂及副产氯化钠，因此实际密度与有效氯含量会因批次略有波动，请以供应商SDS为准。"
+  },
+  "identity": {
+    "name": {
+      "vi": "Natri hypoclorit (Nước Javel)",
+      "en": "Sodium hypochlorite solution",
+      "zh": "次氯酸钠溶液（漂白水）"
+    },
+    "chineseGb": {
+      "hanzi": "次氯酸钠溶液",
+      "pinyin": "Cìlǜsuānnà róngyè",
+      "gbStandardRef": "GB/T 19106-2013 & GB 12268"
+    },
+    "iupacName": "sodium hypochlorite",
+    "tradeNames": {
+      "vi": [
+        "Nước Javel",
+        "Javen công nghiệp",
+        "Natri hypoclorit"
+      ],
+      "en": [
+        "Bleach",
+        "Liquid bleach",
+        "Sodium hypochlorite"
+      ],
+      "zh": [
+        "漂白水",
+        "84消毒液（低浓度配制品）",
+        "次氯酸钠"
+      ]
+    },
+    "formula": "NaOCl",
+    "formulaDisplay": "NaOCl",
+    "smiles": "[Na+].[O-]Cl",
+    "pubchemCid": 23665760,
+    "cas": "7681-52-9",
+    "hsCode": "2828.90",
+    "unNumber": "UN 1791",
+    "ghs": {
+      "signalWord": "danger",
+      "pictograms": [
+        "GHS05",
+        "GHS09"
+      ],
+      "hStatements": [
+        {
+          "code": "H290",
+          "text": {
+            "vi": "Có thể ăn mòn kim loại",
+            "en": "May be corrosive to metals",
+            "zh": "可能腐蚀金属"
+          }
+        },
+        {
+          "code": "H314",
+          "text": {
+            "vi": "Gây bỏng da nghiêm trọng và tổn thương mắt nghiêm trọng",
+            "en": "Causes severe skin burns and eye damage",
+            "zh": "造成严重皮肤灼伤和眼损伤"
+          }
+        },
+        {
+          "code": "H318",
+          "text": {
+            "vi": "Gây tổn thương mắt nghiêm trọng",
+            "en": "Causes serious eye damage",
+            "zh": "造成严重眼损伤"
+          }
+        },
+        {
+          "code": "H400",
+          "text": {
+            "vi": "Rất độc đối với sinh vật thủy sinh",
+            "en": "Very toxic to aquatic life",
+            "zh": "对水生生物毒性极大"
+          }
+        },
+        {
+          "code": "H411",
+          "text": {
+            "vi": "Độc đối với sinh vật thủy sinh với ảnh hưởng kéo dài",
+            "en": "Toxic to aquatic life with long-lasting effects",
+            "zh": "对水生生物有毒并具有长期持续影响"
+          }
+        },
+        {
+          "code": "EUH031",
+          "text": {
+            "vi": "Tiếp xúc với axit giải phóng khí độc (khí clo)",
+            "en": "Contact with acids liberates toxic gas (chlorine gas)",
+            "zh": "遇酸释放有毒气体（氯气）"
+          }
+        }
+      ],
+      "pStatements": [
+        {
+          "code": "P260",
+          "text": {
+            "vi": "Không hít sương mù, hơi hoặc bụi phun",
+            "en": "Do not breathe mist, vapors or spray",
+            "zh": "不要吸入雾、蒸气或喷雾"
+          }
+        },
+        {
+          "code": "P273",
+          "text": {
+            "vi": "Tránh thải ra môi trường",
+            "en": "Avoid release to the environment",
+            "zh": "避免释放到环境中"
+          }
+        },
+        {
+          "code": "P280",
+          "text": {
+            "vi": "Đeo găng tay bảo hộ, quần áo bảo hộ, kính bảo hộ và tấm che mặt",
+            "en": "Wear protective gloves, protective clothing, eye protection and face protection",
+            "zh": "戴防护手套、穿防护服、戴护目镜和面罩"
+          }
+        },
+        {
+          "code": "P301+P330+P331",
+          "text": {
+            "vi": "NẾU NUỐT PHẢI: Súc miệng. KHÔNG gây nôn",
+            "en": "IF SWALLOWED: Rinse mouth. Do NOT induce vomiting",
+            "zh": "如误吞咽：漱口。切勿催吐"
+          }
+        },
+        {
+          "code": "P305+P351+P338+P310",
+          "text": {
+            "vi": "NẾU DÍNH VÀO MẮT: Rửa cẩn thận bằng nước trong vài phút. Tháo kính áp tròng nếu có. Gọi ngay TRUNG TÂM CHỐNG ĐỘC hoặc bác sĩ",
+            "en": "IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses if present and easy to do. Immediately call a POISON CENTER or doctor",
+            "zh": "如进入眼睛：用水小心冲洗几分钟。如戴隐形眼镜且可方便地取出，取出隐形眼镜。立即呼叫解毒中心或医生"
+          }
+        },
+        {
+          "code": "P406",
+          "text": {
+            "vi": "Bảo quản trong thùng chứa chống ăn mòn có lớp lót trơ phù hợp và tránh ánh sáng",
+            "en": "Store in a corrosive-resistant container with a resistant inner liner protected from light",
+            "zh": "存放在带耐腐蚀内衬的防腐蚀容器中并避光保存"
+          }
+        }
+      ]
+    }
+  },
+  "structure": {
+    "svg2dPath": "structures/2d/naocl.svg",
+    "sdf3dPath": "structures/3d/naocl.sdf",
+    "bondType": {
+      "vi": "Hợp chất ion giữa cation Na+ và anion hypoclorit ClO- (liên kết cộng hóa trị phân cực Cl–O bên trong anion)",
+      "en": "Ionic compound between Na+ cation and hypochlorite anion ClO- (polar covalent Cl–O bond within the anion)",
+      "zh": "由 Na+ 阳离子与次氯酸根阴离子 ClO- 构成的离子化合物（阴离子内部为极性共价键 Cl–O）"
+    },
+    "molecularGeometry": {
+      "vi": "Anion ClO- có cấu trúc tuyến tính trong dung dịch nước (được ổn định bởi vỏ hydrat hóa và môi trường kiềm)",
+      "en": "Linear ClO- anion in aqueous solution (stabilized by hydration shells and alkaline pH)",
+      "zh": "水溶液中 ClO- 阴离子呈直线型结构（通过水合层和碱性环境保持稳定）"
+    },
+    "polarity": {
+      "vi": "Phân ly hoàn toàn thành ion trong nước (chất điện ly mạnh)",
+      "en": "Fully dissociated ionic species in aqueous solution (strong electrolyte)",
+      "zh": "在水溶液中完全解离为离子（强电解质）"
+    }
+  },
+  "properties": {
+    "molarMass": 74.44,
+    "appearance": {
+      "vi": "Chất lỏng trong suốt màu vàng lục nhạt, có mùi clo đặc trưng",
+      "en": "Clear, pale greenish-yellow liquid with a characteristic chlorine-like odor",
+      "zh": "浅黄绿色透明液体，具有特征性氯气味"
+    },
+    "density": {
+      "vi": "1.075 g/mL (5%), 1.123 g/mL (8%), 1.155 g/mL (10%), 1.190 g/mL (12%) ở 20 °C (Cần kiểm tra theo SDS của nhà cung cấp)",
+      "en": "1.075 g/mL (5%), 1.123 g/mL (8%), 1.155 g/mL (10%), 1.190 g/mL (12%) at 20 °C (Verify per supplier SDS)",
+      "zh": "20 °C 时约为 1.075 g/mL (5%)、1.123 g/mL (8%)、1.155 g/mL (10%)、1.190 g/mL (12%)（请以供应商SDS为准）"
+    },
+    "meltingPoint": {
+      "vi": "Khoảng -6 °C (5%) đến -20 °C (12% công nghiệp) — Cần kiểm tra theo SDS của nhà cung cấp",
+      "en": "Approx. -6 °C (5%) to -20 °C (12% industrial) — Verify per supplier SDS",
+      "zh": "约 -6 °C（5%）至 -20 °C（12% 工业级）（请以供应商SDS为准）"
+    },
+    "boilingPoint": {
+      "vi": "Khoảng 101–110 °C, nhưng phân hủy trước khi sôi (Cần kiểm tra theo SDS của nhà cung cấp)",
+      "en": "Approx. 101–110 °C; decomposes prior to true boiling (Verify per supplier SDS)",
+      "zh": "约 101–110 °C，沸腾前即发生分解（请以供应商SDS为准）"
+    },
+    "solubilityInWater": {
+      "vi": "Tan hoàn toàn trong nước",
+      "en": "Completely miscible with water",
+      "zh": "与水完全互溶"
+    },
+    "ph": {
+      "vi": "Kiềm mạnh, thường 11.5–13.5 ở 20 °C do có NaOH ổn định (Cần kiểm tra theo SDS của nhà cung cấp)",
+      "en": "Strongly alkaline, typically pH 11.5–13.5 at 20 °C due to stabilizing NaOH (Verify per supplier SDS)",
+      "zh": "强碱性，因含稳定用氢氧化钠，20 °C 下 pH 通常为 11.5–13.5（请以供应商SDS为准）"
+    },
+    "vaporPressure": {
+      "vi": "Khoảng 12–17.5 mmHg ở 20 °C (tương đương áp suất hơi dung dịch nước chứa NaOH/NaCl — Cần kiểm tra theo SDS của nhà cung cấp)",
+      "en": "Approx. 12–17.5 mmHg at 20 °C (aqueous solution vapor pressure — Verify per supplier SDS)",
+      "zh": "20 °C 时约 12–17.5 mmHg（水溶液蒸气压，请以供应商SDS为准）"
+    },
+    "flashPoint": {
+      "vi": "Không cháy (chất oxy hóa vô cơ dạng dung dịch nước)",
+      "en": "Non-flammable (aqueous inorganic oxidizer)",
+      "zh": "不燃（水性无机氧化剂）"
+    },
+    "explosiveLimits": {
+      "vi": "Không dễ nổ ở dạng dung dịch nước thông thường, nhưng giải phóng khí độc Cl2 khi gặp axit và khí O2 khi phân hủy nhiệt/xúc tác",
+      "en": "Non-explosive as standard aqueous solution, but liberates toxic Cl2 gas with acids and O2 gas upon thermal/catalytic decomposition",
+      "zh": "常规水溶液不易燃爆，但遇酸释放剧毒氯气，受热或受催化分解会释放氧气"
+    }
+  },
+  "commercialGrades": {
+    "commonConcentrations": [
+      {
+        "label": {
+          "vi": "Dung dịch 5% clo hoạt tính (~5% w/w, tẩy rửa dân dụng / y tế)",
+          "en": "5% active chlorine (~5% w/w, institutional sanitation / bleach)",
+          "zh": "5% 有效氯溶液（约 5% w/w，卫生消毒/漂白）"
+        },
+        "massPercent": 5,
+        "molarityApprox": 0.72,
+        "densityAt20C": 1.075
+      },
+      {
+        "label": {
+          "vi": "Dung dịch 8% clo hoạt tính (~8% w/w, khử trùng nước / thực phẩm)",
+          "en": "8% active chlorine (~8% w/w, water & food-plant sanitation)",
+          "zh": "8% 有效氯溶液（约 8% w/w，水处理/食品厂消毒）"
+        },
+        "massPercent": 8,
+        "molarityApprox": 1.21,
+        "densityAt20C": 1.123
+      },
+      {
+        "label": {
+          "vi": "Dung dịch 10% clo hoạt tính (~10% w/w, xử lý nước công nghiệp)",
+          "en": "10% active chlorine (~10% w/w, industrial water treatment)",
+          "zh": "10% 有效氯溶液（约 10% w/w，工业水处理）"
+        },
+        "massPercent": 10,
+        "molarityApprox": 1.55,
+        "densityAt20C": 1.155
+      },
+      {
+        "label": {
+          "vi": "Dung dịch 12% clo hoạt tính (~12% w/w, cấp công nghiệp dệt nhuộm / giấy)",
+          "en": "12% active chlorine (~12% w/w, industrial textile / pulp grade)",
+          "zh": "12% 有效氯溶液（约 12% w/w，工业印染/造纸级）"
+        },
+        "massPercent": 12,
+        "molarityApprox": 1.92,
+        "densityAt20C": 1.19
+      }
+    ],
+    "purityGrades": [
+      {
+        "grade": "Type I / II Industrial Grade (GB/T 19106-2013)",
+        "description": {
+          "vi": "Dung dịch NaOCl công nghiệp chuẩn 10–12% clo hoạt tính có NaOH dư ổn định pH, sử dụng trong dệt nhuộm, bột giấy và khử trùng nước thải.",
+          "en": "Standard industrial 10–12% active chlorine solution stabilized with excess NaOH for textiles, pulp, and wastewater disinfection.",
+          "zh": "符合 GB/T 19106-2013 的工业级次氯酸钠（10–12% 有效氯），含过量碱稳定剂，用于印染、造纸及废水消毒。"
+        }
+      },
+      {
+        "grade": "Potable Water / Food-Contact Grade",
+        "description": {
+          "vi": "Cấp hàm lượng kim loại nặng và bromate/chlorate kiểm soát nghiêm ngặt, dùng khử trùng nước cấp sinh hoạt và vệ sinh thiết bị chế biến thực phẩm.",
+          "en": "Low heavy-metal and controlled bromate/chlorate grade certified for potable water disinfection and food-processing sanitation.",
+          "zh": "低重金属及低氯酸盐/溴酸盐控制级，适用于饮用水消毒与食品加工设备清洗。"
+        }
+      }
+    ],
+    "standards": [
+      "GB/T 19106-2013 (Sodium Hypochlorite)",
+      "GB 12268 (List of Dangerous Goods)",
+      "UN 1791 (Hypochlorite Solution)"
+    ],
+    "conversionTable": [
+      {
+        "massPercent": 1,
+        "densityGPerMl": 1.014,
+        "gPerL": 10.14,
+        "molPerL": 0.14
+      },
+      {
+        "massPercent": 3,
+        "densityGPerMl": 1.04,
+        "gPerL": 31.2,
+        "molPerL": 0.42
+      },
+      {
+        "massPercent": 5,
+        "densityGPerMl": 1.075,
+        "gPerL": 53.75,
+        "molPerL": 0.72
+      },
+      {
+        "massPercent": 8,
+        "densityGPerMl": 1.123,
+        "gPerL": 89.84,
+        "molPerL": 1.21
+      },
+      {
+        "massPercent": 10,
+        "densityGPerMl": 1.155,
+        "gPerL": 115.5,
+        "molPerL": 1.55
+      },
+      {
+        "massPercent": 12,
+        "densityGPerMl": 1.19,
+        "gPerL": 142.8,
+        "molPerL": 1.92
+      }
+    ]
+  },
+  "dilutionParams": {
+    "maxCommercialMassPercent": 12,
+    "maxCommercialMolarity": 1.92,
+    "molarHeatOfDilutionKjPerMol": 4.0,
+    "additionOrder": "solute_to_water",
+    "additionOrderRule": {
+      "vi": "Rót từ từ dung dịch NaOCl đậm đặc vào nước sạch (nước trung tính hoặc hơi kiềm, không dùng nước có tính axit) trong tủ hút, khuấy đều nhẹ nhàng để tránh bắn giọt.",
+      "en": "Add concentrated NaOCl solution slowly into clean water (neutral/non-acidic water) inside a fume hood while stirring gently to avoid splashing.",
+      "zh": "在通风橱内将浓次氯酸钠溶液缓慢加入洁净清水（中性水，严禁酸性水）中并轻柔搅拌，防止飞溅。"
+    },
+    "recommendedContainers": {
+      "vi": "HDPE đục màu, PVC/CPVC, FRP (nhựa gia cường sợi thủy tinh) hoặc cao su lót chuyên dụng kháng kiềm–oxy hóa, có nắp thông hơi nhẹ tránh tích áp khí oxy.",
+      "en": "Opaque HDPE, PVC/CPVC, FRP, or lined corrosion-resistant tanks fitted with pressure-relief vents.",
+      "zh": "遮光高密度聚乙烯（HDPE）、PVC/CPVC、玻璃钢（FRP）或耐腐蚀衬里储罐，并配备适当排气装置以防氧气积聚。"
+    },
+    "incompatibleContainers": {
+      "vi": "Thép carbon, thép không gỉ thông thường (rỗ ăn mòn bởi ion Cl-), nhôm, kẽm, đồng, đồng thau và các bồn từng chứa axit hoặc amoniac.",
+      "en": "Carbon steel, common stainless steels (chloride pitting), aluminum, zinc, copper, brass, and any vessel previously holding acids or ammonia.",
+      "zh": "碳钢、普通不锈钢（氯离子点蚀）、铝、锌、铜、黄铜，以及曾盛装过酸液或氨水的容器。"
+    },
+    "requiresFumeHood": true,
+    "requiresIceBathThresholdDeltaT": 15,
+    "requiredPpeIds": [
+      "goggles",
+      "faceshield",
+      "gloves_nitrile",
+      "gloves_neoprene",
+      "labcoat",
+      "apron",
+      "fumehood"
+    ]
+  },
+  "industrialProduction": {
+    "processName": {
+      "vi": "Quy trình hấp thụ khí clo trong dung dịch natri hydroxit (từ công nghệ xút–clo)",
+      "en": "Chlorine absorption in aqueous sodium hydroxide (chlor-alkali process)",
+      "zh": "氢氧化钠溶液吸收氯气工艺（氯碱法）"
+    },
+    "feedstocks": {
+      "vi": "Khí clo (Cl2) và dung dịch natri hydroxit (NaOH) thu được từ tổ hợp sản xuất xút–clo công nghiệp.",
+      "en": "Chlorine gas (Cl2) and aqueous sodium hydroxide (NaOH) sourced from industrial chlor-alkali production.",
+      "zh": "来自工业氯碱装置的氯气（Cl2）与氢氧化钠（NaOH）水溶液。"
+    },
+    "overallEquation": "Cl2 + 2 NaOH -> NaOCl + NaCl + H2O",
+    "blockDiagramSteps": [
+      {
+        "stepTitle": {
+          "vi": "1. Cung cấp nguyên liệu từ cụm xút–clo",
+          "en": "1. Chlor-alkali feedstock supply",
+          "zh": "1. 氯碱原料供应"
+        },
+        "description": {
+          "vi": "Khí clo và dung dịch kiềm NaOH được cấp từ hệ thống sản xuất xút–clo công nghiệp sang khu vực hấp thụ kín.",
+          "en": "Chlorine gas and caustic soda solution are routed from chlor-alkali units into a closed absorption train.",
+          "zh": "氯气和烧碱溶液由氯碱单元输送至密闭吸收系统。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "2. Hấp thụ khí–lỏng có giải nhiệt",
+          "en": "2. Cooled gas–liquid absorption",
+          "zh": "2. 冷却气液吸收反应"
+        },
+        "description": {
+          "vi": "Khí Cl2 được hấp thụ vào dòng dung dịch NaOH kèm hệ thống trao đổi nhiệt nhằm kiểm soát phản ứng tạo NaOCl và hạn chế phân hủy thành clorat.",
+          "en": "Chlorine gas is absorbed into circulating NaOH solution with heat removal to favor NaOCl formation and suppress chlorate formation.",
+          "zh": "氯气在换热控温条件下被循环氢氧化钠溶液吸收，生成次氯酸钠并抑制副产物氯酸盐生成。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "3. Lọc tinh và ổn định độ kiềm",
+          "en": "3. Filtration and alkalinity stabilization",
+          "zh": "3. 精密过滤与碱度稳定"
+        },
+        "description": {
+          "vi": "Dung dịch được lọc loại bỏ tạp chất rắn vết xúc tác phân hủy và giữ kiềm dư ổn định để duy trì hàm lượng clo hoạt tính.",
+          "en": "The product stream is filtered to remove trace decomposition-catalyzing solids and stabilized at alkaline pH.",
+          "zh": "过滤去除微量催化分解悬浮物并维持适度过剩碱度以稳定有效氯。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "4. Kiểm tra clo hoạt tính và đóng gói tránh sáng",
+          "en": "4. Active chlorine assay and opaque packaging",
+          "zh": "4. 有效氯检验与避光包装"
+        },
+        "description": {
+          "vi": "Kiểm nghiệm hàm lượng clo hoạt tính theo chuẩn thương mại và nạp vào bồn/can tối màu có van xả áp.",
+          "en": "Active chlorine concentration is verified against specification and filled into UV-opaque vented containers.",
+          "zh": "检测有效氯含量合格后，灌装至遮光且带排气装置的容器。"
+        }
+      }
+    ],
+    "economicSignificance": {
+      "vi": "Là hóa chất khử trùng và oxy hóa phổ biến, chi phí hợp lý và an toàn vận chuyển hơn khí clo hóa lỏng trong cấp nước sạch, xử lý nước thải và tẩy trắng công nghiệp.",
+      "en": "Essential bulk disinfectant and bleach that reduces acute toxic-gas transport hazards compared to liquefied chlorine in water utilities and textile plants.",
+      "zh": "应用最广泛的大宗杀菌消毒与漂白化学品，在供水、污水处理与印染领域比液氯运输与投加更具安全性。"
+    }
+  },
+  "applications": {
+    "byIndustry": [
+      {
+        "industry": {
+          "vi": "Khử trùng nước cấp & xử lý nước thải",
+          "en": "Water disinfection and wastewater treatment",
+          "zh": "饮用水消毒与污水处理"
+        },
+        "role": {
+          "vi": "Tiêu diệt vi sinh vật gây bệnh, oxy hóa amoni/mùi hôi và kiểm soát tảo sinh học tại trạm cấp nước và xử lý nước thải.",
+          "en": "Inactivates pathogens, oxidizes odors and biofilms, and maintains residual disinfection in municipal and industrial water systems.",
+          "zh": "杀灭病原微生物、消除异味及生物膜，并在市政和工业水系统中维持余氯消毒效果。"
+        }
+      },
+      {
+        "industry": {
+          "vi": "Công nghiệp dệt nhuộm & bột giấy",
+          "en": "Textile bleaching and pulp processing",
+          "zh": "纺织印染与造纸漂白"
+        },
+        "role": {
+          "vi": "Tẩy trắng sợi, khử màu nước thải nhuộm và làm sạch bồn bể quy trình.",
+          "en": "Provides controlled bleaching of cellulosic fibers, dye-effluent decolorization, and process equipment sanitation.",
+          "zh": "用于纤维素织物漂白、印染废水脱色及生产设备清洗消毒。"
+        }
+      },
+      {
+        "industry": {
+          "vi": "Y tế, chế biến thực phẩm & thủy sản",
+          "en": "Healthcare, food processing, and aquaculture sanitation",
+          "zh": "医疗卫生、食品加工及水产消毒"
+        },
+        "role": {
+          "vi": "Pha loãng làm dung dịch sát khuẩn bề mặt, dây chuyền chế biến thực phẩm và xử lý nước ao nuôi theo liều lượng cho phép.",
+          "en": "Diluted for surface sanitization, food-contact equipment disinfection, and regulated water sanitation.",
+          "zh": "稀释后用于物体表面消毒、食品加工设备清洗及规范的水体消毒。"
+        }
+      }
+    ],
+    "vietnamAndDongNaiContext": {
+      "vi": "Tại Đồng Nai, NaOCl 10–12% (Nước Javel) được sử dụng rộng rãi tại các nhà máy cấp nước sạch (hệ thống cấp nước Biên Hòa, Nhơn Trạch, Long Thành), các trạm xử lý nước thải tập trung ở KCN Amata, Loteco, Nhơn Trạch và nhiều cơ sở dệt nhuộm, chế biến thực phẩm. Do thời tiết nắng nóng ở miền Nam, NaOCl dễ mất hoạt lực nhanh và tạo áp suất khí oxy nếu đặt bồn chứa ngoài nắng không che chắn hoặc pha trộn nhầm với phèn/axit xử lý nước.",
+      "en": "In Dong Nai, 10–12% NaOCl is widely used by municipal water plants, centralized wastewater facilities in Amata, Loteco, and Nhon Trach industrial parks, and local textile and food-processing plants. Southern Vietnam's high ambient heat accelerates active-chlorine loss and gas buildup in unshaded outdoor tanks, while accidental mixing with acidic coagulants remains a critical plant-safety hazard.",
+      "zh": "在越南同奈省，10–12% 次氯酸钠广泛用于市政自来水厂、Amata 与仁泽等工业区集中污水处理站及纺织、食品加工厂。越南南部高温强日照会加速露天储罐有效氯衰减和产气，而与酸性絮凝剂混入则是现场最严峻的安全隐患之一。"
+    }
+  },
+  "degradationAndStorage": {
+    "mechanism": {
+      "vi": "Mất clo hoạt tính theo hai con đường: tự oxy hóa khử (dị phân) tạo natri clorat và natri clorua (3 NaOCl -> NaClO3 + 2 NaCl) và phân hủy giải phóng khí oxy (2 NaOCl -> 2 NaCl + O2). Khi pH giảm xuống vùng axit hoặc trung tính thấp, cân bằng chuyển mạnh sang HOCl và giải phóng khí clo (Cl2) độc hại.",
+      "en": "Loses active chlorine via disproportionation into sodium chlorate and sodium chloride (3 NaOCl -> NaClO3 + 2 NaCl) and catalytic decomposition releasing oxygen gas (2 NaOCl -> 2 NaCl + O2). Drop in pH shifts equilibrium toward HOCl and liberates toxic Cl2 gas.",
+      "zh": "有效氯衰减主要通过两条途径：歧化反应生成氯酸钠和氯化钠（3 NaOCl -> NaClO3 + 2 NaCl），以及催化分解生成氯化钠和氧气（2 NaOCl -> 2 NaCl + O2）。当 pH 降低时，平衡向次氯酸转移并释放剧毒氯气。"
+    },
+    "visualSigns": {
+      "vi": "Màu vàng lục nhạt nhạt dần thành không màu, giảm hiệu quả tẩy/khử trùng, xuất hiện bọt khí O2 li ti hoặc có mùi clo hắc nồng bất thường quanh khu vực bồn chứa (dấu hiệu pH giảm hoặc rò rỉ).",
+      "en": "Pale yellow-green color fades toward colorless, loss of bleaching/disinfection potency, fine O2 gas bubbling, or sharp chlorine odor around tanks indicating pH drop or leakage.",
+      "zh": "浅黄绿色逐渐褪色变淡、漂白或杀菌效力下降、液体出现细微氧气泡，或罐区出现刺鼻氯气味（提示 pH 下降或泄漏）。"
+    },
+    "acceleratingFactors": {
+      "vi": "Nhiệt độ cao (> 25–30 °C), ánh sáng mặt trời/tia UV, pH giảm dưới 11, tạp chất ion kim loại chuyển tiếp (Fe, Cu, Ni, Co) và thời gian lưu kho kéo dài.",
+      "en": "Elevated temperature (> 25–30 °C), sunlight/UV light, pH dropping below 11, trace transition metal ions (Fe, Cu, Ni, Co), and prolonged storage duration.",
+      "zh": "高温（> 25–30 °C）、日光/紫外线照射、pH 降至 11 以下、微量过渡金属离子（Fe、Cu、Ni、Co）以及储存时间过长。"
+    },
+    "storageInstructions": {
+      "vi": "Lưu trữ trong bồn/can HDPE tối màu, có mái che chống nắng và thông gió tốt, nhiệt độ lý tưởng < 25 °C, đặt trên đê bao chống tràn riêng biệt và cách ly tuyệt đối khỏi khu vực axit, muối amoni, chất khử và chất hữu cơ.",
+      "en": "Store in UV-opaque HDPE or lined tanks in a shaded, cool (< 25 °C), ventilated, bunded area completely segregated from acids, ammonium salts, reducing agents, and organics.",
+      "zh": "存放于遮光 HDPE 或耐腐蚀衬里储罐中，置于阴凉（< 25 °C）、避光、通风且设防溢堤的独立区域，与酸类、铵盐、还原剂和有机物严格隔离。"
+    },
+    "shelfLife": {
+      "vi": "Ngắn hơn nhiều hóa chất vô cơ khác: nồng độ 10–12% suy giảm hoạt lực rõ rệt sau 1–3 tháng trong điều kiện khí hậu nóng nếu không làm mát; nên nhập theo chu kỳ ngắn và kiểm tra chuẩn độ định kỳ.",
+      "en": "Relatively short shelf life: 10–12% solutions lose significant active chlorine within 1–3 months in warm climates; manage inventory on short FIFO cycles and test assay periodically.",
+      "zh": "保质期较短：10–12% 溶液在炎热气候下 1–3 个月内有效氯即明显衰减，建议采用短周期先进先出管理并定期滴定复测。"
+    }
+  },
+  "operationalRisks": [
+    {
+      "mistake": {
+        "vi": "Pha chung hoặc bơm nhầm nước Javel vào bồn/đường ống chứa axit (HCl, H2SO4, axit tẩy rửa, phèn chua có tính axit)",
+        "en": "Mixing or mis-routing NaOCl into tanks or lines containing acids (HCl, H2SO4, acidic cleaners, or acidic coagulants)",
+        "zh": "将次氯酸钠与酸液（盐酸、硫酸、酸性清洗剂或酸性絮凝剂）混用或误接入同一管线/储罐"
+      },
+      "consequence": {
+        "vi": "Giải phóng tức thời lượng lớn khí clo (Cl2) cực độc màu vàng lục, gây ngộ độc hô hấp cấp, phù phổi và có thể tử vong trong không gian kín.",
+        "en": "Immediate evolution of highly toxic chlorine gas (Cl2), causing acute inhalation injury, pulmonary edema, and potential fatalities in confined areas.",
+        "zh": "瞬间释放大量剧毒氯气（Cl2），引发急性吸入中毒、肺水肿，在密闭空间内可致命。"
+      },
+      "correctWay": {
+        "vi": "Phân màu và khóa liên động đường ống nạp; dán nhãn song ngữ rõ ràng; luôn rửa sạch đường ống và kiểm tra pH trước khi chuyển hóa chất.",
+        "en": "Use color-coded, mechanically keyed couplings and lockout/interlocks; maintain clear labeling and never co-locate acid and bleach unloading points.",
+        "zh": "对卸料管线实施颜色标识和防误接互锁；保持清晰标识，严禁将酸液与次氯酸钠卸料口设于同一区域。"
+      }
+    },
+    {
+      "mistake": {
+        "vi": "Pha trộn NaOCl với dung dịch amoniac (NH3/NH4OH), muối amoni hoặc chất tẩy rửa chứa urê/amin",
+        "en": "Mixing NaOCl with ammonia (NH3/NH4OH), ammonium salts, or amine/urea-containing cleaners",
+        "zh": "将次氯酸钠与氨水、铵盐或含胺/尿素清洗剂混合"
+      },
+      "consequence": {
+        "vi": "Hình thành hỗn hợp khí độc chloramine và nitơ triclorua (NCl3) gây kích ứng dữ dội mắt–phổi và tiềm ẩn nguy cơ nổ phân hủy của NCl3.",
+        "en": "Generates toxic chloramine vapors and nitrogen trichloride (NCl3), causing severe respiratory/ocular injury and potential NCl3 decomposition hazard.",
+        "zh": "生成有毒氯胺气体及不稳定的三氯化氮（NCl3），导致严重眼和呼吸道损伤并存在分解爆炸风险。"
+      },
+      "correctWay": {
+        "vi": "Tuyệt đối không pha trộn hóa chất tẩy rửa; sử dụng riêng rẽ từng dung dịch theo quy trình và xả rửa bằng nước sạch giữa các bước.",
+        "en": "Never blend cleaning or disinfection chemicals; apply each chemical separately with thorough fresh-water rinsing in between.",
+        "zh": "严禁混合使用不同清洗消毒化学品；各工序单独使用并在中间用清水充分冲洗。"
+      }
+    },
+    {
+      "mistake": {
+        "vi": "Phơi nắng bồn/can NaOCl ngoài trời không mái che hoặc dùng bơm có chi tiết đồng/thép thường",
+        "en": "Storing NaOCl tanks in direct sunlight without shading, or pumping through copper/carbon-steel wetted parts",
+        "zh": "将次氯酸钠储罐露天暴晒，或使用含铜/碳钢过流部件的泵输送"
+      },
+      "consequence": {
+        "vi": "Hàm lượng clo hoạt tính sụt giảm nhanh, sinh cặn clorat/muối làm nghẹt bơm định lượng và tăng áp suất khí oxy gây nứt vỡ nắp/thành bồn.",
+        "en": "Rapid potency loss, chlorate/salt crystallization fouling metering pumps, and O2 gas pressure buildup stressing tank walls.",
+        "zh": "有效氯迅速失效，氯酸盐与盐类结晶堵塞计量泵，且氧气压力积聚导致罐体或盖子受损。"
+      },
+      "correctWay": {
+        "vi": "Đặt bồn dưới mái che cách nhiệt, kiểm tra thông hơi và dùng bơm màng/bơm từ vật liệu PVDF, PTFE hoặc PVC.",
+        "en": "Install shaded UV-protected storage with working vents and use PVDF, PTFE, or PVC wetted pump components.",
+        "zh": "设置遮阳隔热棚和有效排气口，选用 PVDF、PTFE 或 PVC 等耐腐蚀过流材质的输送泵。"
+      }
+    }
+  ],
+  "incompatibilitySummary": [
+    {
+      "targetGroup": {
+        "vi": "Tất cả axit vô cơ và hữu cơ (HCl, H2SO4, HNO3, giấm/axit axetic, phèn axit)",
+        "en": "All inorganic and organic acids (HCl, H2SO4, HNO3, acetic acid, acidic salts)",
+        "zh": "所有无机酸与有机酸（盐酸、硫酸、硝酸、乙酸及酸性盐）"
+      },
+      "hazardWarning": {
+        "vi": "Giải phóng khí độc cực nguy hiểm: sinh khí clo (Cl2) độc hại gây ngạt và bỏng đường hô hấp cấp.",
+        "en": "Toxic gas hazard: liberates toxic chlorine gas (Cl2) causing acute inhalation toxicity and pulmonary injury.",
+        "zh": "剧毒气体风险：迅速释放剧毒氯气（Cl2），导致急性吸入中毒和肺损伤。"
+      }
+    },
+    {
+      "targetGroup": {
+        "vi": "Amoniac, muối amoni, amin, urê và chất khử/hữu cơ dễ oxy hóa",
+        "en": "Ammonia, ammonium salts, amines, urea, reducing agents, and oxidizable organics",
+        "zh": "氨、铵盐、胺类、尿素、还原剂及易氧化有机物"
+      },
+      "hazardWarning": {
+        "vi": "Khí độc & tỏa nhiệt dữ dội: phản ứng với amoniac/amin tạo chloramine và NCl3 độc hại; phản ứng với chất khử/hữu cơ gây tỏa nhiệt mạnh và bắn hóa chất.",
+        "en": "Toxic gas and violent exotherm: reacts with ammonia/amines to form toxic chloramines/NCl3; reacts exothermically with reducing agents and organics.",
+        "zh": "有毒气体与剧烈放热风险：与氨/胺反应生成有毒氯胺和三氯化氮；与还原剂及有机物接触产生剧烈放热与喷溅。"
+      }
+    }
+  ],
+  "safety": {
+    "mandatoryPpe": {
+      "vi": "Kính bảo hộ kín kết hợp tấm che mặt, găng tay nitrile hoặc neoprene dài cổ, tạp dề kháng hóa chất, quần áo bảo hộ kín và giày bảo hộ chống hóa chất.",
+      "en": "Chemical splash goggles plus face shield, long-cuff nitrile or neoprene gloves, chemical apron, protective clothing, and chemical-resistant footwear.",
+      "zh": "防飞溅护目镜加面罩、长袖丁腈或氯丁橡胶手套、耐化学品围裙、防护服及防化学品安全鞋。"
+    },
+    "ventilationAndEmergencyEquipment": {
+      "vi": "Thao tác pha chế trong tủ hút khí độc hoặc khu vực thông gió cục bộ tốt; trang bị vòi rửa mắt, vòi tắm khẩn cấp và cảm biến cảnh báo khí Cl2 tại kho bồn lớn.",
+      "en": "Perform dilution inside a fume hood or locally exhausted workstation; provide emergency eyewash, safety shower, and Cl2 gas detectors in bulk tank areas.",
+      "zh": "在通风橱或良好局部排风处配制稀释；配备紧急洗眼器、安全淋浴，大型罐区应设置氯气泄漏报警仪。"
+    },
+    "firstAid": {
+      "eye": {
+        "vi": "Rửa mắt ngay dưới dòng nước sạch liên tục ít nhất 15–20 phút, giữ mở mí mắt, tháo kính áp tròng nếu có thể và đưa đi cấp cứu mắt ngay.",
+        "en": "Irrigate eyes immediately with clean running water for at least 15–20 minutes, holding eyelids open; seek immediate medical attention.",
+        "zh": "立即撑开眼睑用大量流动清水持续冲洗至少 15–20 分钟，并立即送医救治。"
+      },
+      "skin": {
+        "vi": "Tháo bỏ ngay quần áo nhiễm hóa chất dưới vòi tắm khẩn cấp và rửa da với thật nhiều nước sạch trong ít nhất 15 phút cho đến khi hết cảm giác trơn kiềm.",
+        "en": "Remove contaminated clothing under a safety shower and flush skin thoroughly with water for at least 15 minutes until slippery alkaline feel subsides.",
+        "zh": "在安全淋浴下立即脱去受污染衣物，用大量流动清水冲洗皮肤至少 15 分钟，直至消除滑腻感。"
+      },
+      "inhalation": {
+        "vi": "Đưa ngay nạn nhân khỏi khu vực có hơi Javel hoặc khí Cl2 ra nơi thoáng khí, giữ yên tĩnh, theo dõi dấu hiệu khó thở/ho tức ngực và gọi cấp cứu y tế.",
+        "en": "Move victim immediately to fresh air, keep at rest, monitor for cough or delayed breathing difficulty (especially if acid mixing occurred), and seek medical care.",
+        "zh": "立即将患者转移至空气新鲜处，保持安静休息，密切监测咳嗽或迟发性呼吸困难（尤需警惕混酸产生氯气）并立即就医。"
+      },
+      "ingestion": {
+        "vi": "Súc miệng bằng nước sạch; không gây nôn. Nếu nạn nhân tỉnh táo và nuốt được, có thể cho uống từng ngụm nhỏ nước hoặc sữa theo hướng dẫn nhân viên y tế và chuyển viện ngay.",
+        "en": "Rinse mouth with water; do NOT induce vomiting. Seek immediate emergency medical attention.",
+        "zh": "用清水漱口；严禁催吐。立即呼叫急救医疗机构送医处理。"
+      }
+    },
+    "spillResponse": {
+      "vi": "Thông gió mạnh khu vực, tuyệt đối không để axit tiếp xúc với vũng tràn. Khoanh vùng bằng vật liệu thấm trơ vô cơ (cát sạch, vermiculite), thu gom vào thùng nhựa đậy lỏng rồi trung hòa kiểm soát bằng dung dịch natri thiosunfat hoặc natri bisulfit theo SOP an toàn.",
+      "en": "Ventilate area and strictly prevent any contact with acids. Dike and absorb with inert inorganic sorbent (vermiculite/sand), recover into vented plastic drums, or neutralize under controlled SOP with dilute reducing agent.",
+      "zh": "加强通风并严防任何酸性物质接触泄漏液。使用惰性无机吸附材料（蛭石或洁净砂土）围堵吸附后装入塑料桶，或按合规 SOP 用稀释还原剂受控中和。"
+    },
+    "wasteAndQcvn": {
+      "vi": "Không xả trực tiếp nước Javel chưa khử clo dư ra cống/nguồn tiếp nhận; phải khử clo dư bằng chất khử phù hợp và kiểm soát clo dư, pH đạt giới hạn QCVN 40:2021/BTNMT trước khi xả thải.",
+      "en": "Never discharge un-dechlorinated bleach to drains or waterways; dechlorinate and neutralize pH to comply with QCVN 40:2021/BTNMT discharge limits.",
+      "zh": "严禁将未脱氯的次氯酸钠直接排入下水道或水体；排放前须完成脱氯与 pH 调节并满足 QCVN 40:2021/BTNMT 排放限值。"
+    },
+    "fireProtection": {
+      "vi": "Dung dịch không tự cháy nhưng có thể ăn mòn/oxy hóa vật liệu lân cận khi khô cạn; dùng nước phun sương làm mát bồn chứa trong đám cháy xung quanh và phòng hơi khí độc phát sinh.",
+      "en": "Non-combustible liquid, but dried residues act as oxidizers; cool nearby containers with water spray and use SCBA if thermal decomposition generates chlorine/acidic fumes.",
+      "zh": "液体本身不燃，但干燥残渣具氧化性；周边起火时使用雾状水冷却容器，若高温分解产生氯气等有毒烟雾需佩戴正压式空气呼吸器。"
+    },
+    "occupationalExposureLimits": {
+      "twa": {
+        "vi": "Không có ngưỡng TWA riêng cho dung dịch NaOCl; kiểm soát chặt hơi khí clo thứ cấp theo QCVN 03:2019/BYT (Clo: TWA 1.5 mg/m³) và AIHA WEEL (NaOCl mist: 2 mg/m³ STEL)",
+        "en": "No standalone PEL-TWA for liquid NaOCl; monitor potential secondary Cl2 gas against QCVN 03:2019/BYT (Cl2 TWA 1.5 mg/m³ / ACGIH 0.5 ppm) and AIHA WEEL (2 mg/m³ STEL for NaOCl)",
+        "zh": "液体次氯酸钠无独立 TWA 限值；须严格管控次生氯气（参照 QCVN 03:2019/BYT 氯气 TWA 1.5 mg/m³）及 AIHA WEEL（NaOCl 15分钟短时间限值 2 mg/m³）"
+      },
+      "stel": {
+        "vi": "2 mg/m³ (15 phút, AIHA WEEL cho NaOCl); đối với khí Cl2 thứ cấp: 3.0 mg/m³ (QCVN 03:2019/BYT)",
+        "en": "2 mg/m³ (15-min AIHA WEEL for NaOCl); secondary Cl2 gas STEL: 3.0 mg/m³ (QCVN 03:2019/BYT) / 0.4 ppm (ACGIH)",
+        "zh": "2 mg/m³（15 分钟 AIHA WEEL）；次生氯气短时间接触限值：3.0 mg/m³（QCVN 03:2019/BYT）"
+      },
+      "referenceStandard": "QCVN 03:2019/BYT (Cl2); AIHA WEEL (NaOCl)"
+    }
+  },
+  "vietnamLegal": {
+    "classification": {
+      "vi": "Hóa chất nguy hiểm nhóm ăn mòn và độc hại môi trường thủy sinh; quản lý theo danh mục hóa chất phải khai báo, hóa chất kinh doanh có điều kiện và/hoặc ngưỡng lập kế hoạch ứng phó sự cố theo Luật Hóa chất 69/2025/QH15 và Nghị định 24/2026/NĐ-CP.",
+      "en": "Hazardous corrosive and aquatic-toxic chemical regulated for import declaration, conditional trading/storage safety, and incident planning thresholds under Chemical Law 69/2025/QH15 and Decree 24/2026/ND-CP.",
+      "zh": "腐蚀性及水生毒性危险化学品；依据越南《化学品法》69/2025/QH15 及第 24/2026/NĐ-CP 号议定，纳入进口申报、有条件经营与事故应急预案管理。"
+    },
+    "legalBasis": [
+      "Luật Hóa chất số 69/2025/QH15",
+      "Nghị định số 24/2026/NĐ-CP",
+      "Nghị định số 25/2026/NĐ-CP",
+      "Nghị định số 26/2026/NĐ-CP"
+    ],
+    "importDeclaration": {
+      "vi": "Nhập khẩu dung dịch NaOCl thuộc mã HS 2828.90 thực hiện khai báo hóa chất qua Cổng thông tin một cửa quốc gia trước khi thông quan theo quy định tại Nghị định 26/2026/NĐ-CP.",
+      "en": "Imports under HS 2828.90 require electronic chemical declaration via the National Single Window prior to customs clearance under Decree 26/2026/ND-CP.",
+      "zh": "HS 编码 2828.90 项下进口次氯酸钠须在清关前按第 26/2026/NĐ-CP 号议定通过国家单一窗口完成化学品申报。"
+    },
+    "licensingAndControl": {
+      "vi": "Tổ chức sản xuất, kinh doanh và sử dụng phải bảo đảm điều kiện kho chứa chống ăn mòn, có đê bao, tách biệt khu axit, huấn luyện an toàn hóa chất và lập Biện pháp/Kế hoạch phòng ngừa ứng phó sự cố theo Nghị định 24/2026/NĐ-CP, 25/2026/NĐ-CP và 26/2026/NĐ-CP.",
+      "en": "Producers, traders, and industrial users must maintain corrosion-resistant bunded storage segregated from acids, conduct mandatory safety training, and establish incident prevention measures/plans under Decrees 24, 25, and 26/2026/ND-CP.",
+      "zh": "生产、经营和使用单位须按第 24、25、26/2026/NĐ-CP 号议定配备防腐蚀防溢堤仓库、严格隔离酸类、落实安全培训并编制事故应急预案。"
+    },
+    "mixtureThreshold": {
+      "vi": "Áp dụng theo ngưỡng hàm lượng clo hoạt tính/NaOCl và khối lượng tồn trữ quy định tại Phụ lục Nghị định 24/2026/NĐ-CP (đối chiếu trực tiếp với dung dịch 5%, 8%, 10% hoặc 12%).",
+      "en": "Threshold obligations apply according to active chlorine/NaOCl concentration and storage volume listed in Decree 24/2026/ND-CP Annexes (verify for 5%, 8%, 10%, or 12% grades).",
+      "zh": "监管阈值依据第 24/2026/NĐ-CP 号议定附件所列浓度及储量确定（需按 5%、8%、10% 或 12% 实际规格核对）。"
+    },
+    "legalVerifiedAt": "2026-12-26"
+  },
+  "updatedAt": "2026-12-26",
+  "nguon": [
+    {
+      "name": "PubChem — Sodium hypochlorite (CID 23665760)",
+      "refId": "CID 23665760 / CAS 7681-52-9",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Sodium-hypochlorite"
+    },
+    {
+      "name": "PRC National Standards GB/T 19106-2013 & GB 12268",
+      "refId": "GB/T 19106-2013 / GB 12268",
+      "note": "Industrial sodium hypochlorite specification and Chinese dangerous goods list"
+    },
+    {
+      "name": "QCVN 03:2019/BYT & QCVN 40:2021/BTNMT",
+      "refId": "QCVN 03:2019/BYT / QCVN 40:2021/BTNMT",
+      "note": "Vietnam occupational exposure limit (chlorine) and industrial wastewater technical regulation"
+    },
+    {
+      "name": "Luật Hóa chất 69/2025/QH15 & Nghị định 24, 25, 26/2026/NĐ-CP",
+      "refId": "69/2025/QH15",
+      "url": "https://chinhphu.vn"
+    }
+  ]
+}

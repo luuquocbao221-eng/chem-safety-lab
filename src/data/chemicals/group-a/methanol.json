@@ -1,0 +1,525 @@
+{
+  "id": "methanol",
+  "group": "A",
+  "dataCompleteness": "scaffold",
+  "category": "organic_solvent",
+  "aqueousDilutionSupported": true,
+  "identity": {
+    "name": {
+      "vi": "Methanol (Cồn metylic)",
+      "en": "Methanol",
+      "zh": "甲醇"
+    },
+    "chineseGb": {
+      "hanzi": "甲醇",
+      "pinyin": "jiǎchún",
+      "gbStandardRef": "GB/T 338-2011 / GB 12268-2012"
+    },
+    "iupacName": "Methanol",
+    "tradeNames": {
+      "vi": ["Cồn công nghiệp", "Methanol", "Ancol metylic", "Rượu gỗ"],
+      "en": ["Methyl alcohol", "Wood alcohol", "MeOH"],
+      "zh": ["甲醇", "木醇", "木精"]
+    },
+    "formula": "CH3OH",
+    "formulaDisplay": "CH₃OH",
+    "smiles": "CO",
+    "pubchemCid": 887,
+    "cas": "67-56-1",
+    "hsCode": "2905.11.00",
+    "unNumber": "UN1230",
+    "ghs": {
+      "signalWord": "danger",
+      "pictograms": ["GHS02", "GHS06", "GHS08"],
+      "hStatements": [
+        {
+          "code": "H225",
+          "text": {
+            "vi": "Chất lỏng và hơi rất dễ cháy",
+            "en": "Highly flammable liquid and vapor",
+            "zh": "高度易燃液体和蒸气"
+          }
+        },
+        {
+          "code": "H301+H311+H331",
+          "text": {
+            "vi": "Ngộ độc nếu nuốt phải, tiếp xúc qua da hoặc hít phải",
+            "en": "Toxic if swallowed, in contact with skin or if inhaled",
+            "zh": "吞咽、皮肤接触或吸入会中毒"
+          }
+        },
+        {
+          "code": "H370",
+          "text": {
+            "vi": "Gây tổn thương nghiêm trọng cho các cơ quan (dây thần kinh thị giác gây mù lòa và hệ thần kinh trung ương)",
+            "en": "Causes damage to organs (optic nerve causing blindness and central nervous system)",
+            "zh": "对器官造成损害（视神经损伤致盲及中枢神经系统损害）"
+          }
+        }
+      ],
+      "pStatements": [
+        {
+          "code": "P210",
+          "text": {
+            "vi": "Tránh xa nguồn nhiệt, bề mặt nóng, tia lửa, ngọn lửa trần và các nguồn gây cháy khác. Cấm hút thuốc",
+            "en": "Keep away from heat, hot surfaces, sparks, open flames and other ignition sources. No smoking",
+            "zh": "远离热源、热表面、火花、明火及其他点火源。禁止吸烟"
+          }
+        },
+        {
+          "code": "P260",
+          "text": {
+            "vi": "Không hít hơi hoặc sương dung môi",
+            "en": "Do not breathe vapors or mist",
+            "zh": "不要吸入蒸气或喷雾"
+          }
+        },
+        {
+          "code": "P280",
+          "text": {
+            "vi": "Đeo găng tay chống dung môi (cao su butyl), kính bảo hộ và quần áo bảo hộ",
+            "en": "Wear protective gloves (butyl rubber), eye protection, and protective clothing",
+            "zh": "戴防护手套（丁基橡胶）、防护眼镜及防护服"
+          }
+        },
+        {
+          "code": "P308+P311",
+          "text": {
+            "vi": "NẾU phơi nhiễm hoặc nghi ngờ phơi nhiễm: Gọi ngay trung tâm chống độc hoặc bác sĩ cấp cứu",
+            "en": "IF exposed or concerned: Call a POISON CENTER or doctor immediately",
+            "zh": "如接触或疑及接触：立即呼叫中毒控制中心或急救医生"
+          }
+        }
+      ]
+    }
+  },
+  "structure": {
+    "svg2dPath": "structures/2d/methanol.svg",
+    "sdf3dPath": "structures/3d/methanol.sdf",
+    "bondType": {
+      "vi": "Liên kết cộng hóa trị phân cực với nhóm hydroxyl (-OH) có khả năng tạo mạng liên kết hydro mạnh",
+      "en": "Polar covalent bonding featuring a hydroxyl (-OH) group capable of strong hydrogen bonding",
+      "zh": "极性共价键，含有可形成强氢键的羟基（-OH）"
+    },
+    "molecularGeometry": {
+      "vi": "Tứ diện tại nguyên tử Cacbon (sp³) và góc gập tại nguyên tử Oxy (~108,5°)",
+      "en": "Tetrahedral around carbon (sp³) and bent around oxygen (~108.5°)",
+      "zh": "碳原子呈四面体构型（sp³杂化），氧原子呈折线形（约 108.5°）"
+    },
+    "polarity": {
+      "vi": "Dung môi protic phân cực mạnh (hằng số điện môi ε ≈ 32,7 ở 25 °C)",
+      "en": "Strongly polar protic solvent (dielectric constant ε ≈ 32.7 at 25 °C)",
+      "zh": "强极性质子溶剂（25 °C 时介电常数 ε ≈ 32.7）"
+    }
+  },
+  "properties": {
+    "molarMass": 32.042,
+    "appearance": {
+      "vi": "Chất lỏng trong suốt không màu, dễ bay hơi, mùi cồn nhẹ dễ gây nhầm lẫn với etanol",
+      "en": "Clear colorless volatile liquid with a mild alcoholic odor easily mistaken for ethanol",
+      "zh": "无色透明易挥发液体，具有轻微酒味，极易与乙醇混淆"
+    },
+    "density": {
+      "vi": "0,7915 g/mL ở 20 °C (tinh khiết 99,9%)",
+      "en": "0.7915 g/mL at 20 °C (99.9% pure)",
+      "zh": "0.7915 g/mL（20 °C，99.9% 纯度）"
+    },
+    "meltingPoint": {
+      "vi": "-97,6 °C",
+      "en": "-97.6 °C",
+      "zh": "-97.6 °C"
+    },
+    "boilingPoint": {
+      "vi": "64,7 °C",
+      "en": "64.7 °C",
+      "zh": "64.7 °C"
+    },
+    "solubilityInWater": {
+      "vi": "Tan vô hạn trong nước, có hiện tượng co thể tích nhẹ và tỏa nhiệt nhẹ (~7,3 kJ/mol ở vô cùng loãng)",
+      "en": "Completely miscible with water with mild volume contraction and slight heat release (~7.3 kJ/mol)",
+      "zh": "与水以任意比例混溶，伴随轻微体积收缩与微弱放热（约 7.3 kJ/mol）"
+    },
+    "ph": {
+      "vi": "Trung tính (~7,0 trong dung dịch nước)",
+      "en": "Neutral (~7.0 in aqueous solution)",
+      "zh": "中性（水溶液中约 7.0）"
+    },
+    "vaporPressure": {
+      "vi": "12,9 kPa ở 20 °C",
+      "en": "12.9 kPa at 20 °C",
+      "zh": "12.9 kPa（20 °C）"
+    },
+    "flashPoint": {
+      "vi": "11 °C (cốc kín) / 9–12 °C (tùy chuẩn nhà cung cấp)",
+      "en": "11 °C (closed cup)",
+      "zh": "11 °C（闭杯）"
+    },
+    "explosiveLimits": {
+      "vi": "6,0 – 36,0% thể tích trong không khí",
+      "en": "6.0 – 36.0% vol in air",
+      "zh": "空气中爆炸极限：6.0 – 36.0%（体积分数）"
+    }
+  },
+  "commercialGrades": {
+    "commonConcentrations": [
+      {
+        "label": {
+          "vi": "Methanol công nghiệp / tinh khiết 99,5% w/w",
+          "en": "Industrial / Technical Methanol 99.5% w/w",
+          "zh": "工业级甲醇 99.5% w/w"
+        },
+        "massPercent": 99.5,
+        "molarityApprox": 24.59,
+        "densityAt20C": 0.7924
+      },
+      {
+        "label": {
+          "vi": "Methanol HPLC / tinh khiết cao 99,9% w/w",
+          "en": "HPLC / High-Purity Methanol 99.9% w/w",
+          "zh": "色谱纯/高纯甲醇 99.9% w/w"
+        },
+        "massPercent": 99.9,
+        "molarityApprox": 24.68,
+        "densityAt20C": 0.7915
+      }
+    ],
+    "purityGrades": [
+      {
+        "grade": "HPLC / LC-MS (≥ 99.9%)",
+        "description": {
+          "vi": "Cần kiểm tra theo SDS của nhà cung cấp (độ hấp thụ UV thấp, hàm lượng nước cực thấp)",
+          "en": "Verify per supplier SDS (low UV absorbance, ultra-low moisture)",
+          "zh": "请以供应商SDS为准（低紫外吸收、极低水分含量）"
+        }
+      },
+      {
+        "grade": "Industrial Grade (99.5–99.85%)",
+        "description": {
+          "vi": "Cần kiểm tra theo SDS của nhà cung cấp (dung môi công nghiệp, tổng hợp hóa học)",
+          "en": "Verify per supplier SDS (industrial solvent and chemical synthesis feedstock)",
+          "zh": "请以供应商SDS为准（工业溶剂及化工合成原料）"
+        }
+      }
+    ],
+    "standards": ["GB/T 338-2011", "IMPCA Methanol Reference Specification", "ACS Reagent Grade"],
+    "conversionTable": [
+      { "massPercent": 10, "densityGPerMl": 0.9815, "gPerL": 98.2, "molPerL": 3.06 },
+      { "massPercent": 30, "densityGPerMl": 0.9515, "gPerL": 285.5, "molPerL": 8.91 },
+      { "massPercent": 50, "densityGPerMl": 0.9156, "gPerL": 457.8, "molPerL": 14.29 },
+      { "massPercent": 80, "densityGPerMl": 0.8469, "gPerL": 677.5, "molPerL": 21.14 },
+      { "massPercent": 99.9, "densityGPerMl": 0.7915, "gPerL": 790.7, "molPerL": 24.68 }
+    ]
+  },
+  "dilutionParams": {
+    "maxCommercialMassPercent": 100,
+    "maxCommercialMolarity": 24.72,
+    "molarHeatOfDilutionKjPerMol": 7.3,
+    "additionOrder": "solute_to_water",
+    "additionOrderRule": {
+      "vi": "Rót methanol vào nước sạch trong tủ hút khí độc, tránh xa nguồn tia lửa điện và tĩnh điện; lưu ý sự co thể tích nhẹ nên định mức bằng bình định mức sau khi ổn định nhiệt độ.",
+      "en": "Add methanol into water inside a fume hood away from ignition/static sources; allow temperature to equilibrate before final volumetric makeup due to slight volume contraction.",
+      "zh": "在通风橱内将甲醇加入水中并远离火源与静电；因存在轻微体积收缩，定容前需待温度平衡。"
+    },
+    "recommendedContainers": {
+      "vi": "Thủy tinh borosilicate, thép không gỉ 304/316, phuy thép lót sơn chống ăn mòn hoặc bình HDPE tương thích có nối đất chống tĩnh điện",
+      "en": "Borosilicate glass, 304/316 stainless steel, lined steel drums, or compatible HDPE containers with proper grounding/bonding",
+      "zh": "硼硅玻璃、304/316 不锈钢、内涂防腐钢桶或带静电接地的兼容 HDPE 容器"
+    },
+    "incompatibleContainers": {
+      "vi": "Nhôm, magie, kẽm, hợp kim chì và một số nhựa/cao su mềm (PVC dẻo, Viton thông thường có thể trương nở)",
+      "en": "Aluminum, magnesium, zinc, lead alloys, and incompatible elastomers/plastics (plasticized PVC, standard Viton may swell)",
+      "zh": "铝、镁、锌、铅合金及不耐醇橡胶/塑料（如增塑 PVC 及部分普通氟橡胶易溶胀）"
+    },
+    "requiresFumeHood": true,
+    "requiresIceBathThresholdDeltaT": 30,
+    "requiredPpeIds": ["goggles", "gloves_butyl", "labcoat", "fumehood"]
+  },
+  "industrialProduction": {
+    "processName": {
+      "vi": "Tổng hợp xúc tác từ khí tổng hợp (Syngas)",
+      "en": "Catalytic Methanol Synthesis from Syngas",
+      "zh": "合成气催化合成甲醇工艺"
+    },
+    "feedstocks": {
+      "vi": "Khí tổng hợp (CO, CO₂ và H₂) thu từ khí thiên nhiên hoặc khí hóa than",
+      "en": "Synthesis gas (CO, CO₂, and H₂) derived from natural gas reforming or coal gasification",
+      "zh": "来源于天然气重整或煤气化的合成气（CO、CO₂ 与 H₂）"
+    },
+    "overallEquation": "CO + 2H₂ → CH₃OH  (và CO₂ + 3H₂ → CH₃OH + H₂O)",
+    "blockDiagramSteps": [
+      {
+        "stepTitle": {
+          "vi": "1. Tạo và làm sạch khí tổng hợp",
+          "en": "1. Syngas Generation and Desulfurization",
+          "zh": "1. 合成气制备与脱硫净化"
+        },
+        "description": {
+          "vi": "Chuyển hóa nguyên liệu hydrocacbon thành hỗn hợp CO/CO₂/H₂ và loại bỏ tạp chất lưu huỳnh.",
+          "en": "Reforms hydrocarbon feedstock into CO/CO₂/H₂ syngas and removes sulfur poisons.",
+          "zh": "将烃类原料转化为一氧化碳/二氧化碳/氢气合成气并脱除硫化物杂质。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "2. Tổng hợp methanol thô",
+          "en": "2. Crude Methanol Synthesis",
+          "zh": "2. 粗甲醇合成"
+        },
+        "description": {
+          "vi": "Thực hiện phản ứng tổng hợp tạo methanol thô và ngưng tụ thu hồi sản phẩm lỏng.",
+          "en": "Synthesizes crude methanol in a catalytic converter loop followed by condensation.",
+          "zh": "在合成回路中转化生成粗甲醇并经冷凝回收液体产物。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "3. Chưng cất tinh chế",
+          "en": "3. Multi-Column Distillation",
+          "zh": "3. 精馏提纯"
+        },
+        "description": {
+          "vi": "Tách khí hòa tan, nước và tạp chất rượu bậc cao để đạt độ tinh khiết 99,5–99,9%.",
+          "en": "Separates dissolved gases, water, and higher-alcohol impurities to reach 99.5–99.9% purity.",
+          "zh": "脱除溶解气、水分及高级醇杂质，获得 99.5–99.9% 纯度甲醇。"
+        }
+      }
+    ],
+    "economicSignificance": {
+      "vi": "Là nguyên liệu hóa dầu C1 chủ chốt để sản xuất axit axetic, formaldehyd, dung môi công nghiệp và nhiên liệu sinh học.",
+      "en": "Primary C1 petrochemical building block for acetic acid, formaldehyde, industrial solvents, and clean fuels.",
+      "zh": "核心 C1 石油化工基础原料，广泛用于制备醋酸、甲醛、工业溶剂及清洁燃料。"
+    }
+  },
+  "applications": {
+    "byIndustry": [
+      {
+        "industry": {
+          "vi": "Phòng thí nghiệm sắc ký (HPLC/LC-MS) & tổng hợp hữu cơ",
+          "en": "Analytical Chromatography (HPLC/LC-MS) & Organic Synthesis",
+          "zh": "分析色谱（HPLC/LC-MS）及有机合成"
+        },
+        "role": {
+          "vi": "Pha động phân cực cho sắc ký lỏng hiệu năng cao và dung môi chiết tách mẫu",
+          "en": "Polar mobile phase for liquid chromatography and sample extraction solvent",
+          "zh": "高效液相色谱极性流动相及样品萃取溶剂"
+        }
+      },
+      {
+        "industry": {
+          "vi": "Công nghiệp hóa chất, nhựa & xử lý nước thải",
+          "en": "Chemical Manufacturing, Resins & Wastewater Treatment",
+          "zh": "化工树脂及废水处理"
+        },
+        "role": {
+          "vi": "Nguyên liệu sản xuất keo công nghiệp và nguồn cacbon cho quá trình khử nitrat sinh học",
+          "en": "Feedstock for industrial resins and supplemental carbon source for biological denitrification",
+          "zh": "工业树脂原料及污水处理生物反硝化外加碳源"
+        }
+      }
+    ],
+    "vietnamAndDongNaiContext": {
+      "vi": "Tại Đồng Nai, methanol được dùng làm nguồn cacbon bổ sung cho hệ thống xử lý nước thải tập trung các KCN (khử nitơ), dung môi trong ngành gỗ/keo dán và dung môi phân tích tại các phòng QC thực phẩm – thủy sản.",
+      "en": "In Dong Nai, methanol is used as a carbon source for industrial-park biological wastewater denitrification, in resin/wood-adhesive plants, and in food/seafood QC laboratories.",
+      "zh": "在同奈省，甲醇用于工业园区集中污水处理厂生物脱氮碳源、木材胶黏剂化工以及食品与水产品质检实验室。"
+    }
+  },
+  "degradationAndStorage": {
+    "mechanism": {
+      "vi": "Tính hút ẩm cao (hygroscopic) khiến methanol hấp thụ nhanh hơi ẩm từ không khí, làm giảm độ tinh khiết và tăng hàm lượng nước; không tự phân hủy nhanh nhưng dễ bay hơi thất thoát.",
+      "en": "Strong hygroscopicity causes rapid absorption of atmospheric moisture, lowering purity and increasing water content; chemically stable but highly volatile.",
+      "zh": "强吸湿性使其极易吸收空气中的水分，导致纯度下降、含水量升高；化学性质稳定但极易挥发损失。"
+    },
+    "visualSigns": {
+      "vi": "Không có dấu hiệu đổi màu khi hút ẩm; chỉ phát hiện qua tăng tỷ trọng hoặc phép đo độ ẩm Karl Fischer / sai lệch đường nền HPLC.",
+      "en": "No visible color change upon moisture absorption; detected via density increase, Karl Fischer titration, or HPLC baseline drift.",
+      "zh": "吸湿后无明显颜色变化；需通过密度升高、卡尔费休水分测定或 HPLC 基线漂移检出。"
+    },
+    "acceleratingFactors": {
+      "vi": "Mở nắp lâu trong môi trường độ ẩm cao (khí hậu nhiệt đới gió mùa Việt Nam), chai chứa không kín hoặc nhiệt độ bảo quản cao.",
+      "en": "Prolonged exposure to humid air (tropical climate), unsealed caps, or elevated storage temperatures.",
+      "zh": "在高湿空气中长期敞口（热带潮湿气候）、瓶盖密封不良或储存温度偏高。"
+    },
+    "storageInstructions": {
+      "vi": "Đậy kín tuyệt đối sau mỗi lần lấy mẫu, bảo quản trong tủ chống cháy nổ thông gió mát, có nối đất tĩnh điện khi chiết rót từ phuy lớn; dán nhãn ĐỘC THẦN KINH THỊ GIÁC rõ ràng để tránh nhầm lẫn với cồn etanol.",
+      "en": "Keep tightly sealed after each use; store in a cool, ventilated flammable-safety cabinet with grounding during drum transfer; clearly label OPTIC NERVE TOXICITY to prevent confusion with ethanol.",
+      "zh": "每次取用后立即严格密封；存放在阴凉通风防爆柜内，大桶分装时做好静电接地；张贴明确的“视神经毒性”警示标签以防与乙醇混淆。"
+    },
+    "shelfLife": {
+      "vi": "Cần kiểm tra theo SDS của nhà cung cấp (thường 24–36 tháng nếu niêm phong khô kín)",
+      "en": "Verify per supplier SDS (typically 24–36 months in tightly sealed dry containers)",
+      "zh": "请以供应商SDS为准（干燥密封原包装通常为 24–36 个月）"
+    }
+  },
+  "operationalRisks": [
+    {
+      "mistake": {
+        "vi": "Chiết methanol sang chai nước uống hoặc chai không dán nhãn dẫn đến nhầm lẫn với cồn thực phẩm/etanol",
+        "en": "Decanting methanol into beverage bottles or unlabeled containers, leading to confusion with ethanol",
+        "zh": "将甲醇分装至饮料瓶或无标签容器中，导致与食用/医用乙醇混淆"
+      },
+      "consequence": {
+        "vi": "Ngộ độc axit formic chuyển hóa (H370) gây toan chuyển hóa nặng, tổn thương dây thần kinh thị giác dẫn đến mù vĩnh viễn hoặc tử vong chỉ với lượng nhỏ.",
+        "en": "Metabolic conversion to formic acid (H370) causes severe metabolic acidosis, irreversible optic nerve damage (blindness), or death even at small doses.",
+        "zh": "体内代谢生成甲酸（H370），引发严重代谢性酸中毒及不可逆视神经损伤（失明）甚至死亡。"
+      },
+      "correctWay": {
+        "vi": "Tuyệt đối không sang chiết vào chai không chuyên dụng; luôn dùng chai chính hãng có nhãn GHS Độc + Dễ cháy và khóa tủ quản lý hóa chất độc.",
+        "en": "Never decant into non-chemical bottles; use labeled chemical containers with GHS Toxic + Flammable pictograms under locked chemical inventory.",
+        "zh": "严禁分装至非专用容器；使用带有 GHS 剧毒和易燃标识的专用试剂瓶并上锁管理。"
+      }
+    },
+    {
+      "mistake": {
+        "vi": "Dùng bình chữa cháy hoặc nước phun tia mạnh vào đám cháy methanol hoặc quên nối đất khi chiết phuy",
+        "en": "Using a solid water jet on burning methanol or failing to bond/ground metal drums during transfer",
+        "zh": "用直流水柱扑救甲醇火灾，或在金属桶分装时未做静电跨接与接地"
+      },
+      "consequence": {
+        "vi": "Methanol cháy với ngọn lửa xanh nhạt gần như vô hình ban ngày, tia nước làm loang đám cháy; tĩnh điện dễ kích nổ hơi methanol.",
+        "en": "Methanol burns with a nearly invisible pale-blue flame in daylight and spreads with water jets; static sparks can ignite vapor.",
+        "zh": "甲醇燃烧火焰呈淡蓝色在日光下几乎不可见，直流水会扩大火势；静电火花极易引燃蒸气。"
+      },
+      "correctWay": {
+        "vi": "Nối đất đẳng thế trước khi chiết rót và dùng bọt chữa cháy kháng cồn (AR-AFFF) hoặc bình CO₂/bột khô.",
+        "en": "Bond and ground drums before transfer; use alcohol-resistant foam (AR-AFFF), CO₂, or dry chemical extinguishers.",
+        "zh": "分装前必须进行静电接地与跨接；灭火应使用抗溶性泡沫（AR-AFFF）、二氧化碳或干粉灭火器。"
+      }
+    }
+  ],
+  "incompatibilitySummary": [
+    {
+      "targetGroup": {
+        "vi": "Chất oxy hóa mạnh (KMnO₄, CrO₃, HNO₃ đặc, H₂O₂ đặc, NaOCl)",
+        "en": "Strong oxidizers (KMnO₄, CrO₃, conc. HNO₃, conc. H₂O₂, NaOCl)",
+        "zh": "强氧化剂（高锰酸钾、三氧化铬、浓硝酸、浓双氧水、次氯酸钠）"
+      },
+      "hazardWarning": {
+        "vi": "Phản ứng oxy hóa tỏa nhiệt dữ dội, có nguy cơ cháy bùng hoặc nổ.",
+        "en": "Violent exothermic oxidation with high fire or explosion hazard.",
+        "zh": "发生剧烈氧化放热反应，存在严重起火或爆炸风险。"
+      }
+    },
+    {
+      "targetGroup": {
+        "vi": "Kim loại kiềm (Na, K), nhôm nóng và axit clorua",
+        "en": "Alkali metals (Na, K), hot aluminum, and acid chlorides",
+        "zh": "碱金属（钠、钾）、热铝及酰氯"
+      },
+      "hazardWarning": {
+        "vi": "Giải phóng khí hydro dễ cháy nổ và tỏa nhiệt mạnh gây kích nổ hơi methanol.",
+        "en": "Evolves flammable hydrogen gas with intense heat that can ignite methanol vapor.",
+        "zh": "剧烈反应放出易燃氢气并大量放热，易引燃甲醇蒸气。"
+      }
+    }
+  ],
+  "safety": {
+    "mandatoryPpe": {
+      "vi": "Kính bảo hộ chống văng bắn, găng tay cao su butyl hoặc Silver Shield/4H (lưu ý găng nitrile mỏng thấm qua nhanh!), áo choàng chống tĩnh điện, thao tác trong tủ hút.",
+      "en": "Chemical splash goggles, butyl rubber or 4H/Silver Shield gloves (thin nitrile permeates rapidly!), anti-static lab coat, inside a fume hood.",
+      "zh": "防飞溅护目镜、丁基橡胶或防渗透复合膜手套（注意：薄丁腈手套易快速渗透！）、防静电实验服，并在通风橱内操作。"
+    },
+    "ventilationAndEmergencyEquipment": {
+      "vi": "Tủ hút phòng nổ, đầu dò hơi cháy LEL và hệ thống thông gió sàn; vòi rửa mắt và tắm khẩn cấp.",
+      "en": "Explosion-proof fume hood, LEL vapor monitoring, floor-level exhaust ventilation, plus emergency eyewash and shower.",
+      "zh": "防爆通风橱、可燃气体检测仪及地面排风系统；配备紧急洗眼器和淋浴器。"
+    },
+    "firstAid": {
+      "eye": {
+        "vi": "Rửa mắt ngay bằng nước sạch ít nhất 15 phút và đi khám bác sĩ nếu còn kích ứng.",
+        "en": "Flush eyes immediately with water for at least 15 minutes; seek medical attention if irritation persists.",
+        "zh": "立即用清水冲洗眼睛至少 15 分钟，若仍有刺激请就医。"
+      },
+      "skin": {
+        "vi": "Cởi bỏ quần áo thấm methanol ngay (hấp thu qua da gây ngộ độc toàn thân!), rửa bằng nhiều nước và xà phòng, theo dõi triệu chứng thần kinh/thị lực.",
+        "en": "Remove contaminated clothing immediately (dermal absorption causes systemic toxicity!), wash with plenty of water and soap, monitor for neurological/visual symptoms.",
+        "zh": "立即脱去污染衣物（经皮吸收可致全身中毒！），用大量清水和肥皂清洗，并密切观察神经与视力症状。"
+      },
+      "inhalation": {
+        "vi": "Đưa nạn nhân ra nơi thoáng khí, giữ ấm và chuyển cơ sở y tế ngay nếu có chóng mặt, buồn nôn hoặc nhìn mờ.",
+        "en": "Move to fresh air, keep warm, and seek immediate medical evaluation if dizziness, nausea, or blurred vision occurs.",
+        "zh": "转移至空气新鲜处保暖，若出现头晕、恶心或视物模糊须立即送医。"
+      },
+      "ingestion": {
+        "vi": "CẤP CỨU TỐI KHẨN: Đưa ngay tới bệnh viện có khả năng lọc máu và giải độc (fomepizole/etanol y tế); không chờ triệu chứng muộn.",
+        "en": "MEDICAL EMERGENCY: Transport immediately to a hospital equipped for hemodialysis and antidote therapy (fomepizole/medical ethanol); do not wait for delayed symptoms.",
+        "zh": "极危急情况：立即送往具备血液透析及解毒治疗（甲吡唑/医用乙醇）能力的医院急救，切勿等待迟发症状。"
+      }
+    },
+    "spillResponse": {
+      "vi": "Loại bỏ mọi nguồn lửa và tia lửa tĩnh điện, sơ tán khu vực kín; dùng chất thấm trơ không cháy hoặc tấm thấm hóa chất chuyên dụng, thu gom vào thùng chống cháy nổ đậy kín.",
+      "en": "Eliminate all ignition and static sources, evacuate enclosed areas; absorb with non-combustible universal absorbent pads/granules and seal in explosion-proof waste drums.",
+      "zh": "切断一切火源及静电来源，疏散密闭区域人员；使用不可燃专用吸附棉/吸附剂收集，并密封于防爆废液桶中。"
+    },
+    "wasteAndQcvn": {
+      "vi": "Methanol thải là chất thải nguy hại dễ cháy và độc; tuyệt đối không đổ xuống cống (nguy cơ cháy nổ hệ thống cống và vượt COD QCVN 40:2021/BTNMT). Thu gom giao đơn vị xử lý CTNH có phép.",
+      "en": "Waste methanol is flammable/toxic hazardous waste; NEVER pour down drains (sewer explosion risk and high COD under QCVN 40:2021/BTNMT). Collect for licensed hazardous waste disposal.",
+      "zh": "废甲醇属易燃有毒危险废物；严禁倒入下水道（存在管网爆炸风险且严重超 QCVN 40:2021/BTNMT COD 限值）。须交由有资质危废单位处置。"
+    },
+    "fireProtection": {
+      "vi": "Dùng bọt chữa cháy kháng cồn (Alcohol-Resistant Foam), bình CO₂ hoặc bột khô. Cảnh báo: ngọn lửa methanol hầu như không màu vào ban ngày — dùng camera nhiệt hoặc kiểm tra bức xạ nhiệt trước khi tiếp cận.",
+      "en": "Use alcohol-resistant foam (AR-AFFF), CO₂, or dry chemical. Warning: methanol burns with an almost invisible flame in daylight—use thermal imaging before approaching.",
+      "zh": "使用抗溶性泡沫、二氧化碳或干粉灭火。警告：甲醇火焰在日光下几乎无色透明，接近前须使用热成像仪确认火情。"
+    },
+    "occupationalExposureLimits": {
+      "twa": {
+        "vi": "50 mg/m³ (QCVN 03:2019/BYT: TWA 50 mg/m³, ~38 ppm; ACGIH TLV-TWA 200 ppm qua da)",
+        "en": "50 mg/m³ (QCVN 03:2019/BYT TWA 50 mg/m³; ACGIH TLV-TWA 200 ppm, Skin notation)",
+        "zh": "50 mg/m³（QCVN 03:2019/BYT TWA 限值；ACGIH TLV-TWA 200 ppm，标注经皮吸收）"
+      },
+      "stel": {
+        "vi": "100 mg/m³ (QCVN 03:2019/BYT: STEL 100 mg/m³; ACGIH TLV-STEL 250 ppm)",
+        "en": "100 mg/m³ (QCVN 03:2019/BYT STEL 100 mg/m³; ACGIH TLV-STEL 250 ppm)",
+        "zh": "100 mg/m³（QCVN 03:2019/BYT STEL 限值；ACGIH TLV-STEL 250 ppm）"
+      },
+      "referenceStandard": "QCVN 03:2019/BYT & ACGIH TLV (Skin)"
+    }
+  },
+  "vietnamLegal": {
+    "classification": {
+      "vi": "Hóa chất sản xuất, kinh doanh có điều kiện; hóa chất dễ cháy và độc tính cơ quan đích (H370), bắt buộc kiểm soát chặt chẽ an toàn cháy nổ và chống ngộ độc.",
+      "en": "Conditional industrial chemical in Vietnam; highly flammable and specific target organ toxin (H370) requiring strict fire and poisoning controls.",
+      "zh": "越南附条件生产经营化学品；高度易燃且具特定靶器官毒性（H370），须严格执行防火防爆及防中毒管控。"
+    },
+    "legalBasis": [
+      "Luật Hóa chất số 69/2025/QH15",
+      "Nghị định 24/2026/NĐ-CP",
+      "Nghị định 25/2026/NĐ-CP",
+      "Nghị định 26/2026/NĐ-CP",
+      "QCVN 03:2019/BYT"
+    ],
+    "importDeclaration": {
+      "vi": "Phải khai báo hóa chất nhập khẩu qua Cổng thông tin một cửa quốc gia (HS 2905.11.00) theo Nghị định 24/2026/NĐ-CP và 26/2026/NĐ-CP.",
+      "en": "Chemical import declaration required via National Single Window (HS 2905.11.00) under Decrees 24/2026/ND-CP & 26/2026/ND-CP.",
+      "zh": "须依据第 24/2026/NĐ-CP 及 26/2026/NĐ-CP 号议定通过国家单一窗口申报进口（HS 2905.11.00）。"
+    },
+    "licensingAndControl": {
+      "vi": "Cơ sở kinh doanh, sử dụng công nghiệp phải đáp ứng tiêu chuẩn kho chống cháy nổ, kiểm soát tồn trữ và lập phiếu kiểm soát theo quy định Luật Hóa chất 2025.",
+      "en": "Facilities must meet explosion-proof storage standards, inventory control, and chemical safety records under the 2025 Chemical Law.",
+      "zh": "经营及工业使用单位须满足防爆仓库标准、库存台账及 2025 年化学品法安全管理要求。"
+    },
+    "mixtureThreshold": {
+      "vi": "Hỗn hợp chứa methanol ≥ 10% phân loại STOT SE 1 (H370); từ 3% đến < 10% phân loại STOT SE 2 (H371) theo GHS và Nghị định 24/2026/NĐ-CP.",
+      "en": "Mixtures ≥10% methanol classify as STOT SE 1 (H370); 3% to <10% classify as STOT SE 2 (H371) per GHS and Decree 24/2026/ND-CP.",
+      "zh": "按 GHS 及第 24/2026/NĐ-CP 号议定，含甲醇 ≥ 10% 混合物划为 STOT SE 1（H370），3% 至 < 10% 为 STOT SE 2（H371）。"
+    },
+    "legalVerifiedAt": "2026-12-26"
+  },
+  "updatedAt": "2026-12-26",
+  "nguon": [
+    {
+      "name": "PubChem Compound Summary for CID 887 (Methanol)",
+      "refId": "CID 887",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/887"
+    },
+    {
+      "name": "IFA GESTIS Substance Database (Methanol, CAS 67-56-1)",
+      "refId": "GESTIS 010710",
+      "url": "https://gestis-database.dguv.de/data?name=010710"
+    },
+    {
+      "name": "ILO / WHO ICSC 0057 - Methanol",
+      "refId": "ICSC 0057",
+      "url": "https://www.ilo.org/dyn/icsc/showcard.display?p_card_id=0057"
+    }
+  ]
+}

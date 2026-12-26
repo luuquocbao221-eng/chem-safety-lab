@@ -1,0 +1,694 @@
+{
+  "id": "h2o2",
+  "group": "A",
+  "dataCompleteness": "full",
+  "category": "oxidizer",
+  "aqueousDilutionSupported": true,
+  "aqueousDilutionNote": {
+    "vi": "Bảng quy đổi áp dụng cho dung dịch H2O2 nước tinh khiết ở 20 °C. Chất ổn định từ nhà sản xuất có thể làm sai lệch nhẹ tỷ trọng; cần kiểm tra theo SDS của nhà cung cấp và tuyệt đối không đậy kín nắp không thông hơi sau khi pha.",
+    "en": "Conversion table applies to pure aqueous H2O2 at 20 °C. Manufacturer stabilizers may cause slight density shifts; verify per supplier SDS and never seal diluted stock in non-vented caps.",
+    "zh": "换算表适用于 20 °C 纯过氧化氢水溶液。不同厂家添加的稳定剂可能导致密度略有差异，请以供应商SDS为准，稀释后严禁使用无排气孔的密封盖。"
+  },
+  "identity": {
+    "name": {
+      "vi": "Hydro peroxit (Nước oxy già công nghiệp)",
+      "en": "Hydrogen peroxide solution",
+      "zh": "过氧化氢溶液（双氧水）"
+    },
+    "chineseGb": {
+      "hanzi": "过氧化氢溶液",
+      "pinyin": "Guòyǎnghuàqīng róngyè",
+      "gbStandardRef": "GB/T 1616-2014 & GB 12268"
+    },
+    "iupacName": "hydrogen peroxide",
+    "tradeNames": {
+      "vi": [
+        "Nước oxy già",
+        "H2O2 công nghiệp",
+        "Hydro peroxit"
+      ],
+      "en": [
+        "Hydrogen peroxide",
+        "Perhydrol",
+        "Industrial H2O2"
+      ],
+      "zh": [
+        "双氧水",
+        "过氧化氢",
+        "工业双氧水"
+      ]
+    },
+    "formula": "H2O2",
+    "formulaDisplay": "H₂O₂",
+    "smiles": "OO",
+    "pubchemCid": 784,
+    "cas": "7722-84-1",
+    "hsCode": "2847.00",
+    "unNumber": "UN 2014 (20–60%) / UN 2984 (8–20%)",
+    "ghs": {
+      "signalWord": "danger",
+      "pictograms": [
+        "GHS03",
+        "GHS05",
+        "GHS07"
+      ],
+      "hStatements": [
+        {
+          "code": "H272",
+          "text": {
+            "vi": "Có thể làm tăng cường đám cháy; chất oxy hóa",
+            "en": "May intensify fire; oxidizer",
+            "zh": "可能加剧燃烧；氧化剂"
+          }
+        },
+        {
+          "code": "H302",
+          "text": {
+            "vi": "Có hại nếu nuốt phải",
+            "en": "Harmful if swallowed",
+            "zh": "吞咽有害"
+          }
+        },
+        {
+          "code": "H314",
+          "text": {
+            "vi": "Gây bỏng da nghiêm trọng và tổn thương mắt nghiêm trọng (nồng độ công nghiệp ≥ 30–50%)",
+            "en": "Causes severe skin burns and eye damage (industrial grades ≥ 30–50%)",
+            "zh": "造成严重皮肤灼伤和眼损伤（工业级 ≥ 30–50%）"
+          }
+        },
+        {
+          "code": "H335",
+          "text": {
+            "vi": "Có thể gây kích ứng đường hô hấp",
+            "en": "May cause respiratory irritation",
+            "zh": "可能引起呼吸道刺激"
+          }
+        },
+        {
+          "code": "H412",
+          "text": {
+            "vi": "Có hại đối với sinh vật thủy sinh với ảnh hưởng kéo dài",
+            "en": "Harmful to aquatic life with long-lasting effects",
+            "zh": "对水生生物有害并具有长期持续影响"
+          }
+        }
+      ],
+      "pStatements": [
+        {
+          "code": "P210",
+          "text": {
+            "vi": "Tránh xa nguồn nhiệt, bề mặt nóng, tia lửa, ngọn lửa trần và các nguồn gây cháy khác. Cấm hút thuốc",
+            "en": "Keep away from heat, hot surfaces, sparks, open flames and other ignition sources. No smoking",
+            "zh": "远离热源、热表面、火花、明火及其他点火源。禁止吸烟"
+          }
+        },
+        {
+          "code": "P220",
+          "text": {
+            "vi": "Để xa quần áo và các vật liệu dễ cháy khác",
+            "en": "Keep away from clothing and other combustible materials",
+            "zh": "远离衣物和其他可燃物"
+          }
+        },
+        {
+          "code": "P260",
+          "text": {
+            "vi": "Không hít sương mù, hơi hoặc bụi phun",
+            "en": "Do not breathe mist, vapors or spray",
+            "zh": "不要吸入雾、蒸气或喷雾"
+          }
+        },
+        {
+          "code": "P280",
+          "text": {
+            "vi": "Đeo găng tay bảo hộ kháng hóa chất, quần áo bảo hộ, kính bảo hộ và tấm che mặt",
+            "en": "Wear chemical-resistant protective gloves, protective clothing, eye protection and face protection",
+            "zh": "戴防化学品手套、穿防护服、戴护目镜和面罩"
+          }
+        },
+        {
+          "code": "P305+P351+P338+P310",
+          "text": {
+            "vi": "NẾU DÍNH VÀO MẮT: Rửa cẩn thận bằng nước trong vài phút. Tháo kính áp tròng nếu có. Gọi ngay TRUNG TÂM CHỐNG ĐỘC hoặc bác sĩ",
+            "en": "IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses if present and easy to do. Immediately call a POISON CENTER or doctor",
+            "zh": "如进入眼睛：用水小心冲洗几分钟。如戴隐形眼镜且可方便地取出，取出隐形眼镜。立即呼叫解毒中心或医生"
+          }
+        },
+        {
+          "code": "P403+P233",
+          "text": {
+            "vi": "Bảo quản nơi thông gió tốt; dùng nắp có van xả áp (vented cap) đúng quy chuẩn",
+            "en": "Store in a well-ventilated place using approved vented containers",
+            "zh": "存放在通风良好的地方，并使用符合规范的带排气阀容器"
+          }
+        }
+      ]
+    }
+  },
+  "structure": {
+    "svg2dPath": "structures/2d/h2o2.svg",
+    "sdf3dPath": "structures/3d/h2o2.sdf",
+    "bondType": {
+      "vi": "Liên kết cộng hóa trị phân cực (chứa cầu peroxit –O–O– kém bền nhiệt động)",
+      "en": "Polar covalent bonds containing a weak peroxide –O–O– single bond",
+      "zh": "极性共价键，含有不稳定的过氧键（–O–O–）"
+    },
+    "molecularGeometry": {
+      "vi": "Dạng sách mở phi phẳng (cấu hình đối xứng C2, góc nhị diện ~111.5° ở pha khí)",
+      "en": "Non-planar open-book geometry (C2 symmetry; gas-phase dihedral angle ~111.5°)",
+      "zh": "非平面书页状结构（C2 对称性，气相二面角约 111.5°）"
+    },
+    "polarity": {
+      "vi": "Phân cực mạnh (mômen lưỡng cực ~1.57 D; tạo liên kết hydro mạnh với nước)",
+      "en": "Strongly polar (dipole moment ~1.57 D; forms extensive hydrogen bonds with water)",
+      "zh": "强极性分子（偶极矩约 1.57 D；可与水形成强氢键）"
+    }
+  },
+  "properties": {
+    "molarMass": 34.01,
+    "appearance": {
+      "vi": "Chất lỏng trong suốt, không màu, hơi nhớt hơn nước ở nồng độ cao, mùi hắc nhẹ đặc trưng",
+      "en": "Clear, colorless liquid, slightly more viscous than water at high concentrations, faint sharp odor",
+      "zh": "无色透明液体，高浓度时略比水黏稠，具轻微刺激性气味"
+    },
+    "density": {
+      "vi": "1.010 g/mL (3%), 1.111 g/mL (30%), 1.132 g/mL (35%), 1.196 g/mL (50%) ở 20 °C (Cần kiểm tra theo SDS của nhà cung cấp)",
+      "en": "1.010 g/mL (3%), 1.111 g/mL (30%), 1.132 g/mL (35%), 1.196 g/mL (50%) at 20 °C (Verify per supplier SDS)",
+      "zh": "20 °C 时约为 1.010 g/mL (3%)、1.111 g/mL (30%)、1.132 g/mL (35%)、1.196 g/mL (50%)（请以供应商SDS为准）"
+    },
+    "meltingPoint": {
+      "vi": "-0.43 °C (100%); khoảng -26 °C (30%) đến -52 °C (50%) — Cần kiểm tra theo SDS của nhà cung cấp",
+      "en": "-0.43 °C (100%); approx. -26 °C (30%) to -52 °C (50%) — Verify per supplier SDS",
+      "zh": "-0.43 °C（纯品）；30% 约 -26 °C，50% 约 -52 °C（请以供应商SDS为准）"
+    },
+    "boilingPoint": {
+      "vi": "150.2 °C (100%, phân hủy khi đun); khoảng 106 °C (30%) đến 114 °C (50%) — Cần kiểm tra theo SDS của nhà cung cấp",
+      "en": "150.2 °C (100%, decomposes); approx. 106 °C (30%) to 114 °C (50%) — Verify per supplier SDS",
+      "zh": "150.2 °C（纯品，受热易分解）；30% 约 106 °C，50% 约 114 °C（请以供应商SDS为准）"
+    },
+    "solubilityInWater": {
+      "vi": "Tan vô hạn trong nước theo mọi tỷ lệ",
+      "en": "Completely miscible with water in all proportions",
+      "zh": "与水以任意比例互溶"
+    },
+    "ph": {
+      "vi": "Khoảng 1.5–4.5 ở 20 °C tùy nồng độ và phụ gia ổn định axit (Cần kiểm tra theo SDS của nhà cung cấp)",
+      "en": "Approx. 1.5–4.5 at 20 °C depending on concentration and acid stabilizers (Verify per supplier SDS)",
+      "zh": "20 °C 下约为 1.5–4.5，具体取决于浓度及酸性稳定剂（请以供应商SDS为准）"
+    },
+    "vaporPressure": {
+      "vi": "Khoảng 1.5–2.0 mmHg ở 25 °C (nguyên chất); dung dịch 35–50% có áp suất hơi tổng hợp phụ thuộc nồng độ (Cần kiểm tra theo SDS của nhà cung cấp)",
+      "en": "Approx. 1.5–2.0 mmHg at 25 °C (anhydrous); 35–50% aqueous vapor pressure varies with concentration (Verify per supplier SDS)",
+      "zh": "25 °C 时纯品约 1.5–2.0 mmHg；35–50% 水溶液蒸气压随浓度变化（请以供应商SDS为准）"
+    },
+    "flashPoint": {
+      "vi": "Không cháy (chất oxy hóa mạnh làm tăng cường sự cháy của vật liệu khác)",
+      "en": "Non-flammable (strong oxidizer that intensifies combustion of other materials)",
+      "zh": "不燃（强氧化剂，可加剧其他可燃物燃烧）"
+    },
+    "explosiveLimits": {
+      "vi": "Dung dịch ≤ 50% không tự nổ ở điều kiện thường nhưng hơi nồng độ cao hoặc hỗn hợp với chất hữu cơ có thể gây nổ; không bao giờ cô đặc hoặc chưng cất",
+      "en": "Aqueous ≤ 50% is non-explosive under normal storage, but vapors at high concentration or mixtures with organics can explode; never concentrate or distill",
+      "zh": "≤ 50% 水溶液在常规储存条件下不自爆，但高浓度蒸气或与有机物混合有爆炸风险；严禁浓缩或蒸馏"
+    }
+  },
+  "commercialGrades": {
+    "commonConcentrations": [
+      {
+        "label": {
+          "vi": "Dung dịch 3% (y tế / sát khuẩn nhẹ)",
+          "en": "3% solution (medical / mild antiseptic)",
+          "zh": "3% 溶液（医用/轻度消毒）"
+        },
+        "massPercent": 3,
+        "molarityApprox": 0.89,
+        "densityAt20C": 1.01
+      },
+      {
+        "label": {
+          "vi": "Dung dịch 30% (phòng thí nghiệm / phân tích)",
+          "en": "30% solution (laboratory / analytical reagent)",
+          "zh": "30% 溶液（实验室/分析试剂）"
+        },
+        "massPercent": 30,
+        "molarityApprox": 9.8,
+        "densityAt20C": 1.111
+      },
+      {
+        "label": {
+          "vi": "Dung dịch 35% (công nghiệp thực phẩm / tẩy trắng)",
+          "en": "35% solution (industrial / food-grade / bleaching)",
+          "zh": "35% 溶液（工业/食品级/漂白）"
+        },
+        "massPercent": 35,
+        "molarityApprox": 11.65,
+        "densityAt20C": 1.132
+      },
+      {
+        "label": {
+          "vi": "Dung dịch 50% (công nghiệp dệt nhuộm / giấy / xử lý nước)",
+          "en": "50% solution (industrial textile / pulp / wastewater)",
+          "zh": "50% 溶液（工业印染/造纸/废水处理）"
+        },
+        "massPercent": 50,
+        "molarityApprox": 17.58,
+        "densityAt20C": 1.196
+      }
+    ],
+    "purityGrades": [
+      {
+        "grade": "Industrial Grade (35% / 50%)",
+        "description": {
+          "vi": "Cấp công nghiệp có bổ sung chất ổn định (như stannate, phosphate), dùng cho tẩy trắng dệt nhuộm, bột giấy và xử lý nước thải.",
+          "en": "Industrial grade containing stabilizers (e.g., stannates, phosphates) for textile bleaching, pulp, and wastewater treatment.",
+          "zh": "工业级，含稳定剂（如锡酸盐、磷酸盐），用于纺织漂白、造纸及废水处理。"
+        }
+      },
+      {
+        "grade": "Reagent / AR Grade (30%)",
+        "description": {
+          "vi": "Cấp tinh khiết phân tích dùng trong phòng thí nghiệm kiểm nghiệm và tổng hợp vô cơ/hữu cơ được kiểm soát.",
+          "en": "Analytical reagent grade used in QA/QC laboratories and controlled analytical applications.",
+          "zh": "分析纯试剂级，用于实验室检验分析及受控实验。"
+        }
+      },
+      {
+        "grade": "Electronic / Semiconductor Grade (30–35%)",
+        "description": {
+          "vi": "Cấp siêu sạch (hàm lượng kim loại vết mức ppb) dùng làm sạch bề mặt linh kiện điện tử và bán dẫn.",
+          "en": "Ultra-high purity (ppb trace metals) used for electronics and semiconductor surface cleaning.",
+          "zh": "电子/半导体级（痕量金属达 ppb 级），用于电子元器件及晶圆表面清洗。"
+        }
+      }
+    ],
+    "standards": [
+      "GB/T 1616-2014 (Industrial Hydrogen Peroxide)",
+      "GB 12268 (List of Dangerous Goods)",
+      "UN 2014 / UN 2984"
+    ],
+    "conversionTable": [
+      {
+        "massPercent": 3,
+        "densityGPerMl": 1.01,
+        "gPerL": 30.3,
+        "molPerL": 0.89
+      },
+      {
+        "massPercent": 10,
+        "densityGPerMl": 1.035,
+        "gPerL": 103.5,
+        "molPerL": 3.04
+      },
+      {
+        "massPercent": 20,
+        "densityGPerMl": 1.07,
+        "gPerL": 214,
+        "molPerL": 6.29
+      },
+      {
+        "massPercent": 30,
+        "densityGPerMl": 1.111,
+        "gPerL": 333.3,
+        "molPerL": 9.8
+      },
+      {
+        "massPercent": 35,
+        "densityGPerMl": 1.132,
+        "gPerL": 396.2,
+        "molPerL": 11.65
+      },
+      {
+        "massPercent": 50,
+        "densityGPerMl": 1.196,
+        "gPerL": 598,
+        "molPerL": 17.58
+      }
+    ]
+  },
+  "dilutionParams": {
+    "maxCommercialMassPercent": 50,
+    "maxCommercialMolarity": 17.58,
+    "molarHeatOfDilutionKjPerMol": 3.5,
+    "additionOrder": "solute_to_water",
+    "additionOrderRule": {
+      "vi": "Rót từ từ dung dịch H2O2 đậm đặc vào nước cất hoặc nước khử khoáng đã đong sẵn, khuấy nhẹ bằng đũa thủy tinh hoặc PTFE. Tuyệt đối dùng dụng cụ sạch hoàn toàn, không dính vết rỉ sét hay tạp chất kim loại.",
+      "en": "Add concentrated H2O2 slowly into pre-measured distilled or deionized water while stirring gently with glass or PTFE. Ensure all glassware is scrupulously free of rust or trace metal residues.",
+      "zh": "将高浓度过氧化氢缓慢加入预先量取的蒸馏水或去离子水中，用玻璃棒或聚四氟乙烯棒轻柔搅拌。所有器皿必须绝对洁净，不得残留铁锈或重金属杂质。"
+    },
+    "recommendedContainers": {
+      "vi": "HDPE nguyên sinh ổn định tia UV, thủy tinh borosilicate sạch, thép không gỉ 316L hoặc nhôm tinh khiết đã thụ động hóa, luôn trang bị nắp có lỗ thông hơi (vented cap).",
+      "en": "UV-stabilized virgin HDPE, clean borosilicate glass, passivated 316L stainless steel, or high-purity passivated aluminum, always fitted with vented caps.",
+      "zh": "防紫外线高密度聚乙烯（HDPE）、洁净硼硅玻璃、钝化 316L 不锈钢或高纯钝化铝容器，必须配备带排气孔的容器盖。"
+    },
+    "incompatibleContainers": {
+      "vi": "Thép carbon thường, đồng, đồng thau, sắt mạ kẽm, nhựa PVC kém chất lượng hoặc bất kỳ bình chứa nào đậy kín không có van xả áp khí oxy.",
+      "en": "Carbon steel, copper, brass, galvanized iron, unstabilized PVC, or any hermetically sealed container without an oxygen pressure-relief vent.",
+      "zh": "碳钢、铜、黄铜、镀锌铁、普通聚氯乙烯，或任何无氧气泄压排气装置的完全密封容器。"
+    },
+    "requiresFumeHood": true,
+    "requiresIceBathThresholdDeltaT": 15,
+    "requiredPpeIds": [
+      "goggles",
+      "faceshield",
+      "gloves_nitrile",
+      "gloves_butyl",
+      "labcoat",
+      "apron",
+      "fumehood"
+    ]
+  },
+  "industrialProduction": {
+    "processName": {
+      "vi": "Quy trình tự oxy hóa Anthraquinone (Quy trình Riedl–Pfleiderer)",
+      "en": "Anthraquinone autoxidation process",
+      "zh": "蒽醌法自动氧化生产工艺"
+    },
+    "feedstocks": {
+      "vi": "Khí hydro (H2), oxy từ không khí (O2), chất mang alkylanthraquinone tuần hoàn trong hệ dung môi hữu cơ và nước khử khoáng để chiết tách.",
+      "en": "Hydrogen gas (H2), atmospheric oxygen (O2), a recycled alkylanthraquinone working carrier in an organic solvent system, and demineralized water for extraction.",
+      "zh": "氢气（H2）、空气中的氧气（O2）、在有机溶剂体系中循环使用的烷基蒽醌工作载体以及用于萃取的去离子水。"
+    },
+    "overallEquation": "H2 + O2 -> H2O2",
+    "blockDiagramSteps": [
+      {
+        "stepTitle": {
+          "vi": "1. Hydro hóa dung dịch làm việc",
+          "en": "1. Hydrogenation of working solution",
+          "zh": "1. 工作液氢化"
+        },
+        "description": {
+          "vi": "Alkylanthraquinone được khử thuận nghịch bằng khí hydro thành dạng hydroquinone trong dòng tuần hoàn kín.",
+          "en": "The alkylanthraquinone carrier is reversibly reduced with hydrogen to the corresponding hydroquinone in a closed loop.",
+          "zh": "烷基蒽醌在密闭循环系统中经氢气可逆还原为相应的氢醌。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "2. Oxy hóa bằng không khí",
+          "en": "2. Air oxidation",
+          "zh": "2. 空气氧化"
+        },
+        "description": {
+          "vi": "Dạng hydroquinone phản ứng với oxy không khí để tái sinh anthraquinone ban đầu đồng thời tạo ra hydro peroxit trong pha hữu cơ.",
+          "en": "The hydroquinone intermediate reacts with atmospheric oxygen to regenerate the original anthraquinone carrier while forming hydrogen peroxide.",
+          "zh": "氢醌中间体与空气中的氧气反应，使蒽醌载体再生并同时生成过氧化氢。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "3. Chiết lỏng–lỏng bằng nước khử khoáng",
+          "en": "3. Aqueous extraction",
+          "zh": "3. 去离子水萃取"
+        },
+        "description": {
+          "vi": "H2O2 được tách sang pha nước sạch trong tháp chiết; pha hữu cơ chứa anthraquinone được thu hồi và tuần hoàn lại bước đầu.",
+          "en": "Hydrogen peroxide is extracted into demineralized water while the organic carrier phase is recovered and recycled.",
+          "zh": "过氧化氢被萃取到去离子水相中，有机工作液回收并返回循环。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "4. Tinh chế, ổn định và đóng gói thông hơi",
+          "en": "4. Purification, stabilization, and vented packaging",
+          "zh": "4. 精制、稳定化及带排气包装"
+        },
+        "description": {
+          "vi": "Dung dịch nước được loại tạp hữu cơ vết, bổ sung chất ổn định đạt tiêu chuẩn thương mại và nạp vào bồn/can có van xả áp.",
+          "en": "The aqueous product is purified to remove trace organics, stabilized to commercial grade specifications, and packaged in vented containers.",
+          "zh": "水溶液经纯化去除微量有机物后添加稳定剂，达到商品规格并装入带排气阀容器。"
+        }
+      }
+    ],
+    "economicSignificance": {
+      "vi": "Là chất oxy hóa sạch hàng đầu trong công nghiệp hiện đại vì sản phẩm phụ sau phản ứng chỉ là nước và oxy, thay thế dần chất tẩy gốc clo trong ngành giấy, dệt nhuộm và xử lý môi trường.",
+      "en": "Premier green industrial oxidant whose decomposition byproducts are solely water and oxygen, displacing chlorinated bleaches in pulp, textiles, and environmental remediation.",
+      "zh": "现代工业核心绿色氧化剂，分解产物仅为水和氧气，正在造纸、印染和环保领域逐步替代含氯漂白剂。"
+    }
+  },
+  "applications": {
+    "byIndustry": [
+      {
+        "industry": {
+          "vi": "Công nghiệp dệt nhuộm & hoàn tất vải",
+          "en": "Textile bleaching and finishing",
+          "zh": "纺织印染漂白"
+        },
+        "role": {
+          "vi": "Tẩy trắng sợi bông, vải pha và loại bỏ hồ/tạp chất tự nhiên trong môi trường kiềm mà không tạo hợp chất hữu cơ clo hóa (AOX).",
+          "en": "Bleaches cotton and blended fabrics under alkaline conditions without generating adsorbable organic halides (AOX).",
+          "zh": "在碱性条件下漂白棉织物及混纺织物，不产生可吸附有机卤化物（AOX）。"
+        }
+      },
+      {
+        "industry": {
+          "vi": "Xử lý nước thải & oxy hóa nâng cao (AOP)",
+          "en": "Wastewater treatment & Advanced Oxidation Processes (AOP)",
+          "zh": "废水处理与高级氧化工艺（AOP）"
+        },
+        "role": {
+          "vi": "Phân hủy chất hữu cơ khó phân hủy sinh học, khử màu, khử mùi H2S và cung cấp oxy hòa tan trong hệ thống xử lý nước thải.",
+          "en": "Degrades recalcitrant organics, removes dye color and H2S odors, and supplements dissolved oxygen in effluent systems.",
+          "zh": "降解难生化降解有机物、脱色、去除硫化氢异味并为生化系统补充溶解氧。"
+        }
+      },
+      {
+        "industry": {
+          "vi": "Sản xuất bột giấy, thực phẩm & điện tử",
+          "en": "Pulp & paper, food packaging sterilization, and electronics",
+          "zh": "造纸漂白、食品包装杀菌与电子清洗"
+        },
+        "role": {
+          "vi": "Tẩy trắng bột giấy không clo (TCF/ECF), khử trùng bao bì vô trùng và làm sạch bề mặt mạch điện tử bằng cấp tinh khiết cao.",
+          "en": "Supports chlorine-free pulp bleaching, aseptic food packaging sterilization, and high-purity electronics surface cleaning.",
+          "zh": "用于无氯纸浆漂白、无菌食品包装消毒及高纯度电子表面清洗。"
+        }
+      }
+    ],
+    "vietnamAndDongNaiContext": {
+      "vi": "Tại Đồng Nai (các KCN Biên Hòa 1–2, Amata, Nhơn Trạch, Long Thành, Hố Nai), H2O2 nồng độ 35% và 50% là hóa chất thiết yếu tại các nhà máy dệt nhuộm–giày da, nhà máy giấy và trạm xử lý nước thải tập trung (Fenton/AOP). Khí hậu nóng ẩm quanh năm đòi hỏi kho lưu trữ tại Đồng Nai phải có mái che cách nhiệt, thông gió cưỡng bức, kiểm tra định kỳ nắp van xả áp trên phuy/IBC để phòng sự cố phồng nổ phuy.",
+      "en": "In Dong Nai industrial zones (Bien Hoa, Amata, Nhon Trach, Long Thanh, Ho Nai), 35% and 50% H2O2 are widely used in textile dyeing, footwear, paper mills, and centralized Fenton/AOP wastewater plants. Tropical year-round heat makes shaded, ventilated storage and routine inspection of vented drum/IBC caps critical to prevent overpressure incidents.",
+      "zh": "在越南同奈省各工业区（边和、Amata、仁泽、隆成等），35% 与 50% 工业双氧水广泛用于纺织印染、制鞋、造纸及芬顿/高级氧化集中污水处理站。由于当地常年高温高湿，仓库须隔热通风并定期检查桶装/IBC 排气盖，以防鼓桶爆裂。"
+    }
+  },
+  "degradationAndStorage": {
+    "mechanism": {
+      "vi": "H2O2 tự phân hủy tỏa nhiệt thành nước và khí oxy (2 H2O2 -> 2 H2O + O2). Quá trình này tạo ra thể tích khí O2 rất lớn; nếu chứa trong bình kín không có nắp thông hơi, áp suất tăng nhanh gây phồng hoặc nổ vỡ bao bì.",
+      "en": "Exothermic decomposition into water and oxygen gas (2 H2O2 -> 2 H2O + O2). Because gas evolution expands volume dramatically, sealed non-vented containers rapidly build pressure and can rupture violently.",
+      "zh": "过氧化氢发生放热分解反应生成水和氧气（2 H2O2 -> 2 H2O + O2）。该过程释放大量氧气，若置于无排气孔的密闭容器中会导致压力骤增并引起容器胀裂或爆炸。"
+    },
+    "visualSigns": {
+      "vi": "Xuất hiện bọt khí O2 sủi liên tục trong can/phuy, thành can HDPE bị phồng căng, nắp van xả áp rít khí hoặc dung dịch ấm nóng bất thường khi chạm tay bên ngoài vỏ.",
+      "en": "Continuous oxygen bubbling inside containers, bulging HDPE drum walls, hissing vented caps, or unexpected warmth felt on the outer container wall.",
+      "zh": "容器内持续冒出氧气泡、HDPE 塑料桶壁鼓胀、排气盖发出嘶嘶声，或桶壁触摸时异常发热。"
+    },
+    "acceleratingFactors": {
+      "vi": "Nhiệt độ cao, ánh sáng mặt trời/tia UV, tạp chất ion kim loại nặng (Fe3+, Cu2+, Mn2+, Cr3+), rỉ sét, bụi bẩn hữu cơ, kiềm và enzyme catalase.",
+      "en": "Elevated temperature, sunlight/UV radiation, trace heavy metal ions (Fe3+, Cu2+, Mn2+, Cr3+), rust, organic dust, alkalis, and catalase enzymes.",
+      "zh": "高温、日光/紫外线照射、重金属离子杂质（Fe3+、Cu2+、Mn2+、Cr3+）、铁锈、有机粉尘、碱性物质及过氧化氢酶。"
+    },
+    "storageInstructions": {
+      "vi": "Bảo quản trong can/phuy HDPE đục màu nguyên thủy có nắp van thông hơi ở vị trí thẳng đứng, khu vực mát (< 30 °C), tránh nắng trực tiếp, có đê bao chống tràn và tách biệt hoàn toàn với chất hữu cơ, chất khử, axit/kiềm mạnh.",
+      "en": "Store upright in original opaque HDPE vented containers in a cool (< 30 °C), shaded, well-ventilated bunded area, strictly segregated from organics, reducing agents, and strong acids/alkalis.",
+      "zh": "直立存放于原装遮光且带排气阀的 HDPE 容器中，置于阴凉（< 30 °C）、避光、通风且设防溢堤的库区，严禁与有机物、还原剂及强酸强碱混存。"
+    },
+    "shelfLife": {
+      "vi": "Thường 12–24 tháng trong bao bì nguyên gốc còn chất ổn định ở nhiệt độ bảo quản khuyến nghị; dung dịch đã pha loãng bằng nước máy mất ổn định nhanh hơn và nên dùng trong ca/ngày.",
+      "en": "Typically 12–24 months in original stabilized packaging under recommended storage; solutions diluted with non-deionized water lose stability rapidly and should be used promptly.",
+      "zh": "在推荐储存条件下的原装稳定包装内通常可保存 12–24 个月；经普通水稀释后稳定性显著下降，建议当班或当日用完。"
+    }
+  },
+  "operationalRisks": [
+    {
+      "mistake": {
+        "vi": "Đổ ngược H2O2 thừa hoặc đã nhiễm bẩn quay lại can/phuy gốc hoặc vặn chặt nắp kín không có lỗ thông hơi",
+        "en": "Pouring unused or contaminated H2O2 back into the original drum, or sealing containers with non-vented airtight caps",
+        "zh": "将剩余或已受污染的过氧化氢倒回原桶，或使用无排气孔的密封盖拧紧容器"
+      },
+      "consequence": {
+        "vi": "Tạp chất vết xúc tác phân hủy dây chuyền giải phóng nhiệt và khí O2 làm phồng nổ phuy, bắn hóa chất gây bỏng và cháy nổ.",
+        "en": "Trace contaminants trigger runaway catalytic decomposition, releasing heat and O2 gas that can violently rupture the drum and cause severe chemical burns or fire.",
+        "zh": "微量杂质引发催化链式分解并剧烈放热产氧，导致容器爆裂、化学品喷溅灼伤或火灾。"
+      },
+      "correctWay": {
+        "vi": "Chỉ rót đúng lượng cần dùng ra cốc/bình trung gian sạch; phần dư tuyệt đối không đổ ngược vào bình gốc và luôn sử dụng nắp thông hơi chuyên dụng.",
+        "en": "Dispense only the required amount into a clean secondary vessel; never return unused liquid to the stock container and always maintain working vented caps.",
+        "zh": "仅按需取用至洁净中间容器；严禁将剩余液体倒回原桶，并始终保持排气盖完好通畅。"
+      }
+    },
+    {
+      "mistake": {
+        "vi": "Dùng giẻ lau cotton, giấy hoặc găng tay vải/da để thấm hay thao tác với H2O2 35–50%",
+        "en": "Using cotton rags, paper towels, or cloth/leather gloves to wipe spills or handle 35–50% H2O2",
+        "zh": "使用棉布、纸巾或布质/皮革手套擦拭或接触 35–50% 过氧化氢"
+      },
+      "consequence": {
+        "vi": "Khi nước bay hơi làm H2O2 cô đặc trên sợi cellulose/vật liệu hữu cơ, nhiệt oxy hóa có thể gây tự bốc cháy dữ dội.",
+        "en": "As water evaporates, concentrated H2O2 impregnates cellulose/organic fibers and can ignite spontaneously.",
+        "zh": "水分蒸发后浓缩的过氧化氢浸润纤维素或有机物，极易引发剧烈自燃。"
+      },
+      "correctWay": {
+        "vi": "Đeo găng tay butyl hoặc nitrile kháng hóa chất; xử lý sự cố tràn đổ bằng cách pha loãng thật nhiều nước sạch và dẫn về hệ thống thu gom an toàn.",
+        "en": "Wear butyl or nitrile chemical-resistant gloves; handle spills by flushing thoroughly with large volumes of water into controlled containment.",
+        "zh": "佩戴丁基或丁腈防化学品手套；发生泄漏时用大量清水充分稀释并引流至合规收集系统。"
+      }
+    },
+    {
+      "mistake": {
+        "vi": "Pha hoặc lưu trữ H2O2 bằng bơm, van, phễu bằng đồng, sắt thường hoặc inox chưa thụ động hóa",
+        "en": "Transferring or storing H2O2 with copper, mild steel, brass, or unpassivated metal fittings",
+        "zh": "使用铜、碳钢、黄铜或未钝化的金属泵阀与漏斗输送或储存过氧化氢"
+      },
+      "consequence": {
+        "vi": "Ion kim loại hòa tan làm H2O2 phân hủy tức thời, tạo bọt khí nóng và áp suất cao trong đường ống.",
+        "en": "Dissolved metal ions catalyze rapid decomposition, generating hot foam and dangerous overpressure inside piping.",
+        "zh": "溶出的金属离子催化剧烈分解，在管道内产生高温泡沫及危险超压。"
+      },
+      "correctWay": {
+        "vi": "Chỉ sử dụng vật liệu tương thích như PTFE, HDPE sạch, thủy tinh hoặc thép 316L đã được thụ động hóa chuyên dụng.",
+        "en": "Use only compatible wetted materials such as PTFE, clean HDPE, borosilicate glass, or properly passivated 316L stainless steel.",
+        "zh": "仅使用聚四氟乙烯、洁净 HDPE、玻璃或经规范钝化处理的 316L 不锈钢等相容材质。"
+      }
+    }
+  ],
+  "incompatibilitySummary": [
+    {
+      "targetGroup": {
+        "vi": "Dung môi hữu cơ, nhiên liệu, gỗ, giấy, vải sợi",
+        "en": "Organic solvents, fuels, wood, paper, textiles",
+        "zh": "有机溶剂、燃料、木材、纸张及织物"
+      },
+      "hazardWarning": {
+        "vi": "Nguy cơ cháy nổ cao: chất oxy hóa mạnh làm bùng cháy hoặc hình thành peroxit hữu cơ nhạy cảm va đập khi tiếp xúc với dung môi.",
+        "en": "Fire/explosion hazard: strong oxidizer can ignite combustibles or form shock-sensitive organic peroxides upon contact with solvents.",
+        "zh": "火灾/爆炸风险：强氧化剂可引燃可燃物，或与有机溶剂接触形成对撞击敏感的有机过氧化物。"
+      }
+    },
+    {
+      "targetGroup": {
+        "vi": "Kim loại nặng, muối kim loại chuyển tiếp, rỉ sét, bazơ mạnh và chất khử",
+        "en": "Heavy metals, transition metal salts, rust, strong alkalis, and reducing agents",
+        "zh": "重金属、过渡金属盐、铁锈、强碱及还原剂"
+      },
+      "hazardWarning": {
+        "vi": "Tỏa nhiệt dữ dội và tăng áp đột ngột: xúc tác phân hủy nhanh H2O2 giải phóng lượng lớn khí oxy và hơi nóng, có thể gây vỡ bồn chứa.",
+        "en": "Violent exotherm and pressure rupture: catalyzes rapid decomposition releasing large volumes of oxygen and heat, risking vessel rupture.",
+        "zh": "剧烈放热与超压破裂风险：催化过氧化氢迅速分解并释放大量氧气与热量，可能导致容器爆裂。"
+      }
+    }
+  ],
+  "safety": {
+    "mandatoryPpe": {
+      "vi": "Kính bảo hộ kín (goggles) kết hợp tấm che mặt toàn phần, găng tay butyl hoặc nitrile dày, tạp dề kháng hóa chất, áo lab/quần áo bảo hộ không thấm và giày bảo hộ mũi kín.",
+      "en": "Chemical splash goggles plus full face shield, butyl or heavy nitrile gloves, chemical-resistant apron, protective lab coat/suit, and closed-toe safety footwear.",
+      "zh": "防化学飞溅护目镜加全面罩、丁基或加厚丁腈手套、耐化学品围裙、防护服及防砸耐化学安全鞋。"
+    },
+    "ventilationAndEmergencyEquipment": {
+      "vi": "Thao tác dung dịch ≥ 30% trong tủ hút hoặc khu vực thông gió cưỡng bức; bố trí sẵn trạm rửa mắt và vòi tắm khẩn cấp trong phạm vi 10 giây di chuyển.",
+      "en": "Handle ≥ 30% solutions in a fume hood or mechanically ventilated area; emergency eyewash and safety shower must be within 10 seconds reach.",
+      "zh": "操作 ≥ 30% 溶液时应使用通风橱或机械排风系统；10 秒可达范围内必须配备紧急洗眼器和安全淋浴。"
+    },
+    "firstAid": {
+      "eye": {
+        "vi": "Rửa ngay lập tức dưới vòi rửa mắt liên tục ít nhất 15–20 phút, giữ mở mí mắt, tháo kính áp tròng nếu dễ thực hiện và chuyển cấp cứu chuyên khoa mắt ngay.",
+        "en": "Flush eyes immediately with clean water for at least 15–20 minutes while holding eyelids open; remove contact lenses if easily done and seek urgent medical care.",
+        "zh": "立即撑开眼睑用大量流动清水持续冲洗至少 15–20 分钟，如方便可取下隐形眼镜，并立即就医。"
+      },
+      "skin": {
+        "vi": "Cởi bỏ ngay quần áo/giày dép nhiễm bẩn dưới vòi tắm khẩn cấp và rửa vùng da với thật nhiều nước sạch trong ít nhất 15 phút (hiện tượng trắng da thoáng qua kèm đau rát có thể xảy ra). Không dùng hóa chất trung hòa.",
+        "en": "Remove contaminated clothing immediately under a safety shower and flush skin with copious water for at least 15 minutes (temporary blanching/stinging may occur). Do not apply neutralizing agents.",
+        "zh": "在安全淋浴下立即脱去受污染衣物，用大量流动清水冲洗皮肤至少 15 分钟（可能出现暂时性发白刺痛），切勿使用化学中和剂。"
+      },
+      "inhalation": {
+        "vi": "Đưa nạn nhân ra nơi thoáng khí, giữ ấm và nghỉ ngơi ở tư thế thoải mái. Theo dõi khó thở hoặc phù phổi chậm và gọi hỗ trợ y tế.",
+        "en": "Move exposed person to fresh air, keep warm and at rest in a comfortable position. Monitor for delayed respiratory distress and obtain medical attention.",
+        "zh": "迅速将患者转移至空气新鲜处，保持温暖与舒适体位休息，监测迟发性呼吸困难并及时就医。"
+      },
+      "ingestion": {
+        "vi": "Súc miệng bằng nước sạch; tuyệt đối không gây nôn (nguy cơ căng giãn dạ dày do sinh khí O2 và bỏng thực quản). Cho uống từng ngụm nhỏ nước nếu còn tỉnh táo và cấp cứu ngay.",
+        "en": "Rinse mouth with water; do NOT induce vomiting (risk of gastric distension from oxygen gas release and esophageal injury). Call emergency medical services immediately.",
+        "zh": "用清水漱口；严禁催吐（防止产生氧气引起胃胀气或食道二次损伤），立即呼叫急救医疗服务。"
+      }
+    },
+    "spillResponse": {
+      "vi": "Cách ly khu vực, loại bỏ mọi vật liệu dễ cháy (gỗ, giấy, vải, dung môi). Với sự cố nhỏ, pha loãng ngay bằng lượng lớn nước sạch (tránh dùng mùn cưa hay giẻ hữu cơ để thấm) và dẫn vào hố thu kiểm soát pH/oxy hóa trước khi xả thải.",
+      "en": "Evacuate and remove all combustible materials (wood, paper, rags, solvents). For minor spills, flush with copious water—never use sawdust or organic absorbents—and route to controlled containment.",
+      "zh": "隔离泄漏区并清除所有可燃物（木屑、纸张、棉布、溶剂）。小量泄漏用大量水冲洗稀释（严禁使用锯末或有机吸附剂），并引入合规收集池处理。"
+    },
+    "wasteAndQcvn": {
+      "vi": "Không xả trực tiếp H2O2 đậm đặc ra cống thoát nước chung; để phân hủy có kiểm soát hoặc trung hòa bằng chất khử phù hợp theo quy trình an toàn môi trường trước khi kiểm soát đầu ra theo QCVN 40:2021/BTNMT (COD, pH, oxy dư). Vỏ bao bì dính hóa chất thuộc chất thải nguy hại.",
+      "en": "Never discharge concentrated H2O2 directly to drains; decompose under controlled conditions prior to effluent discharge compliance with QCVN 40:2021/BTNMT. Contaminated containers must be managed as hazardous waste.",
+      "zh": "严禁将高浓度过氧化氢直接排入下水道；排放前须经受控分解处理并满足 QCVN 40:2021/BTNMT 排放限值。沾染包装物须按危险废物规范处置。"
+    },
+    "fireProtection": {
+      "vi": "H2O2 không tự cháy nhưng giải phóng oxy làm đám cháy xung quanh bùng phát dữ dội. Chữa cháy bằng lượng lớn nước phun sương hoặc lăng phun làm mát thùng chứa; không dùng bọt hóa học hoặc CO2 cho đám cháy lớn có chứa peroxit.",
+      "en": "Non-flammable itself, but liberates oxygen that intensifies fires. Use copious water spray/fog to cool containers and extinguish surrounding fires; avoid dry chemical/CO2 as sole extinguishing agents for large oxidizer fires.",
+      "zh": "本身不燃但释放氧气助燃。发生火灾时使用大量雾状水或直流水冷却容器并扑救周边火情；大型氧化剂火灾不宜仅依靠干粉或二氧化碳。"
+    },
+    "occupationalExposureLimits": {
+      "twa": {
+        "vi": "1 ppm (1.4 mg/m³) — tham chiếu ACGIH TLV / NIOSH REL / OSHA PEL (chưa có ngưỡng riêng trong QCVN 03:2019/BYT)",
+        "en": "1 ppm (1.4 mg/m³) — ACGIH TLV-TWA / NIOSH REL / OSHA PEL (not separately listed in QCVN 03:2019/BYT)",
+        "zh": "1 ppm (1.4 mg/m³) — 参考 ACGIH TLV-TWA / NIOSH REL / OSHA PEL（QCVN 03:2019/BYT 未单独列值）"
+      },
+      "stel": {
+        "vi": "Chưa thiết lập giới hạn STEL cố định (cần duy trì dưới mức TWA 1 ppm và tránh kích ứng đường hô hấp)",
+        "en": "Not established (maintain exposures below 1 ppm TWA and prevent respiratory irritation)",
+        "zh": "未设定独立短时间接触容许浓度（应控制在 1 ppm TWA 以下并防止呼吸道刺激）"
+      },
+      "referenceStandard": "NIOSH REL / ACGIH TLV-TWA (1 ppm); QCVN 03:2019/BYT (reference check)"
+    }
+  },
+  "vietnamLegal": {
+    "classification": {
+      "vi": "Hóa chất nguy hiểm nhóm chất oxy hóa/ăn mòn; dung dịch nồng độ cao thuộc diện quản lý khai báo, điều kiện kinh doanh và/hoặc kế hoạch phòng ngừa ứng phó sự cố tùy ngưỡng khối lượng tồn trữ theo Luật Hóa chất 69/2025/QH15 và Nghị định 24/2026/NĐ-CP.",
+      "en": "Hazardous chemical (oxidizer/corrosive); commercial concentrations are subject to chemical declaration, conditional business/handling requirements, and incident prevention thresholds under Chemical Law 69/2025/QH15 and Decree 24/2026/ND-CP.",
+      "zh": "危险化学品（氧化性/腐蚀性）；依据越南《化学品法》69/2025/QH15 及第 24/2026/NĐ-CP 号议定，需根据浓度及储存量履行申报、经营条件及事故预防应急预案要求。"
+    },
+    "legalBasis": [
+      "Luật Hóa chất số 69/2025/QH15",
+      "Nghị định số 24/2026/NĐ-CP",
+      "Nghị định số 25/2026/NĐ-CP",
+      "Nghị định số 26/2026/NĐ-CP"
+    ],
+    "importDeclaration": {
+      "vi": "Doanh nghiệp nhập khẩu dung dịch H2O2 thuộc danh mục phải khai báo thực hiện khai báo hóa chất qua Cổng thông tin một cửa quốc gia trước khi thông quan và cập nhật Cơ sở dữ liệu hóa chất chuyên ngành theo Nghị định 26/2026/NĐ-CP.",
+      "en": "Importers of regulated H2O2 concentrations must submit chemical import declarations via the National Single Window prior to customs clearance and maintain chemical database reporting under Decree 26/2026/ND-CP.",
+      "zh": "进口受控浓度双氧水须在清关前通过国家单一窗口完成化学品进口申报，并按第 26/2026/NĐ-CP 号议定在行业数据库登记。"
+    },
+    "licensingAndControl": {
+      "vi": "Cơ sở sản xuất, kinh doanh, cất giữ phải đáp ứng điều kiện an toàn kho bãi, khoảng cách an toàn, huấn luyện an toàn hóa chất định kỳ theo Nghị định 25/2026/NĐ-CP và Nghị định 26/2026/NĐ-CP; lập Biện pháp hoặc Kế hoạch phòng ngừa, ứng phó sự cố hóa chất theo ngưỡng quy định tại Nghị định 24/2026/NĐ-CP.",
+      "en": "Facilities producing, trading, or storing H2O2 must satisfy chemical safety, storage segregation, and personnel training rules under Decrees 25/2026/ND-CP and 26/2026/ND-CP, and prepare chemical incident prevention measures/plans per Decree 24/2026/ND-CP thresholds.",
+      "zh": "生产、经营和储存企业须符合第 25/2026/NĐ-CP 及第 26/2026/NĐ-CP 号议定的仓库安全、隔离与人员培训要求，并按第 24/2026/NĐ-CP 号议定阈值编制事故预防措施或应急预案。"
+    },
+    "mixtureThreshold": {
+      "vi": "Nghĩa vụ quản lý áp dụng theo ngưỡng nồng độ và khối lượng tồn trữ quy định tại các Phụ lục của Nghị định 24/2026/NĐ-CP (cần đối chiếu trực tiếp nồng độ thực tế của lô hàng 3%, 30%, 35% hay 50%).",
+      "en": "Regulatory obligations depend on concentration cutoffs and storage quantity thresholds in the Annexes of Decree 24/2026/ND-CP (verify against exact batch assay such as 3%, 30%, 35%, or 50%).",
+      "zh": "监管义务取决于第 24/2026/NĐ-CP 号议定附件中的浓度阈值和储量阈值（须对照 3%、30%、35% 或 50% 实际批次含量核查）。"
+    },
+    "legalVerifiedAt": "2026-12-26"
+  },
+  "updatedAt": "2026-12-26",
+  "nguon": [
+    {
+      "name": "PubChem — Hydrogen peroxide (CID 784)",
+      "refId": "CID 784 / CAS 7722-84-1",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Hydrogen-peroxide"
+    },
+    {
+      "name": "NIOSH Pocket Guide to Chemical Hazards — Hydrogen peroxide",
+      "refId": "NPG 0335",
+      "url": "https://www.cdc.gov/niosh/npg/npgd0335.html"
+    },
+    {
+      "name": "PRC National Standards GB/T 1616-2014 & GB 12268",
+      "refId": "GB/T 1616-2014 / GB 12268",
+      "note": "Industrial hydrogen peroxide specification and Chinese dangerous goods nomenclature"
+    },
+    {
+      "name": "Luật Hóa chất 69/2025/QH15 & Nghị định 24, 25, 26/2026/NĐ-CP",
+      "refId": "69/2025/QH15",
+      "url": "https://chinhphu.vn"
+    }
+  ]
+}

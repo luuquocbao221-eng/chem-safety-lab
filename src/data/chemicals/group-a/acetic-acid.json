@@ -1,0 +1,563 @@
+{
+  "id": "acetic-acid",
+  "group": "A",
+  "dataCompleteness": "scaffold",
+  "category": "acid",
+  "aqueousDilutionSupported": true,
+  "aqueousDilutionNote": {
+    "vi": "Axit axetic hòa tan vô hạn trong nước. Luôn rót từ từ axit vào nước (acid_to_water) kèm khuấy đều; lưu ý axit axetic băng (99,5%) đông đặc thành tinh thể rắn dưới 16,6°C nên cần làm tan chảy an toàn bằng nước ấm trước khi định lượng.",
+    "en": "Acetic acid is completely miscible with water in all proportions. Always add acid slowly to water (acid_to_water) while stirring; note glacial acetic acid (99.5%) freezes below 16.6°C and must be gently thawed before dispensing.",
+    "zh": "乙酸可与水任意比例混溶。稀释时必须缓慢将酸加入水中（酸入水）并持续搅拌；注意99.5%冰醋酸在16.6°C以下会凝固结晶，分装前须安全温和融化。"
+  },
+  "identity": {
+    "name": {
+      "vi": "Axit axetic (Axit axetic băng / CH₃COOH)",
+      "en": "Acetic Acid (Glacial Acetic Acid)",
+      "zh": "乙酸 (冰醋酸)"
+    },
+    "chineseGb": {
+      "hanzi": "乙酸 (冰醋酸)",
+      "pinyin": "yǐsuān (bīngcùsuān)",
+      "gbStandardRef": "GB/T 1628-2020; GB 12268-2012"
+    },
+    "iupacName": "acetic acid",
+    "tradeNames": {
+      "vi": ["Axit axetic băng (GAA)", "Giấm công nghiệp", "Axit etanoic"],
+      "en": ["Glacial acetic acid (GAA)", "Ethanoic acid", "Acetic acid 80% / 30%"],
+      "zh": ["冰醋酸", "乙酸", "醋酸"]
+    },
+    "formula": "C2H4O2",
+    "formulaDisplay": "CH₃COOH",
+    "smiles": "CC(=O)O",
+    "pubchemCid": 176,
+    "cas": "64-19-7",
+    "hsCode": "2915.21.00",
+    "unNumber": "UN 2789 (>80% axit) / UN 2790 (10–80% axit)",
+    "ghs": {
+      "signalWord": "danger",
+      "pictograms": ["GHS02", "GHS05"],
+      "hStatements": [
+        {
+          "code": "H226",
+          "text": {
+            "vi": "Chất lỏng và hơi dễ cháy (đối với axit axetic băng/nồng độ >80%).",
+            "en": "Flammable liquid and vapour (glacial / >80% concentrations).",
+            "zh": "易燃液体和蒸气（冰醋酸及浓度>80%溶液）。"
+          }
+        },
+        {
+          "code": "H314",
+          "text": {
+            "vi": "Gây bỏng da nghiêm trọng và tổn thương mắt nặng.",
+            "en": "Causes severe skin burns and eye damage.",
+            "zh": "造成严重皮肤灼伤和眼损伤。"
+          }
+        }
+      ],
+      "pStatements": [
+        {
+          "code": "P210",
+          "text": {
+            "vi": "Tránh xa nguồn nhiệt, bề mặt nóng, tia lửa, ngọn lửa trần. Không hút thuốc.",
+            "en": "Keep away from heat, hot surfaces, sparks, open flames and other ignition sources. No smoking.",
+            "zh": "远离热源、热表面、火花、明火及其他点火源。禁止吸烟。"
+          }
+        },
+        {
+          "code": "P260",
+          "text": {
+            "vi": "Không hít hơi/sương axit.",
+            "en": "Do not breathe vapours/spray.",
+            "zh": "不要吸入蒸气/喷雾。"
+          }
+        },
+        {
+          "code": "P280",
+          "text": {
+            "vi": "Đeo găng tay bảo hộ, quần áo chống axit, kính và tấm che mặt.",
+            "en": "Wear protective gloves/protective clothing/eye protection/face protection.",
+            "zh": "穿戴耐酸防护手套/防护服/防护眼镜/防护面罩。"
+          }
+        },
+        {
+          "code": "P301+P330+P331",
+          "text": {
+            "vi": "NẾU NUỐT PHẢI: Súc miệng. KHÔNG gây nôn.",
+            "en": "IF SWALLOWED: Rinse mouth. Do NOT induce vomiting.",
+            "zh": "如误吞咽：漱口。切勿催吐。"
+          }
+        },
+        {
+          "code": "P303+P361+P353",
+          "text": {
+            "vi": "NẾU DÍNH DA: Cởi ngay quần áo nhiễm bẩn. Rửa da bằng vòi nước sạch.",
+            "en": "IF ON SKIN: Take off immediately all contaminated clothing. Rinse skin with water.",
+            "zh": "如皮肤接触：立即脱掉所有受污染衣物，用大量清水冲洗。"
+          }
+        },
+        {
+          "code": "P305+P351+P338",
+          "text": {
+            "vi": "NẾU VÀO MẮT: Rửa cẩn thận bằng nước trong vài phút. Tháo kính áp tròng nếu có và tiếp tục rửa.",
+            "en": "IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses, if present and easy to do. Continue rinsing.",
+            "zh": "如进入眼睛：用水小心冲洗几分钟。如戴隐形眼镜且可方便地取出，取出隐形眼镜。继续冲洗。"
+          }
+        }
+      ]
+    }
+  },
+  "structure": {
+    "svg2dPath": "structures/2d/acetic-acid.svg",
+    "sdf3dPath": "structures/3d/acetic-acid.sdf",
+    "bondType": {
+      "vi": "Nhóm cacboxyl phân cực (-COOH) liên kết cộng hóa trị với nhóm metyl (-CH₃); tạo liên kết hydro mạnh dạng dime",
+      "en": "Polar covalent carboxylic acid group (-COOH) bonded to a methyl group (-CH₃); forms strong hydrogen-bonded dimers",
+      "zh": "极性共价羧基（-COOH）与甲基（-CH₃）相连，分子间易形成氢键二聚体"
+    },
+    "molecularGeometry": {
+      "vi": "Phẳng tam giác quanh nguyên tử cacbon cacboxyl C1 (~120°); tứ diện quanh cacbon metyl C2 (~109,5°)",
+      "en": "Trigonal planar around carboxylic C1 (~120°); tetrahedral around methyl C2 (~109.5°)",
+      "zh": "羧基碳C1呈平面三角形（约120°），甲基碳C2呈四面体构型（约109.5°）"
+    },
+    "polarity": {
+      "vi": "Dung môi phân cực protic, axit hữu cơ yếu (pKa = 4,76 ở 25°C)",
+      "en": "Polar protic solvent and weak organic monoprotic acid (pKa = 4.76 at 25°C)",
+      "zh": "极性质子性溶剂及弱有机一元酸（25°C时 pKa = 4.76）"
+    }
+  },
+  "properties": {
+    "molarMass": 60.05,
+    "appearance": {
+      "vi": "Chất lỏng trong suốt không màu có mùi giấm chua nồng đặc trưng (đóng băng thành tinh thể giống băng ở dưới 16,6°C đối với loại 99,5%)",
+      "en": "Clear colorless liquid with a pungent vinegar-like odor (solidifies into ice-like crystals below 16.6°C at ≥99% purity)",
+      "zh": "无色透明液体，具有强烈刺激性醋酸气味（99.5%冰醋酸在16.6°C以下凝结成冰状结晶）"
+    },
+    "density": {
+      "vi": "1,049 g/mL ở 20°C (axit axetic băng 99,5%; đạt cực đại ~1,070 g/mL ở khoảng 80% kl/kl)",
+      "en": "1.049 g/mL at 20°C (glacial 99.5%; peaks around ~1.070 g/mL near 80% w/w)",
+      "zh": "1.049 g/mL（20°C，99.5%冰醋酸；约80% w/w时密度达到峰值约1.070 g/mL）"
+    },
+    "meltingPoint": {
+      "vi": "16,6 °C (axit axetic băng ≥99,5% kết tinh đóng băng!)",
+      "en": "16.6 °C (glacial acetic acid ≥99.5% freezes/crystallizes!)",
+      "zh": "16.6 °C（≥99.5%冰醋酸在此温度以下凝固结晶！）"
+    },
+    "boilingPoint": {
+      "vi": "117,9 °C",
+      "en": "117.9 °C",
+      "zh": "117.9 °C"
+    },
+    "solubilityInWater": {
+      "vi": "Hòa tan vô hạn trong nước theo mọi tỷ lệ",
+      "en": "Completely miscible with water in all proportions",
+      "zh": "与水任意比例完全混溶"
+    },
+    "ph": {
+      "vi": "~2,4 (dung dịch 1 M / ~6%); ~2,9 (dung dịch 0,1 M)",
+      "en": "~2.4 (1 M / ~6% aqueous solution); ~2.9 (0.1 M solution)",
+      "zh": "约2.4（1 M / 约6%水溶液）；约2.9（0.1 M水溶液）"
+    },
+    "vaporPressure": {
+      "vi": "1,54 kPa (11,5 mmHg) ở 20°C",
+      "en": "1.54 kPa (11.5 mmHg) at 20°C",
+      "zh": "1.54 kPa (11.5 mmHg, 20°C)"
+    },
+    "flashPoint": {
+      "vi": "39 °C (cốc kín, dạng băng 99,5%)",
+      "en": "39 °C (closed cup, glacial 99.5%)",
+      "zh": "39 °C（闭杯，冰醋酸）"
+    },
+    "explosiveLimits": {
+      "vi": "4,0% – 19,9% (theo thể tích trong không khí)",
+      "en": "4.0% – 19.9% (v/v in air)",
+      "zh": "4.0% – 19.9%（空气中体积分数）"
+    }
+  },
+  "commercialGrades": {
+    "commonConcentrations": [
+      {
+        "label": {
+          "vi": "Axit axetic băng (Glacial) 99,5% kl/kl",
+          "en": "Glacial Acetic Acid 99.5% w/w",
+          "zh": "冰醋酸 99.5% w/w"
+        },
+        "massPercent": 99.5,
+        "molarityApprox": 17.38,
+        "densityAt20C": 1.049
+      },
+      {
+        "label": {
+          "vi": "Dung dịch axit axetic 80% kl/kl",
+          "en": "80% w/w Acetic Acid Solution",
+          "zh": "80% 乙酸溶液"
+        },
+        "massPercent": 80,
+        "molarityApprox": 14.25,
+        "densityAt20C": 1.07
+      },
+      {
+        "label": {
+          "vi": "Dung dịch axit axetic 30% kl/kl (dệt nhuộm)",
+          "en": "30% w/w Acetic Acid Solution (textile grade)",
+          "zh": "30% 乙酸溶液（印染常用）"
+        },
+        "massPercent": 30,
+        "molarityApprox": 5.19,
+        "densityAt20C": 1.038
+      }
+    ],
+    "purityGrades": [
+      {
+        "grade": "Glacial Technical ≥99.5%",
+        "description": {
+          "vi": "Độ tinh khiết cao nhất dùng làm dung môi tổng hợp PTA, vinyl axetat và pha chế dệt nhuộm (GB/T 1628).",
+          "en": "Glacial grade used as PTA solvent, vinyl acetate synthesis feedstock, and concentrated textile stock (GB/T 1628).",
+          "zh": "≥99.5%工业级冰醋酸，用于PTA溶剂、醋酸乙烯酯合成及高浓印染（GB/T 1628）。"
+        }
+      },
+      {
+        "grade": "Technical Solutions 80% & 30%",
+        "description": {
+          "vi": "Dung dịch pha sẵn không bị đóng băng ở nhiệt độ phòng mát, thuận tiện cho điều chỉnh pH bể nhuộm và tẩy gỉ.",
+          "en": "Pre-diluted grades that resist freezing in cool rooms, convenient for dyeing pH control and descaling.",
+          "zh": "80%及30%预稀释工业溶液，低温不易结冰，便于染浴pH调节和清洗。"
+        }
+      }
+    ],
+    "standards": ["GB/T 1628", "GB 12268", "ASTM D3620"],
+    "conversionTable": [
+      { "massPercent": 5, "densityGPerMl": 1.006, "gPerL": 50.3, "molPerL": 0.84 },
+      { "massPercent": 10, "densityGPerMl": 1.013, "gPerL": 101.3, "molPerL": 1.69 },
+      { "massPercent": 30, "densityGPerMl": 1.038, "gPerL": 311.4, "molPerL": 5.19 },
+      { "massPercent": 50, "densityGPerMl": 1.058, "gPerL": 529.0, "molPerL": 8.81 },
+      { "massPercent": 80, "densityGPerMl": 1.07, "gPerL": 856.0, "molPerL": 14.25 },
+      { "massPercent": 99.5, "densityGPerMl": 1.049, "gPerL": 1043.76, "molPerL": 17.38 }
+    ]
+  },
+  "dilutionParams": {
+    "maxCommercialMassPercent": 99.5,
+    "maxCommercialMolarity": 17.38,
+    "molarHeatOfDilutionKjPerMol": 1.5,
+    "additionOrder": "acid_to_water",
+    "additionOrderRule": {
+      "vi": "Luôn rót từ từ axit axetic vào nước (acid_to_water) kèm khuấy đều trong tủ hút; tuyệt đối không rót nước vào axit đặc nóng.",
+      "en": "Always add acetic acid slowly to water (acid_to_water) with stirring inside a fume hood; never pour water into warm concentrated acid.",
+      "zh": "始终在通风橱内将乙酸缓慢加入水中（酸入水）并搅拌，切勿将水倒入温热浓酸中。"
+    },
+    "recommendedContainers": {
+      "vi": "Thép không gỉ 316L, thủy tinh borosilicat, nhựa HDPE/PP chuyên dụng (kiểm tra tương thích ở nhiệt độ cao với axit băng).",
+      "en": "316L stainless steel, borosilicate glass, or compatible HDPE/PP (verify temperature limits for glacial acid).",
+      "zh": "316L不锈钢、硼硅酸盐玻璃或耐乙酸HDPE/PP容器（高温浓酸需核实耐温性）。"
+    },
+    "incompatibleContainers": {
+      "vi": "Thép cacbon thông thường, đồng, đồng thau, kẽm, nhôm (bị ăn mòn) và nhựa nylon/polyamide.",
+      "en": "Carbon steel, copper, brass, zinc, aluminum (corroded), and polyamide/nylon plastics.",
+      "zh": "普通碳钢、铜、黄铜、锌、铝（受腐蚀）及尼龙/聚酰胺塑料。"
+    },
+    "requiresFumeHood": true,
+    "requiresIceBathThresholdDeltaT": 15,
+    "requiredPpeIds": ["goggles", "faceshield", "gloves_butyl", "labcoat", "apron", "fumehood"]
+  },
+  "industrialProduction": {
+    "processName": {
+      "vi": "Cacbonyl hóa methanol (Quy trình Monsanto / Cativa)",
+      "en": "Methanol Carbonylation (Monsanto / Cativa Process)",
+      "zh": "甲醇羰基化法（孟山都/Cativa工艺）"
+    },
+    "feedstocks": {
+      "vi": "Methanol (CH₃OH) và khí cacbon monoxit (CO)",
+      "en": "Methanol (CH₃OH) and carbon monoxide (CO)",
+      "zh": "甲醇（CH₃OH）和一氧化碳（CO）"
+    },
+    "overallEquation": "CH₃OH + CO → CH₃COOH",
+    "blockDiagramSteps": [
+      {
+        "stepTitle": {
+          "vi": "1. Cấp và tinh chế nguyên liệu CH₃OH & CO",
+          "en": "1. Methanol & Carbon Monoxide Feed Conditioning",
+          "zh": "1. 甲醇与一氧化碳原料预处理"
+        },
+        "description": {
+          "vi": "Chuẩn bị dòng methanol tinh khiết và khí CO từ khí tổng hợp trước khi đưa vào cụm phản ứng.",
+          "en": "Purifying methanol and syngas-derived CO feedstocks prior to reaction.",
+          "zh": "净化甲醇及合成气来源的一氧化碳原料送入反应工段。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "2. Phản ứng cacbonyl hóa xúc tác",
+          "en": "2. Catalytic Carbonylation Reactor",
+          "zh": "2. 催化羰基化反应"
+        },
+        "description": {
+          "vi": "Kết hợp methanol và CO tạo axit axetic thô trong hệ thống phản ứng tuần hoàn xúc tác đồng thể.",
+          "en": "Combining methanol and CO into crude acetic acid in a homogeneous catalytic loop.",
+          "zh": "在均相催化循环反应系统中使甲醇与一氧化碳结合生成粗乙酸。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "3. Tách bay hơi hồi lưu xúc tác",
+          "en": "3. Flash Separation & Catalyst Recycle",
+          "zh": "3. 闪蒸分离与催化剂循环"
+        },
+        "description": {
+          "vi": "Tách dòng axit axetic thô khỏi dung dịch xúc tác để quay vòng xúc tác trở lại thiết bị phản ứng.",
+          "en": "Separating crude acetic acid vapor from the catalyst stream for closed-loop catalyst recycle.",
+          "zh": "将粗乙酸从催化剂溶液中闪蒸分离，使催化剂返回反应器循环使用。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "4. Chưng cất tách nước và tinh chế",
+          "en": "4. Dehydration & Product Purification",
+          "zh": "4. 脱水与精馏提纯"
+        },
+        "description": {
+          "vi": "Loại bỏ tạp chất nhẹ, nước và axit propionic để thu axit axetic băng đạt chuẩn ≥99,5%.",
+          "en": "Removing light ends, water, and propionic acid to recover ≥99.5% glacial acetic acid.",
+          "zh": "脱除轻组分、水分和丙酸杂质，精馏得到纯度≥99.5%的冰醋酸。"
+        }
+      }
+    ],
+    "economicSignificance": {
+      "vi": "Axit hữu cơ công nghiệp sản lượng hàng đầu, làm nguyên liệu cho vinyl axetat (keo sữa PVA/sơn), PTA (chai PET/sợi polyester) và điều chỉnh pH dệt nhuộm.",
+      "en": "Leading industrial carboxylic acid feeding vinyl acetate monomer (coatings/adhesives), PTA (polyester fibers/PET), and textile dyeing.",
+      "zh": "全球产量领先的工业有机酸，是醋酸乙烯（涂料/白乳胶）、精对苯二甲酸（涤纶/PET）及印染pH调节的核心原料。"
+    }
+  },
+  "applications": {
+    "byIndustry": [
+      {
+        "industry": {
+          "vi": "Dệt nhuộm & hoàn tất vải sợi",
+          "en": "Textile Dyeing & Finishing",
+          "zh": "纺织印染与后整理"
+        },
+        "role": {
+          "vi": "Kiểm soát pH bể nhuộm (nhuộm axit cho nylon/len, nhuộm phân tán polyester) và trung hòa kiềm dư sau nấu tẩy/cầm màu.",
+          "en": "Dye-bath pH control (acid/disperse dyeing) and residual alkali neutralization after scouring and mercerizing.",
+          "zh": "调节染浴pH（酸性染料及分散染料染色）以及前处理碱洗后的中和。"
+        }
+      },
+      {
+        "industry": {
+          "vi": "Chế biến mủ cao su, thực phẩm & hóa chất PVA",
+          "en": "Latex Coagulation, Vinyl Acetate & Industrial Solvents",
+          "zh": "天然胶乳凝固、醋酸乙烯及工业溶剂"
+        },
+        "role": {
+          "vi": "Làm đông tụ mủ cao su tự nhiên, sản xuất este axetat và keo dán gốc PVA.",
+          "en": "Coagulant for natural rubber latex, feedstock for acetate esters and PVA adhesives.",
+          "zh": "天然橡胶胶乳凝固剂，以及生产乙酸酯类和聚醋酸乙烯酯胶粘剂的原料。"
+        }
+      }
+    ],
+    "vietnamAndDongNaiContext": {
+      "vi": "Tiêu thụ rất lớn tại các nhà máy dệt nhuộm ở Đồng Nai (Biên Hòa, Nhơn Trạch, Trảng Bom, Giang Điền) để điều chỉnh pH bể nhuộm, đồng thời sử dụng rộng rãi trong chế biến mủ cao su và sản xuất keo dán.",
+      "en": "Heavily used across Dong Nai textile dyeing mills (Bien Hoa, Nhon Trach, Trang Bom, Giang Dien) for dye-bath pH control, as well as natural rubber processing and adhesive plants.",
+      "zh": "在同奈省（边和、仁泽、壮奔、江田）的纺织印染厂大量用于染浴pH控制，同时也广泛用于天然橡胶加工及胶粘剂生产。"
+    }
+  },
+  "degradationAndStorage": {
+    "mechanism": {
+      "vi": "Axit axetic băng (99,5%) kết tinh đóng băng thành khối rắn ở nhiệt độ dưới 16,6°C (có thể làm biến dạng hoặc nứt vỡ bình chứa thủy tinh/nhựa giòn khi chuyển pha và gia nhiệt sai cách); đồng thời hút ẩm mạnh nếu mở nắp.",
+      "en": "Glacial acetic acid (99.5%) freezes/crystallizes below 16.6°C (risking container stress or breakage if improperly thawed) and is hygroscopic when exposed to humid air.",
+      "zh": "99.5%冰醋酸在16.6°C以下会凝固结晶成固体（不当解冻易导致玻璃或脆性容器破裂），且敞口放置易吸湿稀释。"
+    },
+    "visualSigns": {
+      "vi": "Xuất hiện tinh thể hình kim/tảng băng trong suốt ở đáy hoặc toàn khối bình chứa khi trời lạnh (<16,6°C); ngả vàng nếu nhiễm tạp chất sắt từ phuy bị ăn mòn.",
+      "en": "Ice-like crystals or solid mass forming below 16.6°C; yellow discoloration if contaminated by corroded steel containers.",
+      "zh": "气温低于16.6°C时出现冰状结晶或整体凝固；容器腐蚀污染时可能呈黄色。"
+    },
+    "acceleratingFactors": {
+      "vi": "Nhiệt độ kho dưới 17°C (gây đóng băng), độ ẩm không khí cao, phuy thép thường không lót nhựa.",
+      "en": "Warehouse temperatures below 17°C (crystallization), high humidity, and unlined metal containers.",
+      "zh": "库温低于17°C（结冰）、高湿空气及无内衬金属容器。"
+    },
+    "storageInstructions": {
+      "vi": "Bảo quản trong kho thông gió mát nhưng giữ trên 18°C (tránh đóng băng axit băng), tách biệt hoàn toàn với chất oxy hóa mạnh (HNO₃, H₂O₂, KMnO₄, CrO₃) và kiềm mạnh; tránh nguồn lửa (điểm chớp cháy 39°C).",
+      "en": "Store in a ventilated flammable/corrosive area kept above 18°C to prevent glacial freezing, segregated from strong oxidizers, strong bases, and ignition sources (flash point 39°C).",
+      "zh": "储存于通风良好且温度保持在18°C以上的防爆耐腐库房（防止冰醋酸结冰），远离强氧化剂、强碱及火源（闪点39°C）。"
+    },
+    "shelfLife": {
+      "vi": "24–36 tháng trong phuy HDPE/inox kín (kiểm tra hàm lượng và màu sắc theo SDS nhà cung cấp).",
+      "en": "24–36 months in sealed HDPE or 316L stainless drums (verify assay per supplier SDS).",
+      "zh": "密封HDPE或316L不锈钢桶保质期24–36个月（请以供应商SDS为准）。"
+    }
+  },
+  "operationalRisks": [
+    {
+      "mistake": {
+        "vi": "Làm tan axit axetic băng bị đông đặc bằng ngọn lửa trần, khò nhiệt hoặc đun nóng trực tiếp ở đáy can/chai.",
+        "en": "Thawing frozen glacial acetic acid using an open flame, heat gun, or direct hot-plate heating.",
+        "zh": "用明火、热风枪或直接底部强热融化冻结的冰醋酸。"
+      },
+      "consequence": {
+        "vi": "Áp suất hơi nóng cục bộ phía dưới lớp băng đặc làm nứt nổ chai/phuy và phóng thích hơi axit dễ cháy (điểm chớp cháy 39°C).",
+        "en": "Local vapor pressure trapped beneath the solid crust can burst the vessel and ignite flammable vapors (flash point 39°C).",
+        "zh": "固态冰层下方局部受热汽化产生高压，可能胀裂容器并引燃易燃蒸气（闪点39°C）。"
+      },
+      "correctWay": {
+        "vi": "Đặt chai/phuy vào phòng ấm (20–30°C) hoặc ngâm gián tiếp trong bể nước ấm nhẹ (≤40°C) có nới nhẹ nắp thông hơi trong tủ hút.",
+        "en": "Move container to a warm room (20–30°C) or gentle warm water bath (≤40°C) with the cap slightly vented inside a fume hood.",
+        "zh": "将容器置于温暖房间（20–30°C）或通风橱内≤40°C温水浴中并微松瓶盖缓慢融化。"
+      }
+    },
+    {
+      "mistake": {
+        "vi": "Pha trộn axit axetic đậm đặc với nước Javel (NaOCl) hoặc chất oxy hóa mạnh trong bể tẩy nhuộm.",
+        "en": "Mixing concentrated acetic acid directly with sodium hypochlorite (bleach) or strong oxidizers.",
+        "zh": "将浓乙酸直接与次氯酸钠（漂白水）或强氧化剂混合。"
+      },
+      "consequence": {
+        "vi": "Giải phóng khí clo độc hại (với NaOCl) hoặc tạo peaxit/phản ứng tỏa nhiệt mạnh gây cháy nổ (với H₂O₂ đậm đặc, HNO₃, KMnO₄).",
+        "en": "Liberates toxic chlorine gas with bleach or triggers violent exothermic/peroxide hazards with strong oxidizers.",
+        "zh": "与次氯酸钠反应释放剧毒氯气，与强氧化剂接触可引发剧烈放热或过氧燃爆危险。"
+      },
+      "correctWay": {
+        "vi": "Không trộn lẫn các bồn hóa chất khác nhóm; xả tráng sạch hoàn toàn thiết bị giữa công đoạn axit và công đoạn oxy hóa.",
+        "en": "Never mix incompatible chemical streams; thoroughly rinse vessels between acid and oxidizing stages.",
+        "zh": "严禁将酸液与氧化剂混配，工序切换时须彻底清洗管道和槽体。"
+      }
+    }
+  ],
+  "incompatibilitySummary": [
+    {
+      "targetGroup": {
+        "vi": "Chất oxy hóa mạnh (HNO₃, H₂O₂ đậm đặc, KMnO₄, CrO₃, NaOCl)",
+        "en": "Strong oxidizers (HNO₃, concentrated H₂O₂, KMnO₄, CrO₃, NaOCl)",
+        "zh": "强氧化剂（硝酸、浓双氧水、高锰酸钾、三氧化铬、次氯酸钠）"
+      },
+      "hazardWarning": {
+        "vi": "Nguy cơ phản ứng tỏa nhiệt mạnh, cháy nổ hoặc giải phóng khí clo độc hại (với hypochlorite).",
+        "en": "Risk of violent exothermic reaction, fire/explosion, or toxic chlorine gas release (with hypochlorites).",
+        "zh": "存在剧烈放热、火灾爆炸或释放剧毒氯气（与次氯酸盐）的风险。"
+      }
+    },
+    {
+      "targetGroup": {
+        "vi": "Bazơ mạnh (NaOH, KOH) và kim loại hoạt động",
+        "en": "Strong bases (NaOH, KOH) and reactive metals",
+        "zh": "强碱（氢氧化钠、氢氧化钾）及活泼金属"
+      },
+      "hazardWarning": {
+        "vi": "Phản ứng trung hòa tỏa nhiệt mạnh gây bắn axit; ăn mòn kim loại giải phóng khí hydro dễ cháy.",
+        "en": "Violent exothermic neutralization splashing; metal corrosion evolving flammable hydrogen gas.",
+        "zh": "发生剧烈放热中和飞溅；腐蚀金属并放出易燃氢气。"
+      }
+    }
+  ],
+  "safety": {
+    "mandatoryPpe": {
+      "vi": "Kính bảo hộ kín kết hợp tấm che mặt, găng tay cao su butyl hoặc neoprene (axit băng thấm nhanh qua găng nitrile mỏng), tạp dề chống axit, áo choàng và thao tác trong tủ hút.",
+      "en": "Chemical splash goggles plus face shield, butyl or neoprene gloves (glacial acid rapidly permeates thin nitrile), acid-resistant apron, lab coat, and fume hood use.",
+      "zh": "防溅护目镜配面罩、丁基或氯丁橡胶手套（冰醋酸会快速渗透薄丁腈手套）、耐酸围裙、实验服，并在通风橱内操作。"
+    },
+    "ventilationAndEmergencyEquipment": {
+      "vi": "Tủ hút khí độc, hệ thống thông gió cục bộ chống ăn mòn, bồn rửa mắt và vòi tắm khẩn cấp.",
+      "en": "Corrosion-resistant fume hood/local exhaust, emergency eyewash, and safety shower.",
+      "zh": "耐腐蚀通风橱/局部排风、紧急洗眼器及淋浴装置。"
+    },
+    "firstAid": {
+      "eye": {
+        "vi": "Rửa mắt ngay dưới dòng nước sạch liên tục tối thiểu 15–20 phút, giữ mở mí mắt và chuyển ngay đến cơ sở y tế.",
+        "en": "Flush eyes immediately with copious running water for at least 15–20 minutes holding eyelids open; seek immediate medical care.",
+        "zh": "立即撑开眼睑用大量流动清水冲洗至少15–20分钟并立刻就医。"
+      },
+      "skin": {
+        "vi": "Cởi ngay quần áo nhiễm bẩn, xối rửa da dưới vòi nước sạch liên tục ít nhất 15 phút; đi khám nếu bỏng sâu (axit băng gây bỏng hóa chất nặng).",
+        "en": "Remove contaminated clothing immediately and flush skin with copious running water for at least 15 minutes; seek medical care for burns.",
+        "zh": "立即脱去污染衣物，用大量流动清水冲洗至少15分钟，出现灼伤请立即就医。"
+      },
+      "inhalation": {
+        "vi": "Chuyển nạn nhân ra nơi thoáng khí, giữ ấm và nghỉ ngơi; đưa đi cấp cứu nếu kích ứng phế quản hoặc khó thở.",
+        "en": "Move exposed person to fresh air, keep at rest, and obtain medical care for persistent cough or breathing difficulty.",
+        "zh": "转移至空气新鲜处静卧保暖，如出现持续咳嗽或呼吸困难请立即就医。"
+      },
+      "ingestion": {
+        "vi": "KHÔNG gây nôn. Súc miệng và uống một lượng nhỏ nước nếu tỉnh táo, chuyển đi cấp cứu y tế ngay.",
+        "en": "Do NOT induce vomiting. Rinse mouth and sip small amount of water if conscious; transport immediately for medical care.",
+        "zh": "严禁催吐。若神志清醒可漱口并饮少量水，立即送医急救。"
+      }
+    },
+    "spillResponse": {
+      "vi": "Loại bỏ nguồn lửa (với axit >80%), thông gió tối đa, thấm hút bằng chất hấp thụ trơ hoặc trung hòa cẩn thận bằng dung dịch natri cacbonat/bicacbonat loãng theo SOP, thu gom vào thùng CTNH chống ăn mòn.",
+      "en": "Eliminate ignition sources (for >80% acid), ventilate area, absorb with inert sorbent or cautiously neutralize with dilute sodium bicarbonate/carbonate per SOP, and collect in corrosion-resistant waste containers.",
+      "zh": "对>80%浓乙酸立即切断火源，加强通风，用惰性材料吸附或按SOP用稀碳酸氢钠/碳酸钠溶液小心中和后装入耐腐废物桶。"
+    },
+    "wasteAndQcvn": {
+      "vi": "Axit thải đậm đặc thu gom xử lý như CTNH; nước thải chứa axit axetic phải trung hòa pH (5,5–9,0 / 6,0–9,0) và xử lý COD/BOD đạt chuẩn QCVN 40:2021/BTNMT trước khi xả.",
+      "en": "Dispose concentrated waste as hazardous waste; neutralize pH and treat COD/BOD in aqueous effluent to meet QCVN 40:2021/BTNMT before discharge.",
+      "zh": "高浓废酸交危废单位处置；含乙酸废水须中和pH并降解COD/BOD达到QCVN 40:2021/BTNMT排放标准。"
+    },
+    "fireProtection": {
+      "vi": "Axit axetic băng cháy được (điểm chớp cháy 39°C). Dùng sương nước (water spray), bọt chống cồn, bột khô hoặc CO₂; dùng nước phun sương làm mát phuy chứa tránh nổ áp suất.",
+      "en": "Glacial acetic acid is flammable (flash point 39°C). Extinguish with water spray, alcohol-resistant foam, dry chemical, or CO₂; cool drums with water spray.",
+      "zh": "冰醋酸属易燃腐蚀品（闪点39°C）。使用雾状水、抗溶性泡沫、干粉或二氧化碳灭火，并用水雾冷却容器。"
+    },
+    "occupationalExposureLimits": {
+      "twa": {
+        "vi": "10 ppm (25 mg/m³) [ACGIH TLV-TWA / OSHA PEL / NIOSH REL] — đối chiếu QCVN 03:2019/BYT",
+        "en": "10 ppm (25 mg/m³) (ACGIH TLV-TWA / OSHA PEL / NIOSH REL)",
+        "zh": "10 ppm (25 mg/m³)（ACGIH TLV-TWA / OSHA PEL / NIOSH REL，对照QCVN 03:2019/BYT）"
+      },
+      "stel": {
+        "vi": "15 ppm (37 mg/m³) [ACGIH TLV-STEL / NIOSH REL]",
+        "en": "15 ppm (37 mg/m³) (ACGIH TLV-STEL / NIOSH REL)",
+        "zh": "15 ppm (37 mg/m³)（ACGIH TLV-STEL / NIOSH REL）"
+      },
+      "referenceStandard": "ACGIH TLV / NIOSH REL / OSHA PEL / QCVN 03:2019/BYT"
+    }
+  },
+  "vietnamLegal": {
+    "classification": {
+      "vi": "Hóa chất ăn mòn và dễ cháy (nồng độ băng >80%) thuộc diện quản lý an toàn hóa chất và khai báo hóa chất theo Luật Hóa chất 69/2025/QH15.",
+      "en": "Corrosive and flammable (glacial >80%) industrial chemical regulated for chemical safety and declaration under Vietnam Chemical Law 69/2025/QH15.",
+      "zh": "越南《化学品法》69/2025/QH15项下受控的腐蚀性（>80%兼易燃）危险化学品。"
+    },
+    "legalBasis": [
+      "Luật Hóa chất 69/2025/QH15",
+      "Nghị định 24/2026/NĐ-CP",
+      "Nghị định 25/2026/NĐ-CP",
+      "Nghị định 26/2026/NĐ-CP"
+    ],
+    "importDeclaration": {
+      "vi": "Kiểm tra và thực hiện khai báo hóa chất nhập khẩu qua Cổng thông tin một cửa quốc gia kèm SDS tiếng Việt theo Nghị định 26/2026/NĐ-CP.",
+      "en": "Verify and submit chemical import declaration via National Single Window with Vietnamese SDS under Decree 26/2026/ND-CP.",
+      "zh": "依据26/2026/NĐ-CP号议定核查并通过国家单一窗口办理进口化学品申报及附越文SDS。"
+    },
+    "licensingAndControl": {
+      "vi": "Lưu ý: Kiểm tra phân biệt giữa axit axetic (CH₃COOH) và anhidrit axetic ((CH₃CO)₂O — là tiền chất Nhóm 1 kiểm soát đặc biệt!); đối với axit axetic phải tuân thủ điều kiện tồn trữ ăn mòn/cháy nổ theo Nghị định 25/2026/NĐ-CP và 26/2026/NĐ-CP.",
+      "en": "Note: Distinguish acetic acid from acetic anhydride (a strictly controlled Group 1 precursor); acetic acid storage/handling must meet corrosive and flammable safety conditions under Decrees 25/2026/ND-CP and 26/2026/ND-CP.",
+      "zh": "注意区分乙酸与乙酸酐（乙酸酐为第一类严格管控前体）；乙酸储运须满足耐腐及防火安全条件。"
+    },
+    "mixtureThreshold": {
+      "vi": "Theo GHS/hải quan: dung dịch ≥90% ăn mòn nặng và dễ cháy; 25%–<90% ăn mòn; 10%–<25% kích ứng da/mắt (kiểm tra chi tiết theo SDS nhà cung cấp và Nghị định 24/2026/NĐ-CP).",
+      "en": "GHS/transport cut-offs: ≥90% corrosive & flammable; 25%–<90% corrosive; 10%–<25% skin/eye irritant (verify per supplier SDS and Decree 24/2026/ND-CP).",
+      "zh": "GHS浓度阈值参考：≥90%强腐蚀兼易燃；25%–<90%腐蚀性；10%–<25%皮肤/眼刺激性（请以供应商SDS及24/2026/NĐ-CP为准）。"
+    },
+    "legalVerifiedAt": "2026-12-26"
+  },
+  "updatedAt": "2026-12-26",
+  "nguon": [
+    {
+      "name": "PubChem Compound Summary — Acetic acid (CID 176)",
+      "refId": "CID 176",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/176"
+    },
+    {
+      "name": "NIOSH Pocket Guide to Chemical Hazards — Acetic acid",
+      "refId": "CAS 64-19-7",
+      "url": "https://www.cdc.gov/niosh/npg/npgd0002.html"
+    },
+    {
+      "name": "PRC National Standard GB/T 1628-2020 & GB 12268-2012",
+      "refId": "GB/T 1628-2020"
+    },
+    {
+      "name": "Luật Hóa chất 69/2025/QH15 & QCVN 40:2021/BTNMT",
+      "refId": "69/2025/QH15"
+    }
+  ]
+}

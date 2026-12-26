@@ -1,0 +1,532 @@
+{
+  "id": "hno3",
+  "group": "A",
+  "dataCompleteness": "scaffold",
+  "category": "acid",
+  "aqueousDilutionSupported": true,
+  "identity": {
+    "name": {
+      "vi": "Axit nitric",
+      "en": "Nitric Acid",
+      "zh": "硝酸"
+    },
+    "chineseGb": {
+      "hanzi": "硝酸",
+      "pinyin": "xiāosuān",
+      "gbStandardRef": "GB/T 337.1-2014 / GB 12268-2012"
+    },
+    "iupacName": "Nitric acid",
+    "tradeNames": {
+      "vi": ["Axit nitric đậm đặc", "Aqua fortis", "Axit nitơric công nghiệp"],
+      "en": ["Nitric acid", "Aqua fortis", "Hydrogen nitrate"],
+      "zh": ["硝酸", "浓硝酸", "硝镪水"]
+    },
+    "formula": "HNO3",
+    "formulaDisplay": "HNO₃",
+    "smiles": "O[N+](=O)[O-]",
+    "pubchemCid": 944,
+    "cas": "7697-37-2",
+    "hsCode": "2808.00.00",
+    "unNumber": "UN2031",
+    "ghs": {
+      "signalWord": "danger",
+      "pictograms": ["GHS03", "GHS05", "GHS06"],
+      "hStatements": [
+        {
+          "code": "H272",
+          "text": {
+            "vi": "Có thể làm tăng cường đám cháy; chất oxy hóa",
+            "en": "May intensify fire; oxidizer",
+            "zh": "可能加剧燃烧；氧化剂"
+          }
+        },
+        {
+          "code": "H290",
+          "text": {
+            "vi": "Có thể ăn mòn kim loại",
+            "en": "May be corrosive to metals",
+            "zh": "可能腐蚀金属"
+          }
+        },
+        {
+          "code": "H314",
+          "text": {
+            "vi": "Gây bỏng da nghiêm trọng và hỏng mắt",
+            "en": "Causes severe skin burns and eye damage",
+            "zh": "造成严重皮肤灼伤和眼损伤"
+          }
+        },
+        {
+          "code": "H331",
+          "text": {
+            "vi": "Độc nếu hít phải (hơi axit và khí NOₓ)",
+            "en": "Toxic if inhaled (acid mist and NOx vapors)",
+            "zh": "吸入会中毒（酸雾及氮氧化物气体）"
+          }
+        }
+      ],
+      "pStatements": [
+        {
+          "code": "P220",
+          "text": {
+            "vi": "Giữ tránh xa quần áo và các vật liệu dễ cháy",
+            "en": "Keep away from clothing and other combustible materials",
+            "zh": "远离衣物和其他可燃物"
+          }
+        },
+        {
+          "code": "P260",
+          "text": {
+            "vi": "Không hít bụi/khói/khí/sương/hơi",
+            "en": "Do not breathe mist/vapors/spray",
+            "zh": "不要吸入烟雾/蒸气/喷雾"
+          }
+        },
+        {
+          "code": "P280",
+          "text": {
+            "vi": "Đeo găng tay bảo hộ, quần áo bảo hộ, kính bảo hộ và mặt nạ che mặt",
+            "en": "Wear protective gloves, protective clothing, eye protection, and face protection",
+            "zh": "戴防护手套、穿防护服、戴防护眼镜和面罩"
+          }
+        },
+        {
+          "code": "P305+P351+P338",
+          "text": {
+            "vi": "NẾU DÍNH MẮT: Rửa cẩn thận bằng nước trong vài phút. Tháo kính áp tròng nếu có thể và tiếp tục rửa",
+            "en": "IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses if present and easy to do",
+            "zh": "如进入眼睛：用水小心冲洗几分钟。如戴隐形眼镜且可方便取出，取出并继续冲洗"
+          }
+        }
+      ]
+    }
+  },
+  "structure": {
+    "svg2dPath": "structures/2d/hno3.svg",
+    "sdf3dPath": "structures/3d/hno3.sdf",
+    "bondType": {
+      "vi": "Liên kết cộng hóa trị phân cực với hệ liên kết π cộng hưởng trên nhóm -NO₂",
+      "en": "Polar covalent bonding with delocalized π resonance across the -NO₂ group",
+      "zh": "极性共价键，硝基（-NO₂）上存在离域π共轭键"
+    },
+    "molecularGeometry": {
+      "vi": "Phẳng tam giác tại nguyên tử Nitơ trung tâm (sp²)",
+      "en": "Trigonal planar around the central nitrogen atom (sp²)",
+      "zh": "中心氮原子呈平面三角形构型（sp²杂化）"
+    },
+    "polarity": {
+      "vi": "Phân cực mạnh, điện ly hoàn toàn trong nước tạo H₃O⁺ và NO₃⁻",
+      "en": "Strongly polar; fully dissociates in dilute aqueous solution into H₃O⁺ and NO₃⁻",
+      "zh": "强极性分子，在水溶液中完全电离生成 H₃O⁺ 和 NO₃⁻"
+    }
+  },
+  "properties": {
+    "molarMass": 63.012,
+    "appearance": {
+      "vi": "Chất lỏng không màu đến vàng nhạt (khi phân hủy quang hóa tạo NO₂), bốc khói nhẹ ở nồng độ cao, mùi hắc châm chích",
+      "en": "Colorless to pale yellow liquid (from photochemical NO₂ formation), slightly fuming at high concentration, acrid suffocating odor",
+      "zh": "无色至淡黄色液体（光解产生二氧化氮所致），高浓度时微发烟，有刺激性酸味"
+    },
+    "density": {
+      "vi": "1,405 g/mL ở 20 °C (dung dịch 68%); 1,513 g/mL (100% khan)",
+      "en": "1.405 g/mL at 20 °C (68% solution); 1.513 g/mL (100% anhydrous)",
+      "zh": "1.405 g/mL（20 °C，68%溶液）；1.513 g/mL（100%无水）"
+    },
+    "meltingPoint": {
+      "vi": "-41,6 °C (khan); khoảng -38 °C (dung dịch 68%)",
+      "en": "-41.6 °C (anhydrous); approx. -38 °C (68% solution)",
+      "zh": "-41.6 °C（无水）；约 -38 °C（68%溶液）"
+    },
+    "boilingPoint": {
+      "vi": "83 °C (khan, phân hủy); 120,5 °C (hỗn hợp đẳng phí 68%)",
+      "en": "83 °C (anhydrous, decomposes); 120.5 °C (68% azeotrope)",
+      "zh": "83 °C（无水，分解）；120.5 °C（68%共沸物）"
+    },
+    "solubilityInWater": {
+      "vi": "Tan vô hạn trong nước, tỏa nhiệt vừa phải (~33 kJ/mol ở vô cùng loãng)",
+      "en": "Completely miscible with water with moderate exothermic heat (~33 kJ/mol at infinite dilution)",
+      "zh": "与水以任意比例混溶，稀释时放热（无限稀释热约 33 kJ/mol）"
+    },
+    "ph": {
+      "vi": "< 1 (axit mạnh; pH ≈ 0,1 ở dung dịch 1 M)",
+      "en": "< 1 (strong acid; pH ≈ 0.1 for 1 M solution)",
+      "zh": "< 1（强酸；1 M 溶液 pH 约 0.1）"
+    },
+    "vaporPressure": {
+      "vi": "6,4 kPa ở 20 °C (khan); ~0,8–1,2 kPa ở 20 °C (65–68%, kiểm tra theo SDS)",
+      "en": "6.4 kPa at 20 °C (anhydrous); ~0.8–1.2 kPa at 20 °C (65–68%, verify per supplier SDS)",
+      "zh": "6.4 kPa（20 °C，无水）；65–68%浓度约 0.8–1.2 kPa（请以供应商SDS为准）"
+    },
+    "flashPoint": {
+      "vi": "Không cháy, nhưng là chất oxy hóa mạnh làm bùng cháy vật liệu hữu cơ",
+      "en": "Non-flammable, but a strong oxidizer that can ignite combustible organic materials",
+      "zh": "不可燃，但属强氧化剂，可引燃可燃有机物"
+    },
+    "explosiveLimits": {
+      "vi": "Không áp dụng (không tạo hỗn hợp hơi cháy tự thân)",
+      "en": "Not applicable (does not form self-flammable vapor mixtures)",
+      "zh": "不适用（自身不形成可燃蒸气混合物）"
+    }
+  },
+  "commercialGrades": {
+    "commonConcentrations": [
+      {
+        "label": {
+          "vi": "Axit nitric công nghiệp 65% w/w",
+          "en": "Industrial Nitric Acid 65% w/w",
+          "zh": "工业硝酸 65% w/w"
+        },
+        "massPercent": 65,
+        "molarityApprox": 14.35,
+        "densityAt20C": 1.3913
+      },
+      {
+        "label": {
+          "vi": "Axit nitric đẳng phí / chuẩn PTN 68% w/w",
+          "en": "Azeotropic / Reagent Grade Nitric Acid 68% w/w",
+          "zh": "共沸/分析纯硝酸 68% w/w"
+        },
+        "massPercent": 68,
+        "molarityApprox": 15.16,
+        "densityAt20C": 1.4048
+      }
+    ],
+    "purityGrades": [
+      {
+        "grade": "AR / PA (65–68%)",
+        "description": {
+          "vi": "Cần kiểm tra theo SDS của nhà cung cấp (tinh khiết phân tích, giới hạn vết kim loại thấp)",
+          "en": "Verify per supplier SDS (analytical reagent grade, low trace-metal specification)",
+          "zh": "请以供应商SDS为准（分析纯级，痕量金属杂质含量低）"
+        }
+      },
+      {
+        "grade": "Technical / Industrial (65–68%)",
+        "description": {
+          "vi": "Cần kiểm tra theo SDS của nhà cung cấp (dùng cho xử lý bề mặt kim loại, mạ, phân bón)",
+          "en": "Verify per supplier SDS (for metal surface treatment, plating, and fertilizer industry)",
+          "zh": "请以供应商SDS为准（用于金属表面处理、电镀及化肥工业）"
+        }
+      }
+    ],
+    "standards": ["GB/T 337.1-2014", "TCVN 1076:1985", "ACS Reagent Grade"],
+    "conversionTable": [
+      { "massPercent": 10, "densityGPerMl": 1.0543, "gPerL": 105.4, "molPerL": 1.673 },
+      { "massPercent": 30, "densityGPerMl": 1.18, "gPerL": 354.0, "molPerL": 5.618 },
+      { "massPercent": 50, "densityGPerMl": 1.31, "gPerL": 655.0, "molPerL": 10.395 },
+      { "massPercent": 68, "densityGPerMl": 1.4048, "gPerL": 955.3, "molPerL": 15.16 }
+    ]
+  },
+  "dilutionParams": {
+    "maxCommercialMassPercent": 70,
+    "maxCommercialMolarity": 15.8,
+    "molarHeatOfDilutionKjPerMol": 33,
+    "additionOrder": "acid_to_water",
+    "additionOrderRule": {
+      "vi": "Luôn rót TỪ TỪ axit nitric vào nước sạch đã chuẩn bị sẵn, khuấy đều trong tủ hút khí độc; tuyệt đối không rót nước vào axit đặc.",
+      "en": "Always add nitric acid SLOWLY into pre-measured water with gentle stirring inside a fume hood; never pour water into concentrated acid.",
+      "zh": "务必在通风橱内将硝酸缓慢加入预先量好的水中并轻轻搅拌；严禁将水倒入浓酸中。"
+    },
+    "recommendedContainers": {
+      "vi": "Thủy tinh borosilicate (Pyrex), PTFE (Teflon), thép không gỉ 304L/316L chuyên dụng hoặc can HDPE cấp công nghiệp tương thích ngắn hạn",
+      "en": "Borosilicate glass, PTFE (Teflon), specialized 304L/316L stainless steel, or compatible industrial HDPE carboys per supplier SDS",
+      "zh": "硼硅玻璃、聚四氟乙烯（PTFE）、专用 304L/316L 不锈钢或符合供应商SDS的工业级 HDPE 桶"
+    },
+    "incompatibleContainers": {
+      "vi": "Thép cacbon, đồng, kẽm, hợp kim nhôm thông thường, cao su tự nhiên, nylon và nhựa ABS/PVC thông thường (bị oxy hóa phá hủy)",
+      "en": "Carbon steel, copper, zinc, ordinary aluminum alloys, natural rubber, nylon, and standard ABS/PVC (rapidly oxidized/degraded)",
+      "zh": "碳钢、铜、锌、普通铝合金、天然橡胶、尼龙及普通 ABS/PVC（易被强氧化腐蚀破坏）"
+    },
+    "requiresFumeHood": true,
+    "requiresIceBathThresholdDeltaT": 30,
+    "requiredPpeIds": ["goggles", "faceshield", "gloves_butyl", "labcoat", "apron", "fumehood"]
+  },
+  "industrialProduction": {
+    "processName": {
+      "vi": "Quy trình Ostwald (Oxy hóa amoniac công nghiệp)",
+      "en": "Ostwald Process (Industrial Ammonia Oxidation)",
+      "zh": "奥斯特瓦尔德法（工业氨氧化制硝酸工艺）"
+    },
+    "feedstocks": {
+      "vi": "Amoniac (NH₃), không khí/oxy (O₂) và nước khử khoáng (H₂O)",
+      "en": "Ammonia (NH₃), air/oxygen (O₂), and demineralized water (H₂O)",
+      "zh": "氨（NH₃）、空气/氧气（O₂）及除盐水（H₂O）"
+    },
+    "overallEquation": "NH₃ + 2O₂ → HNO₃ + H₂O",
+    "blockDiagramSteps": [
+      {
+        "stepTitle": {
+          "vi": "1. Oxy hóa xúc tác amoniac",
+          "en": "1. Catalytic Oxidation of Ammonia",
+          "zh": "1. 氨的催化氧化"
+        },
+        "description": {
+          "vi": "Chuyển hóa dòng khí amoniac và không khí thành khí nitơ monoxit (NO) và hơi nước.",
+          "en": "Converts ammonia and air feedstock streams into nitric oxide (NO) gas and steam.",
+          "zh": "将氨气和空气原料气转化为一氧化氮（NO）和水蒸气。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "2. Oxy hóa thứ cấp thành NO₂",
+          "en": "2. Secondary Oxidation to NO₂",
+          "zh": "2. 二次氧化生成 NO₂"
+        },
+        "description": {
+          "vi": "Làm nguội dòng khí và oxy hóa NO bằng oxy dư để tạo thành nitơ dioxit (NO₂).",
+          "en": "Cools the process gas stream and oxidizes NO with excess oxygen to form nitrogen dioxide (NO₂).",
+          "zh": "冷却工艺气流并用过量氧气将 NO 氧化生成二氧化氮（NO₂）。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "3. Hấp thụ bằng nước và tẩy khí NOₓ",
+          "en": "3. Water Absorption and Bleaching",
+          "zh": "3. 水吸收与漂白脱气"
+        },
+        "description": {
+          "vi": "Hấp thụ NO₂ vào nước trong tháp hấp thụ để tạo dung dịch axit nitric và thu hồi khí đuôi đạt chuẩn môi trường.",
+          "en": "Absorbs NO₂ into water in an absorption column to yield nitric acid solution while treating tail gas.",
+          "zh": "在吸收塔中用水吸收 NO₂ 制得硝酸溶液，并对尾气进行环保达标处理。"
+        }
+      }
+    ],
+    "economicSignificance": {
+      "vi": "Là hóa chất nền tảng trong chuỗi công nghiệp phân bón đạm (nitrat), xử lý thụ động hóa inox, tẩy rửa công nghiệp và sản xuất hóa chất cơ bản.",
+      "en": "Foundational industrial chemical for nitrogen fertilizers, stainless steel passivation, industrial cleaning, and basic chemical manufacturing.",
+      "zh": "氮肥工业、不锈钢钝化表面处理、工业清洗及基础化工制造的核心基础化学品。"
+    }
+  },
+  "applications": {
+    "byIndustry": [
+      {
+        "industry": {
+          "vi": "Xử lý bề mặt kim loại & xi mạ",
+          "en": "Metal Surface Treatment & Electroplating",
+          "zh": "金属表面处理与电镀"
+        },
+        "role": {
+          "vi": "Tẩy rỉ, đánh bóng hóa học và thụ động hóa thép không gỉ (tạo màng oxit bảo vệ Cr₂O₃)",
+          "en": "Pickling, chemical brightening, and passivation of stainless steel (forming protective Cr₂O₃ film)",
+          "zh": "不锈钢酸洗、化学抛光及钝化（形成致密 Cr₂O₃ 保护膜）"
+        }
+      },
+      {
+        "industry": {
+          "vi": "Sản xuất phân bón & hóa chất vô cơ",
+          "en": "Fertilizer & Inorganic Chemical Manufacturing",
+          "zh": "化肥及无机化学品生产"
+        },
+        "role": {
+          "vi": "Nguyên liệu điều chế muối nitrat nông nghiệp (canxi nitrat, kali nitrat) và hóa chất xử lý nước",
+          "en": "Feedstock for agricultural nitrate salts (calcium nitrate, potassium nitrate) and water-treatment chemicals",
+          "zh": "农业硝酸盐（硝酸钙、硝酸钾）及水处理化学品的原料"
+        }
+      }
+    ],
+    "vietnamAndDongNaiContext": {
+      "vi": "Tại các khu công nghiệp Đồng Nai (Biên Hòa 2, Amata, Nhơn Trạch, Long Thành), HNO₃ được dùng phổ biến trong dây chuyền thụ động hóa linh kiện inox, tẩy rửa màng RO/thiết bị thực phẩm (CIP) và phân tích phòng thí nghiệm QC.",
+      "en": "In Dong Nai industrial parks (Bien Hoa 2, Amata, Nhon Trach, Long Thanh), HNO₃ is widely used for stainless-steel component passivation, CIP cleaning of food/RO equipment, and QC laboratory digestion.",
+      "zh": "在同奈省各工业园区（边和二、Amata、仁泽、隆城），硝酸广泛用于不锈钢零部件钝化、食品/反渗透膜设备在线清洗（CIP）及质检实验室消解分析。"
+    }
+  },
+  "degradationAndStorage": {
+    "mechanism": {
+      "vi": "Phân hủy quang hóa và nhiệt học chậm tạo khí nitơ dioxit (NO₂) hòa tan trong dung dịch và khí oxy (O₂), làm tăng áp suất trong bình kín.",
+      "en": "Slow photochemical and thermal decomposition produces dissolved nitrogen dioxide (NO₂) and oxygen gas (O₂), causing pressure buildup in sealed containers.",
+      "zh": "在光照或受热下缓慢发生光解和热分解，生成溶解于酸中的二氧化氮（NO₂）和氧气（O₂），导致密闭容器内压升高。"
+    },
+    "visualSigns": {
+      "vi": "Dung dịch chuyển từ không màu sang vàng nhạt, vàng hổ phách hoặc nâu đỏ; xuất hiện khói nâu đỏ NO₂ khi mở nắp.",
+      "en": "Liquid turns from colorless to pale yellow, amber, or reddish-brown; brown NO₂ fumes appear upon opening.",
+      "zh": "液体由无色变为淡黄色、琥珀色或红棕色；开盖时可见红棕色 NO₂ 烟雾。"
+    },
+    "acceleratingFactors": {
+      "vi": "Ánh sáng mặt trời trực tiếp (tia UV), nhiệt độ kho cao, tạp chất kim loại hoặc chất hữu cơ rơi vào bình.",
+      "en": "Direct sunlight (UV radiation), elevated warehouse temperatures, and contamination by metals or organics.",
+      "zh": "阳光直射（紫外线）、仓库高温以及金属或有机物杂质混入。"
+    },
+    "storageInstructions": {
+      "vi": "Bảo quản trong chai thủy tinh tối màu hoặc can chuyên dụng có van xả áp, đặt nơi mát, tối, thông gió tốt, tách biệt hoàn toàn khỏi chất khử, bazơ, bột kim loại và dung môi hữu cơ.",
+      "en": "Store in amber glass or vented compatible containers in a cool, dark, well-ventilated area, strictly segregated from reducing agents, alkalis, metal powders, and organic solvents.",
+      "zh": "存于棕色玻璃瓶或带泄压阀的专用容器中，置于阴凉、避光、通风良好处，严禁与还原剂、碱类、金属粉末及有机溶剂混存。"
+    },
+    "shelfLife": {
+      "vi": "Cần kiểm tra theo SDS của nhà cung cấp (thường 12–24 tháng trong bao bì nguyên niêm phong tránh sáng)",
+      "en": "Verify per supplier SDS (typically 12–24 months in sealed, light-protected original packaging)",
+      "zh": "请以供应商SDS为准（避光原封包装下通常为 12–24 个月）"
+    }
+  },
+  "operationalRisks": [
+    {
+      "mistake": {
+        "vi": "Bảo quản axit nitric trong chai nhựa trong suốt dưới ánh nắng hoặc gần dung môi hữu cơ (axeton, etanol)",
+        "en": "Storing nitric acid in clear plastic bottles under sunlight or next to organic solvents (acetone, ethanol)",
+        "zh": "将硝酸存放在透明塑料瓶中置于阳光下，或与有机溶剂（丙酮、乙醇）邻近存放"
+      },
+      "consequence": {
+        "vi": "Phân hủy quang hóa sinh NO₂ gây phồng/vỡ can, hoặc phản ứng oxy hóa mãnh liệt gây cháy nổ nếu rò rỉ tiếp xúc dung môi hữu cơ.",
+        "en": "Photochemical decomposition generates NO₂ pressure risking container rupture, or violent oxidation/fire if leaked onto organic solvents.",
+        "zh": "光解产生 NO₂ 导致容器鼓胀破裂，若泄漏接触有机溶剂可能引发剧烈氧化放热或火灾。"
+      },
+      "correctWay": {
+        "vi": "Dùng bao bì chống tia UV có nắp thoát khí chuẩn, đặt trên khay chống tràn riêng cho axit oxy hóa, tách kho khỏi dung môi cháy.",
+        "en": "Use UV-shielded vented containers placed on dedicated oxidizing-acid secondary containment trays, isolated from flammable solvents.",
+        "zh": "使用带泄压盖的避光专用容器，置于氧化性酸专用防泄漏托盘上，并与易燃溶剂隔离储存。"
+      }
+    },
+    {
+      "mistake": {
+        "vi": "Rót nước vào axit nitric đậm đặc hoặc pha loãng ngoài tủ hút",
+        "en": "Pouring water into concentrated nitric acid or diluting outside a fume hood",
+        "zh": "向浓硝酸中倒水或在通风橱外稀释"
+      },
+      "consequence": {
+        "vi": "Tỏa nhiệt cục bộ gây bắn axit gây bỏng sâu (vàng da xanthoproteic) và phát tán hơi NOₓ gây phù phổi muộn.",
+        "en": "Localized heat causes acid splashing (deep xanthoproteic burns) and releases NOₓ vapors risking delayed pulmonary edema.",
+        "zh": "局部放热导致酸液飞溅造成深度灼伤（黄蛋白反应），并逸出 NOₓ 气体引发迟发性肺水肿风险。"
+      },
+      "correctWay": {
+        "vi": "Thực hiện trong tủ hút, rót từ từ axit vào nước lạnh và khuấy nhẹ.",
+        "en": "Perform inside a fume hood by slowly adding acid into cool water with gentle stirring.",
+        "zh": "在通风橱内操作，将酸缓慢倒入冷水中并轻轻搅拌。"
+      }
+    }
+  ],
+  "incompatibilitySummary": [
+    {
+      "targetGroup": {
+        "vi": "Dung môi hữu cơ, vật liệu dễ cháy & chất khử",
+        "en": "Organic solvents, combustibles & reducing agents",
+        "zh": "有机溶剂、可燃物及还原剂"
+      },
+      "hazardWarning": {
+        "vi": "Phản ứng oxy hóa tỏa nhiệt cực mạnh, có thể tự bốc cháy, nổ và giải phóng lượng lớn khí độc NOₓ.",
+        "en": "Violent exothermic oxidation reaction; may cause spontaneous ignition, explosion, and massive toxic NOₓ gas release.",
+        "zh": "发生剧烈氧化放热反应，可能引发自燃、爆炸并释放大量有毒氮氧化物气体。"
+      }
+    },
+    {
+      "targetGroup": {
+        "vi": "Bazơ mạnh, muối xyanua, muối sunfua & kim loại hoạt động",
+        "en": "Strong alkalis, cyanides, sulfides & reactive metals",
+        "zh": "强碱、氰化物、硫化物及活泼金属"
+      },
+      "hazardWarning": {
+        "vi": "Gây trung hòa tỏa nhiệt bắn tung tóe hoặc sinh khí cực độc (HCN, H₂S, NOₓ) và khí hydro dễ cháy.",
+        "en": "Causes violent exothermic neutralization splashing or evolves lethal toxic gases (HCN, H₂S, NOₓ) and flammable hydrogen.",
+        "zh": "引发剧烈中和放热飞溅，或产生剧毒气体（HCN、H₂S、NOₓ）及易燃氢气。"
+      }
+    }
+  ],
+  "safety": {
+    "mandatoryPpe": {
+      "vi": "Kính chống hóa chất kết hợp tấm che mặt, găng tay cao su butyl hoặc Viton, áo choàng/tạp dề chống axit oxy hóa, sử dụng trong tủ hút.",
+      "en": "Chemical splash goggles plus full face shield, butyl rubber or Viton gloves, acid-resistant coat/apron, used inside a fume hood.",
+      "zh": "防化学飞溅护目镜加面罩、丁基橡胶或氟橡胶手套、耐酸工作服/围裙，并在通风橱内操作。"
+    },
+    "ventilationAndEmergencyEquipment": {
+      "vi": "Tủ hút khí độc có tháp hấp thụ kiềm/nước nếu phát sinh NOₓ, vòi rửa mắt và tắm khẩn cấp trong phạm vi 10 giây di chuyển.",
+      "en": "Chemical fume hood with scrubber system as required, plus emergency eyewash and safety shower within 10 seconds reach.",
+      "zh": "化学通风橱（必要时配备尾气洗涤装置），10秒步行范围内配备紧急洗眼器和安全淋浴器。"
+    },
+    "firstAid": {
+      "eye": {
+        "vi": "Rửa ngay bằng nước sạch liên tục tối thiểu 15–30 phút, giữ mở mí mắt, chuyển cấp cứu nhãn khoa khẩn cấp.",
+        "en": "Irrigate immediately with copious water for at least 15–30 minutes holding eyelids open; seek urgent ophthalmological care.",
+        "zh": "立即撑开眼睑用大量清水连续冲洗至少 15–30 分钟，并紧急就医。"
+      },
+      "skin": {
+        "vi": "Cởi bỏ quần áo nhiễm bẩn dưới vòi tắm khẩn cấp, rửa da liên tục 15–20 phút bằng nước sạch, không tự ý bôi kiềm để trung hòa.",
+        "en": "Remove contaminated clothing under safety shower, flush skin continuously with water for 15–20 minutes; do not neutralize with alkalis.",
+        "zh": "在紧急淋浴下脱去污染衣物，用清水持续冲洗皮肤 15–20 分钟；切勿用碱液中和。"
+      },
+      "inhalation": {
+        "vi": "Đưa nạn nhân ra nơi thoáng khí, giữ yên tĩnh tuyệt đối và theo dõi y tế ít nhất 24–48 giờ vì khí NOₓ có thể gây phù phổi muộn.",
+        "en": "Move to fresh air, keep completely at rest, and monitor medically for 24–48 hours due to delayed pulmonary edema risk from NOₓ.",
+        "zh": "转移至空气新鲜处保持绝对静卧，因 NOₓ 可能导致迟发性肺水肿，需医学观察 24–48 小时。"
+      },
+      "ingestion": {
+        "vi": "Không gây nôn; súc miệng bằng nước và cho uống từng ngụm nhỏ nước nếu nạn nhân còn tỉnh táo, chuyển cấp cứu ngay.",
+        "en": "Do NOT induce vomiting; rinse mouth and give small sips of water if fully conscious, seek immediate emergency medical care.",
+        "zh": "切勿催吐；若清醒则用水漱口并少量饮水，立即送医急救。"
+      }
+    },
+    "spillResponse": {
+      "vi": "Cô lập khu vực, thông gió tối đa; không dùng mùn cưa, giẻ lau cotton hay chất thấm hữu cơ (nguy cơ cháy!). Dùng chất thấm trơ khoáng (vermiculite, cát khô) hoặc trung hòa có kiểm soát bằng natri cacbonat/bicacbonat từ rìa vào tâm.",
+      "en": "Isolate and ventilate; NEVER use sawdust, cotton rags, or organic absorbents (ignition risk!). Absorb with inert mineral material (vermiculite, dry sand) or carefully neutralize with soda ash/bicarbonate from perimeter inward.",
+      "zh": "隔离并加强通风；严禁使用木屑、棉布或有机吸附材料（有起火风险！）。使用惰性矿物吸附剂（蛭石、干砂）或用纯碱/碳酸氢钠从外围向中心谨慎中和。"
+    },
+    "wasteAndQcvn": {
+      "vi": "Dung dịch axit dư hoặc nước rửa phải được trung hòa pH về 5,5–9,0 và kiểm soát nitrat/nitơ theo QCVN 40:2021/BTNMT trước khi xả thải; chất thải nhiễm axit quản lý theo quy định CTNH.",
+      "en": "Spent acid and rinse water must be neutralized (pH 5.5–9.0) and treated for nitrogen/nitrate compliance under QCVN 40:2021/BTNMT; solid acid waste managed as hazardous waste.",
+      "zh": "废酸及清洗废水须中和至 pH 5.5–9.0 并按 QCVN 40:2021/BTNMT 控制氮指标后排放；含酸固废按危险废物管理。"
+    },
+    "fireProtection": {
+      "vi": "HNO₃ không tự cháy nhưng làm đám cháy bùng phát mạnh hơn và sinh khí NOₓ cực độc; dùng lượng lớn nước phun sương để làm mát bình chứa từ khoảng cách an toàn.",
+      "en": "Non-combustible itself but intensifies fires and evolves toxic NOₓ; use copious water spray from a safe distance to cool exposed containers.",
+      "zh": "本身不可燃但会助长火势并释放剧毒 NOₓ；在安全距离用大量雾状水冷却受热容器。"
+    },
+    "occupationalExposureLimits": {
+      "twa": {
+        "vi": "5 mg/m³ (QCVN 03:2019/BYT: TWA 5 mg/m³, tương đương ~2 ppm)",
+        "en": "5 mg/m³ (2 ppm ACGIH TLV-TWA / QCVN 03:2019/BYT)",
+        "zh": "5 mg/m³（约 2 ppm，参考 QCVN 03:2019/BYT 及 ACGIH TLV-TWA）"
+      },
+      "stel": {
+        "vi": "10 mg/m³ (QCVN 03:2019/BYT: STEL 10 mg/m³, tương đương ~4 ppm)",
+        "en": "10 mg/m³ (4 ppm ACGIH TLV-STEL / QCVN 03:2019/BYT)",
+        "zh": "10 mg/m³（约 4 ppm，参考 QCVN 03:2019/BYT 及 ACGIH TLV-STEL）"
+      },
+      "referenceStandard": "QCVN 03:2019/BYT & ACGIH TLV"
+    }
+  },
+  "vietnamLegal": {
+    "classification": {
+      "vi": "Hóa chất sản xuất, kinh doanh có điều kiện; axit nitric đậm đặc thuộc nhóm hóa chất nguy hiểm ăn mòn/oxy hóa mạnh cần lập kế hoạch/biện pháp phòng ngừa ứng phó sự cố hóa chất theo quy mô tồn trữ.",
+      "en": "Conditional industrial chemical in Vietnam; concentrated nitric acid is classified as a severe corrosive/oxidizing hazardous chemical requiring chemical incident prevention plans/measures based on storage threshold.",
+      "zh": "越南附条件生产经营化学品；浓硝酸属强腐蚀/强氧化性危险化学品，需按储存量制定化学品事故预防与应急预案。"
+    },
+    "legalBasis": [
+      "Luật Hóa chất số 69/2025/QH15",
+      "Nghị định 24/2026/NĐ-CP",
+      "Nghị định 25/2026/NĐ-CP",
+      "Nghị định 26/2026/NĐ-CP",
+      "QCVN 03:2019/BYT"
+    ],
+    "importDeclaration": {
+      "vi": "Phải khai báo hóa chất nhập khẩu qua Cổng thông tin một cửa quốc gia trước khi thông quan (đối chiếu mã HS 2808.00.00 và danh mục chi tiết theo Nghị định 24/2026/NĐ-CP & 26/2026/NĐ-CP).",
+      "en": "Import declaration via Vietnam National Single Window is required prior to customs clearance (verify HS 2808.00.00 and detailed schedules under Decrees 24/2026/ND-CP & 26/2026/ND-CP).",
+      "zh": "清关前须通过越南国家单一窗口申报进口化学品（核对 HS 2808.00.00 及第 24/2026/NĐ-CP、26/2026/NĐ-CP 号议定附表）。"
+    },
+    "licensingAndControl": {
+      "vi": "Doanh nghiệp sản xuất/kinh doanh phải có Giấy chứng nhận đủ điều kiện và phiếu kiểm soát mua bán hóa chất độc/nguy hiểm theo quy định hiện hành (lưu ý kiểm tra ngưỡng hàm lượng HNO₃ thuộc diện kiểm soát đặc biệt nếu dùng nồng độ cao >70%).",
+      "en": "Manufacturers/traders require eligibility certificates and chemical control records; verify special-control concentration thresholds for high-strength (>70%) grades.",
+      "zh": "生产经营企业须取得相应资质证书并建立危化品购销台账（若涉及 >70% 高浓度级别须核对特别管控阈值）。"
+    },
+    "mixtureThreshold": {
+      "vi": "Đối chiếu ngưỡng phân loại hỗn hợp theo GHS và phụ lục Nghị định 24/2026/NĐ-CP (hỗn hợp chứa HNO₃ ≥ 20% phân loại ăn mòn da mức 1A, 5–20% mức 1B).",
+      "en": "Refer to GHS mixture cut-offs and Decree 24/2026/ND-CP annexes (≥20% HNO₃ classified Skin Corr. 1A; 5–20% Skin Corr. 1B).",
+      "zh": "参照 GHS 混合物分类阈值及第 24/2026/NĐ-CP 号议定附表（HNO₃ ≥ 20% 划为皮肤腐蚀 1A 类，5–20% 为 1B 类）。"
+    },
+    "legalVerifiedAt": "2026-12-26"
+  },
+  "updatedAt": "2026-12-26",
+  "nguon": [
+    {
+      "name": "PubChem Compound Summary for CID 944 (Nitric Acid)",
+      "refId": "CID 944",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/944"
+    },
+    {
+      "name": "IFA GESTIS Substance Database (Nitric acid, CAS 7697-37-2)",
+      "refId": "GESTIS 001050",
+      "url": "https://gestis-database.dguv.de/data?name=001050"
+    },
+    {
+      "name": "ILO / WHO ICSC 0183 - Nitric Acid",
+      "refId": "ICSC 0183",
+      "url": "https://www.ilo.org/dyn/icsc/showcard.display?p_card_id=0183"
+    }
+  ]
+}

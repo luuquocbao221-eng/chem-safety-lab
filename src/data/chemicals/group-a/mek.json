@@ -1,0 +1,569 @@
+{
+  "id": "mek",
+  "group": "A",
+  "dataCompleteness": "scaffold",
+  "category": "organic_solvent",
+  "aqueousDilutionSupported": true,
+  "aqueousDilutionNote": {
+    "vi": "MEK chỉ tan một phần trong nước (~27,5 g/100 mL, tương đương ~21,6% kl/kl ở 20°C). Pha loãng thành dung dịch nước đồng nhất chỉ hợp lệ đến giới hạn hòa tan (~20% kl/kl); vượt ngưỡng này hỗn hợp sẽ tách thành hai lớp.",
+    "en": "MEK is only partially soluble in water (~27.5 g/100 mL, ~21.6% w/w at 20°C). Homogeneous aqueous dilution is only valid up to the solubility limit (~20% w/w); above this threshold, phase separation occurs.",
+    "zh": "丁酮在水中仅部分溶解（20°C时约为27.5 g/100 mL，约合21.6%质量分数）。均相水溶液稀释仅在溶解度上限（约20% w/w）内有效，超过该浓度会发生分层。"
+  },
+  "identity": {
+    "name": {
+      "vi": "Methyl ethyl ketone (MEK / 2-Butanone)",
+      "en": "Methyl Ethyl Ketone (MEK / 2-Butanone)",
+      "zh": "2-丁酮 (甲乙酮)"
+    },
+    "chineseGb": {
+      "hanzi": "2-丁酮 (甲乙酮)",
+      "pinyin": "2-dīngtóng (jiǎyǐtóng)",
+      "gbStandardRef": "GB/T 7815-2021; GB 12268-2012"
+    },
+    "iupacName": "butan-2-one",
+    "tradeNames": {
+      "vi": ["MEK", "2-Butanone", "Methyl ethyl ketone", "Dung môi MEK"],
+      "en": ["MEK", "2-Butanone", "Ethyl methyl ketone"],
+      "zh": ["甲乙酮", "丁酮", "2-丁酮"]
+    },
+    "formula": "C4H8O",
+    "formulaDisplay": "CH₃COCH₂CH₃ (C₄H₈O)",
+    "smiles": "CCC(=O)C",
+    "pubchemCid": 6569,
+    "cas": "78-93-3",
+    "hsCode": "2914.12.00",
+    "unNumber": "UN 1193",
+    "ghs": {
+      "signalWord": "danger",
+      "pictograms": ["GHS02", "GHS07"],
+      "hStatements": [
+        {
+          "code": "H225",
+          "text": {
+            "vi": "Chất lỏng và hơi rất dễ cháy.",
+            "en": "Highly flammable liquid and vapour.",
+            "zh": "高度易燃液体和蒸气。"
+          }
+        },
+        {
+          "code": "H319",
+          "text": {
+            "vi": "Gây kích ứng mắt nghiêm trọng.",
+            "en": "Causes serious eye irritation.",
+            "zh": "造成严重眼刺激。"
+          }
+        },
+        {
+          "code": "H336",
+          "text": {
+            "vi": "Có thể gây buồn ngủ hoặc chóng mặt.",
+            "en": "May cause drowsiness or dizziness.",
+            "zh": "可能引起昏昏欲睡或眩晕。"
+          }
+        }
+      ],
+      "pStatements": [
+        {
+          "code": "P210",
+          "text": {
+            "vi": "Tránh xa nguồn nhiệt, bề mặt nóng, tia lửa, ngọn lửa trần và các nguồn gây cháy khác. Không hút thuốc.",
+            "en": "Keep away from heat, hot surfaces, sparks, open flames and other ignition sources. No smoking.",
+            "zh": "远离热源、热表面、火花、明火及其他点火源。禁止吸烟。"
+          }
+        },
+        {
+          "code": "P233",
+          "text": {
+            "vi": "Đóng kín thùng chứa.",
+            "en": "Keep container tightly closed.",
+            "zh": "保持容器密闭。"
+          }
+        },
+        {
+          "code": "P261",
+          "text": {
+            "vi": "Tránh hít phải hơi/sương.",
+            "en": "Avoid breathing vapours/spray.",
+            "zh": "避免吸入蒸气/喷雾。"
+          }
+        },
+        {
+          "code": "P280",
+          "text": {
+            "vi": "Đeo găng tay bảo hộ, kính bảo vệ mắt/mặt.",
+            "en": "Wear protective gloves/eye protection/face protection.",
+            "zh": "戴防护手套/防护眼镜/防护面罩。"
+          }
+        },
+        {
+          "code": "P305+P351+P338",
+          "text": {
+            "vi": "NẾU VÀO MẮT: Rửa cẩn thận bằng nước trong vài phút. Tháo kính áp tròng nếu có và tiếp tục rửa.",
+            "en": "IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses, if present and easy to do. Continue rinsing.",
+            "zh": "如进入眼睛：用水小心冲洗几分钟。如戴隐形眼镜且可方便地取出，取出隐形眼镜。继续冲洗。"
+          }
+        }
+      ]
+    }
+  },
+  "structure": {
+    "svg2dPath": "structures/2d/mek.svg",
+    "sdf3dPath": "structures/3d/mek.sdf",
+    "bondType": {
+      "vi": "Liên kết cộng hóa trị phân cực tại nhóm cacbonyl (C=O) kết hợp mạch ankyl không phân cực",
+      "en": "Polar covalent carbonyl bond (C=O) combined with nonpolar alkyl chains",
+      "zh": "极性共价羰基（C=O）与非极性烷基链结合"
+    },
+    "molecularGeometry": {
+      "vi": "Phẳng tam giác quanh nguyên tử cacbon cacbonyl C2 (~120°), tứ diện quanh C1, C3, C4 (~109,5°)",
+      "en": "Trigonal planar around carbonyl C2 (~120°), tetrahedral around C1, C3, and C4 (~109.5°)",
+      "zh": "羰基碳C2呈平面三角形（约120°），C1、C3、C4呈四面体构型（约109.5°）"
+    },
+    "polarity": {
+      "vi": "Dung môi phân cực trung bình phi proton (momen lưỡng cực ~2,76 D)",
+      "en": "Moderately polar aprotic solvent (dipole moment ~2.76 D)",
+      "zh": "中等极性非质子溶剂（偶极矩约2.76 D）"
+    }
+  },
+  "properties": {
+    "molarMass": 72.11,
+    "appearance": {
+      "vi": "Chất lỏng không màu, dễ bay hơi, có mùi đặc trưng hơi ngọt giống axeton",
+      "en": "Colorless volatile liquid with a sharp, sweet, acetone-like odor",
+      "zh": "无色易挥发液体，具有类似丙酮的刺激性芳香味"
+    },
+    "density": {
+      "vi": "0,805 g/mL ở 20°C",
+      "en": "0.805 g/mL at 20°C",
+      "zh": "0.805 g/mL (20°C)"
+    },
+    "meltingPoint": {
+      "vi": "-86,6 °C",
+      "en": "-86.6 °C",
+      "zh": "-86.6 °C"
+    },
+    "boilingPoint": {
+      "vi": "79,6 °C",
+      "en": "79.6 °C",
+      "zh": "79.6 °C"
+    },
+    "solubilityInWater": {
+      "vi": "Tan một phần trong nước (~27,5 g/100 mL ở 20°C, ~21,6% kl/kl); trộn lẫn hoàn toàn với hầu hết dung môi hữu cơ",
+      "en": "Partially soluble in water (~27.5 g/100 mL at 20°C, ~21.6% w/w); miscible with most organic solvents",
+      "zh": "部分溶于水（20°C时约27.5 g/100 mL，约21.6% w/w）；可与多数有机溶剂混溶"
+    },
+    "ph": {
+      "vi": "Trung tính (~7,0 trong dung dịch nước loãng; không phân ly ion)",
+      "en": "Neutral (~7.0 in dilute aqueous solution; non-ionizing)",
+      "zh": "中性（稀水溶液中约7.0，不电离）"
+    },
+    "vaporPressure": {
+      "vi": "10,5 kPa (78 mmHg) ở 20°C",
+      "en": "10.5 kPa (78 mmHg) at 20°C",
+      "zh": "10.5 kPa (78 mmHg, 20°C)"
+    },
+    "flashPoint": {
+      "vi": "-9 °C (cốc kín)",
+      "en": "-9 °C (closed cup)",
+      "zh": "-9 °C（闭杯）"
+    },
+    "explosiveLimits": {
+      "vi": "1,4% – 11,4% (theo thể tích trong không khí)",
+      "en": "1.4% – 11.4% (v/v in air)",
+      "zh": "1.4% – 11.4%（空气中体积分数）"
+    }
+  },
+  "commercialGrades": {
+    "commonConcentrations": [
+      {
+        "label": {
+          "vi": "MEK công nghiệp nguyên chất 99,5%",
+          "en": "Commercial Pure MEK 99.5%",
+          "zh": "工业级纯丁酮 99.5%"
+        },
+        "massPercent": 99.5,
+        "molarityApprox": 11.11,
+        "densityAt20C": 0.805
+      },
+      {
+        "label": {
+          "vi": "Dung dịch nước 20% (gần ngưỡng bão hòa 20°C)",
+          "en": "20% w/w Aqueous Solution (near 20°C solubility limit)",
+          "zh": "20% 水溶液（接近20°C溶解度上限）"
+        },
+        "massPercent": 20,
+        "molarityApprox": 2.69,
+        "densityAt20C": 0.969
+      }
+    ],
+    "purityGrades": [
+      {
+        "grade": "Technical / Industrial ≥99.5%",
+        "description": {
+          "vi": "Dùng làm dung môi sơn phủ, mực in, keo dán công nghiệp (GB/T 7815).",
+          "en": "Standard solvent grade for coatings, printing inks, and industrial adhesives (GB/T 7815).",
+          "zh": "工业级，用于涂料、油墨及工业胶粘剂溶剂（GB/T 7815）。"
+        }
+      },
+      {
+        "grade": "Analytical Reagent (AR) ≥99.8%",
+        "description": {
+          "vi": "Độ tinh khiết cao cho phân tích sắc ký và phòng thí nghiệm kiểm nghiệm.",
+          "en": "High-purity reagent grade for analytical testing and laboratory use.",
+          "zh": "分析纯试剂级，用于实验室分析及检测。"
+        }
+      }
+    ],
+    "standards": ["GB/T 7815", "GB 12268", "ASTM D740"],
+    "conversionTable": [
+      { "massPercent": 5, "densityGPerMl": 0.99, "gPerL": 49.5, "molPerL": 0.69 },
+      { "massPercent": 10, "densityGPerMl": 0.983, "gPerL": 98.3, "molPerL": 1.36 },
+      { "massPercent": 15, "densityGPerMl": 0.976, "gPerL": 146.4, "molPerL": 2.03 },
+      { "massPercent": 20, "densityGPerMl": 0.969, "gPerL": 193.8, "molPerL": 2.69 },
+      { "massPercent": 99.5, "densityGPerMl": 0.805, "gPerL": 800.98, "molPerL": 11.11 }
+    ]
+  },
+  "dilutionParams": {
+    "maxCommercialMassPercent": 99.5,
+    "maxCommercialMolarity": 11.11,
+    "molarHeatOfDilutionKjPerMol": 11.0,
+    "additionOrder": "solute_to_water",
+    "additionOrderRule": {
+      "vi": "Chỉ pha loãng với nước đến tối đa ~20% kl/kl (giới hạn hòa tan ở 20°C); rót từ từ MEK vào nước trong tủ hút, tránh nguồn lửa và tĩnh điện.",
+      "en": "Dilute in water only up to ~20% w/w (20°C solubility limit); add MEK slowly to water inside a fume hood away from ignition sources and static.",
+      "zh": "水相稀释仅限约20% w/w（20°C溶解度上限）以内；在通风橱内将丁酮缓慢加入水中，远离火源及静电。"
+    },
+    "recommendedContainers": {
+      "vi": "Thủy tinh borosilicat, thép cacbon hoặc thép không gỉ có nối đất chống tĩnh điện.",
+      "en": "Borosilicate glass, carbon steel, or grounded stainless steel containers.",
+      "zh": "硼硅酸盐玻璃、碳钢或带静电接地的304/316不锈钢容器。"
+    },
+    "incompatibleContainers": {
+      "vi": "Nhựa PVC, polystyrene (PS), ABS và nhiều loại cao su/nhựa dễ bị MEK hòa tan hoặc trương nở.",
+      "en": "PVC, polystyrene (PS), ABS, and susceptible plastics/elastomers that dissolve or swell in MEK.",
+      "zh": "PVC、聚苯乙烯（PS）、ABS等易被丁酮溶解或溶胀的塑料及橡胶容器。"
+    },
+    "requiresFumeHood": true,
+    "requiresIceBathThresholdDeltaT": 15,
+    "requiredPpeIds": ["goggles", "gloves_butyl", "labcoat", "respirator", "fumehood"]
+  },
+  "industrialProduction": {
+    "processName": {
+      "vi": "Khử hydro xúc tác từ sec-butanol (2-butanol)",
+      "en": "Catalytic Dehydrogenation of sec-Butanol",
+      "zh": "仲丁醇催化脱氢工艺"
+    },
+    "feedstocks": {
+      "vi": "sec-Butanol (sản xuất từ n-buten và nước)",
+      "en": "sec-Butanol (derived from n-butenes and water)",
+      "zh": "仲丁醇（由正丁烯水合制得）"
+    },
+    "overallEquation": "CH₃CH(OH)CH₂CH₃ → CH₃COCH₂CH₃ + H₂",
+    "blockDiagramSteps": [
+      {
+        "stepTitle": {
+          "vi": "1. Chuẩn bị nguyên liệu sec-butanol",
+          "en": "1. sec-Butanol Feed Preparation",
+          "zh": "1. 仲丁醇原料预备"
+        },
+        "description": {
+          "vi": "Hydrat hóa n-buten từ phân đoạn C4 hóa dầu để tạo nguyên liệu sec-butanol thô.",
+          "en": "Hydration of C4 petrochemical n-butenes to supply crude sec-butanol feedstock.",
+          "zh": "石化C4馏分中正丁烯水合生成粗仲丁醇原料。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "2. Khử hydro xúc tác pha khí",
+          "en": "2. Vapor-Phase Catalytic Dehydrogenation",
+          "zh": "2. 气相催化脱氢"
+        },
+        "description": {
+          "vi": "Chuyển hóa sec-butanol thành MEK và khí hydro trong thiết bị phản ứng công nghiệp.",
+          "en": "Conversion of sec-butanol into MEK and hydrogen gas in an industrial reactor.",
+          "zh": "在工业反应器中将仲丁醇脱氢转化为甲乙酮和氢气。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "3. Ngưng tụ & tách pha khí-lỏng",
+          "en": "3. Condensation & Gas-Liquid Separation",
+          "zh": "3. 冷凝与气液分离"
+        },
+        "description": {
+          "vi": "Thu hồi khí hydro đồng sản phẩm và ngưng tụ dòng MEK thô.",
+          "en": "Recovery of by-product hydrogen gas and condensation of crude MEK liquid.",
+          "zh": "回收副产氢气并冷凝收集粗丁酮液体。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "4. Chưng cất phân đoạn tinh chế",
+          "en": "4. Fractional Distillation & Purification",
+          "zh": "4. 精馏提纯"
+        },
+        "description": {
+          "vi": "Tách nước và sec-butanol chưa phản ứng để thu MEK thương phẩm đạt chuẩn ≥99,5%.",
+          "en": "Removal of water and unreacted sec-butanol to yield ≥99.5% commercial MEK.",
+          "zh": "脱除水分和未反应仲丁醇，得到纯度≥99.5%的商品丁酮。"
+        }
+      }
+    ],
+    "economicSignificance": {
+      "vi": "Dung môi bay hơi nhanh quan trọng cho ngành sơn phủ, mực in ống đồng, keo dán giày da và sản xuất màng nhựa.",
+      "en": "Key fast-evaporating industrial solvent for protective coatings, gravure printing inks, footwear adhesives, and polymer films.",
+      "zh": "涂料、凹版油墨、制鞋胶粘剂及高分子薄膜行业的核心快干溶剂。"
+    }
+  },
+  "applications": {
+    "byIndustry": [
+      {
+        "industry": {
+          "vi": "Keo dán giày da, túi xách & đồ gỗ",
+          "en": "Footwear, Leather & Wood Adhesives",
+          "zh": "制鞋、皮革及木工胶粘剂"
+        },
+        "role": {
+          "vi": "Dung môi hòa tan nhựa PU/cao su cloropren và làm sạch bề mặt trước khi dán.",
+          "en": "Solvent for polyurethane/chloroprene adhesives and pre-bonding surface degreasing.",
+          "zh": "聚氨酯/氯丁橡胶胶粘剂溶剂及粘接前表面脱脂清洗。"
+        }
+      },
+      {
+        "industry": {
+          "vi": "Sơn công nghiệp & mực in bao bì",
+          "en": "Industrial Coatings & Packaging Printing Inks",
+          "zh": "工业涂料与包装印刷油墨"
+        },
+        "role": {
+          "vi": "Điều chỉnh độ nhớt và tốc độ khô cho sơn nhựa vinyl, acrylic và mực in flexo/ống đồng.",
+          "en": "Viscosity and drying-rate regulator for vinyl/acrylic coatings and flexo/gravure inks.",
+          "zh": "调节乙烯基、丙烯酸涂料及柔版/凹版油墨的黏度和干燥速率。"
+        }
+      }
+    ],
+    "vietnamAndDongNaiContext": {
+      "vi": "Được sử dụng rất phổ biến tại các khu công nghiệp tỉnh Đồng Nai (Biên Hòa, Amata, Long Thành, Nhơn Trạch) trong các nhà máy sản xuất giày da xuất khẩu, keo dán PU, bao bì nhựa và sơn gỗ.",
+      "en": "Widely used across Dong Nai industrial zones (Bien Hoa, Amata, Long Thanh, Nhon Trach) in export footwear manufacturing, PU adhesives, flexible packaging printing, and wood coatings.",
+      "zh": "广泛用于同奈省各工业区（边和、Amata、隆城、仁泽）的出口鞋业、聚氨酯胶粘剂、软包装印刷及木器涂料工厂。"
+    }
+  },
+  "degradationAndStorage": {
+    "mechanism": {
+      "vi": "Không tự phân hủy nhanh nhưng dễ bay hơi mạnh và có thể tạo peoxit hữu cơ rất chậm khi tiếp xúc kéo dài với không khí và ánh sáng; đồng thời dễ hút ẩm nhẹ.",
+      "en": "Chemically stable under normal storage, though highly volatile; prolonged exposure to air and light may slowly generate trace peroxides and cause moisture uptake.",
+      "zh": "常规储存下较稳定，但极易挥发；长期暴露于空气和光照下可能缓慢产生微量过氧化物并吸收微量水分。"
+    },
+    "visualSigns": {
+      "vi": "Đục nhẹ nếu nhiễm nước vượt ngưỡng bão hòa, hoặc ngả vàng nếu nhiễm tạp chất/lão hóa trong thùng kim loại bị ăn mòn.",
+      "en": "Cloudiness or phase separation if contaminated with excess water; yellowing if contaminated in corroded drums.",
+      "zh": "混入过量水分时出现浑浊或分层；容器锈蚀或受污染时可能发黄。"
+    },
+    "acceleratingFactors": {
+      "vi": "Nhiệt độ cao, ánh nắng trực tiếp, nắp thùng hở làm bay hơi nhanh và tích tụ hơi dễ cháy.",
+      "en": "Elevated temperature, direct sunlight, and unsealed containers causing rapid evaporation and flammable vapor buildup.",
+      "zh": "高温、阳光直射及容器未密封导致快速挥发和易燃蒸气积聚。"
+    },
+    "storageInstructions": {
+      "vi": "Bảo quản nơi thoáng mát (<25°C), kho chống cháy nổ, nối đất tĩnh điện khi chiết rót, đậy kín nắp và cách ly hoàn toàn nguồn nhiệt và chất oxy hóa mạnh.",
+      "en": "Store in cool, explosion-proof ventilated flammable-liquid storage (<25°C), ground containers during transfer, keep tightly closed away from heat and strong oxidizers.",
+      "zh": "储存于阴凉（<25°C）、防爆通风的易燃液体库房，分装时做好静电接地，密封避光并远离热源及强氧化剂。"
+    },
+    "shelfLife": {
+      "vi": "24 tháng trong phuy kín nguyên đai nguyên kiện (kiểm tra hàm lượng ẩm theo SDS nhà cung cấp).",
+      "en": "24 months in original sealed drums (verify moisture specification per supplier SDS).",
+      "zh": "原装密封桶保质期24个月（请以供应商SDS及质检指标为准）。"
+    }
+  },
+  "operationalRisks": [
+    {
+      "mistake": {
+        "vi": "Pha MEK với nước ở tỷ lệ >25% và cho rằng sẽ tạo dung dịch đồng nhất.",
+        "en": "Mixing MEK with water above ~25% assuming a homogeneous single-phase solution.",
+        "zh": "将丁酮与水按高于25%的比例混合并误以为可形成均相溶液。"
+      },
+      "consequence": {
+        "vi": "Tách hai pha lỏng không đồng nhất, sai lệch nồng độ khi lấy mẫu và làm nổi lớp dung môi dễ cháy lên trên mặt nước.",
+        "en": "Liquid-liquid phase separation occurs, invalidating target concentration and floating a flammable organic layer on top.",
+        "zh": "发生液-液分层，导致取样浓度失准并在水面上浮起易燃有机层。"
+      },
+      "correctWay": {
+        "vi": "Chỉ pha dung dịch nước ở nồng độ ≤20% kl/kl tại 20°C hoặc sử dụng dung môi đồng tan thích hợp theo quy trình.",
+        "en": "Limit aqueous dilutions to ≤20% w/w at 20°C or select an appropriate organic co-solvent per SOP.",
+        "zh": "20°C下水溶液配制浓度控制在≤20% w/w，或按工艺要求选用合适的有机共溶剂。"
+      }
+    },
+    {
+      "mistake": {
+        "vi": "Đeo găng tay nitrile mỏng thông thường khi vệ sinh hoặc chiết rót MEK.",
+        "en": "Wearing standard thin nitrile disposable gloves while handling or wiping with MEK.",
+        "zh": "在清洗或分装丁酮时佩戴普通薄丁腈一次性手套。"
+      },
+      "consequence": {
+        "vi": "MEK thấm xuyên và làm rách găng nitrile rất nhanh (chỉ vài phút), gây khô nứt da và hấp thu dung môi.",
+        "en": "MEK rapidly permeates and degrades nitrile within minutes, leading to defatting dermatitis and solvent exposure.",
+        "zh": "丁酮会在数分钟内快速渗透并溶胀破坏丁腈手套，导致皮肤脱脂皲裂和溶剂吸收。"
+      },
+      "correctWay": {
+        "vi": "Sử dụng găng tay cao su butyl (butyl rubber) hoặc găng chuyên dụng kháng xeton theo SDS nhà cung cấp.",
+        "en": "Use butyl rubber gloves or ketone-rated chemical-resistant gloves per supplier SDS.",
+        "zh": "佩戴丁基橡胶（Butyl）手套或供应商SDS指定的耐酮类化学品防护手套。"
+      }
+    },
+    {
+      "mistake": {
+        "vi": "Chiết rót MEK từ phuy kim loại sang can nhựa không nối đất tĩnh điện.",
+        "en": "Pouring MEK from metal drums into plastic cans without static grounding/bonding.",
+        "zh": "未进行静电接地和跨接即从铁桶向塑料桶分装丁酮。"
+      },
+      "consequence": {
+        "vi": "Tích tụ tĩnh điện có thể phóng tia lửa đốt cháy hơi MEK (điểm chớp cháy -9°C).",
+        "en": "Static discharge can ignite MEK vapors (flash point -9°C), causing flash fire or explosion.",
+        "zh": "静电积聚放电可能引燃丁酮蒸气（闪点-9°C），引发闪燃或爆炸。"
+      },
+      "correctWay": {
+        "vi": "Nối đất và liên kết đẳng thế (bonding/grounding) phuy chứa và dùng can tiếp nhận dẫn điện an toàn chống cháy nổ.",
+        "en": "Bond and ground dispensing drums and use conductive, explosion-safe receiving vessels.",
+        "zh": "对分装桶进行静电接地和等电位跨接，并使用防爆型导电接收容器。"
+      }
+    }
+  ],
+  "incompatibilitySummary": [
+    {
+      "targetGroup": {
+        "vi": "Chất oxy hóa mạnh (HNO₃ đặc, H₂O₂ đậm đặc, KMnO₄, CrO₃)",
+        "en": "Strong oxidizers (concentrated HNO₃, concentrated H₂O₂, KMnO₄, CrO₃)",
+        "zh": "强氧化剂（浓硝酸、高浓度双氧水、高锰酸钾、三氧化铬）"
+      },
+      "hazardWarning": {
+        "vi": "Nguy cơ phản ứng tỏa nhiệt dữ dội, bốc cháy hoặc nổ khi tiếp xúc.",
+        "en": "Risk of violent exothermic reaction, ignition, or explosion upon contact.",
+        "zh": "接触可能引发剧烈放热反应、起火或爆炸危险。"
+      }
+    },
+    {
+      "targetGroup": {
+        "vi": "Bazơ mạnh và axit vô cơ mạnh",
+        "en": "Strong bases and strong mineral acids",
+        "zh": "强碱及强无机酸"
+      },
+      "hazardWarning": {
+        "vi": "Có thể gây phản ứng ngưng tụ tỏa nhiệt mạnh hoặc giải phóng hơi dung môi dễ cháy.",
+        "en": "May cause exothermic condensation reactions and release flammable solvent vapors.",
+        "zh": "可能引起放热缩合反应并释放易燃溶剂蒸气。"
+      }
+    }
+  ],
+  "safety": {
+    "mandatoryPpe": {
+      "vi": "Kính bảo hộ chống văng bắn, găng tay cao su butyl, áo choàng chống tĩnh điện, mặt nạ phòng độc hữu cơ (khi thông gió hạn chế) và thao tác trong tủ hút.",
+      "en": "Splash-proof chemical goggles, butyl rubber gloves, anti-static lab coat, organic-vapor respirator when ventilation is limited, and fume hood operation.",
+      "zh": "防溅化学护目镜、丁基橡胶手套、防静电实验服，通风受限时佩戴有机蒸气防毒面具，并在通风橱内操作。"
+    },
+    "ventilationAndEmergencyEquipment": {
+      "vi": "Tủ hút chống cháy nổ, hệ thống thông gió hút thấp (hơi MEK nặng hơn không khí ~2,48 lần), bồn rửa mắt khẩn cấp, bình chữa cháy CO₂/bột khô.",
+      "en": "Explosion-proof fume hood, low-level exhaust ventilation (MEK vapor density ~2.48 vs air), emergency eyewash station, CO₂/dry-powder fire extinguishers.",
+      "zh": "防爆通风橱、低位排风系统（丁酮蒸气相对空气密度约2.48）、紧急洗眼器、二氧化碳或干粉灭火器。"
+    },
+    "firstAid": {
+      "eye": {
+        "vi": "Rửa mắt ngay dưới vòi nước sạch liên tục tối thiểu 15 phút, mở rộng mí mắt, tháo kính áp tròng và đưa đi khám.",
+        "en": "Flush eyes immediately with running water for at least 15 minutes holding eyelids open; remove contact lenses and seek medical care.",
+        "zh": "立即撑开眼睑用流动清水冲洗至少15分钟，取下隐形眼镜并就医。"
+      },
+      "skin": {
+        "vi": "Cởi bỏ quần áo nhiễm bẩn, rửa sạch vùng da bằng xà phòng và nhiều nước; bôi kem dưỡng nếu da khô nứt.",
+        "en": "Remove contaminated clothing and wash skin thoroughly with soap and plenty of water; seek medical attention if irritation persists.",
+        "zh": "脱去污染衣物，用肥皂和大量清水彻底清洗皮肤；如刺激持续请就医。"
+      },
+      "inhalation": {
+        "vi": "Chuyển nạn nhân ra nơi thoáng khí, giữ ấm và nghỉ ngơi; hỗ trợ hô hấp và gọi cấp cứu nếu có dấu hiệu choáng váng hoặc khó thở.",
+        "en": "Move exposed person to fresh air, keep warm and at rest; administer oxygen/artificial respiration if breathing is difficult and call medical help.",
+        "zh": "迅速转移至空气新鲜处保持休息和保暖；如呼吸困难给予输氧或人工呼吸并就医。"
+      },
+      "ingestion": {
+        "vi": "Không gây nôn (nguy cơ sặc vào phổi). Súc miệng với nước nếu tỉnh táo và chuyển ngay đến cơ sở y tế.",
+        "en": "Do NOT induce vomiting (aspiration hazard). Rinse mouth with water if conscious and seek immediate medical attention.",
+        "zh": "切勿催吐（存在吸入肺部风险）。若神志清醒可清水漱口并立即送医。"
+      }
+    },
+    "spillResponse": {
+      "vi": "Loại bỏ ngay mọi nguồn lửa và tia lửa, sơ tán khu vực kín, thấm hút bằng chất hấp thụ trơ (vermiculite, cát khô) bằng dụng cụ không phát tia lửa và thu gom vào thùng kín chống cháy nổ.",
+      "en": "Eliminate all ignition sources immediately, ventilate area, absorb with inert material (vermiculite, dry sand) using non-sparking tools, and seal in explosion-safe waste drums.",
+      "zh": "立即切断所有火源和火花，通风疏散，用不产生火花的工具配合惰性吸附剂（蛭石、干砂）吸附后装入防爆密封废物桶。"
+    },
+    "wasteAndQcvn": {
+      "vi": "Thu gom dung môi thải riêng như chất thải nguy hại (CTNH), không xả xuống cống rãnh (nguy cơ cháy nổ trong đường ống và vượt ngưỡng COD/VOC theo QCVN 40:2021/BTNMT).",
+      "en": "Collect spent solvent as hazardous waste; never discharge into drains (sewer explosion risk and COD/VOC exceedance under QCVN 40:2021/BTNMT).",
+      "zh": "废液须作为危险废物单独收集交资质单位处置，严禁排入下水道（存在管网燃爆风险及违反QCVN 40:2021/BTNMT排放限值）。"
+    },
+    "fireProtection": {
+      "vi": "Chất lỏng dễ cháy hạng nặng (điểm chớp cháy -9°C). Dùng bọt chống cồn (alcohol-resistant foam), bột khô hoặc CO₂; không phun tia nước mạnh trực tiếp vì có thể làm lan đám cháy.",
+      "en": "Highly flammable liquid (flash point -9°C). Extinguish with alcohol-resistant foam, dry chemical, or CO₂; avoid straight water streams which may spread the fire.",
+      "zh": "高度易燃液体（闪点-9°C）。使用抗溶性泡沫、干粉或二氧化碳灭火，避免用直流水柱直接冲击以防火势蔓延。"
+    },
+    "occupationalExposureLimits": {
+      "twa": {
+        "vi": "200 ppm (590 mg/m³) — cần kiểm tra đối chiếu giá trị cập nhật trong QCVN 03:2019/BYT",
+        "en": "200 ppm (590 mg/m³) (ACGIH TLV-TWA / OSHA PEL / NIOSH REL)",
+        "zh": "200 ppm (590 mg/m³)（ACGIH TLV-TWA / NIOSH REL，同时对照QCVN 03:2019/BYT）"
+      },
+      "stel": {
+        "vi": "300 ppm (885 mg/m³) — giới hạn tiếp xúc ngắn hạn 15 phút",
+        "en": "300 ppm (885 mg/m³) (ACGIH TLV-STEL / NIOSH REL)",
+        "zh": "300 ppm (885 mg/m³)（15分钟短时间接触容许浓度）"
+      },
+      "referenceStandard": "ACGIH TLV / NIOSH REL / QCVN 03:2019/BYT"
+    }
+  },
+  "vietnamLegal": {
+    "classification": {
+      "vi": "Tiền chất công nghiệp Nhóm 2 (tiền chất dùng trong công nghiệp liên quan đến kiểm soát ma túy) và hóa chất dễ cháy phải khai báo/kiểm soát theo quy định pháp luật Việt Nam.",
+      "en": "Industrial Drug Precursor Group 2 and regulated flammable industrial chemical subject to declaration and precursor control in Vietnam.",
+      "zh": "越南法规项下的第二类易制毒工业前体化学品及受控易燃工业化学品。"
+    },
+    "legalBasis": [
+      "Luật Hóa chất 69/2025/QH15",
+      "Nghị định 24/2026/NĐ-CP",
+      "Nghị định 25/2026/NĐ-CP",
+      "Nghị định 26/2026/NĐ-CP"
+    ],
+    "importDeclaration": {
+      "vi": "Bắt buộc khai báo hóa chất nhập khẩu qua Cổng thông tin một cửa quốc gia và thực hiện thủ tục giấy phép xuất/nhập khẩu tiền chất công nghiệp Nhóm 2 theo Nghị định 24/2026/NĐ-CP và Nghị định 26/2026/NĐ-CP.",
+      "en": "Mandatory chemical import declaration via National Single Window and Group 2 industrial precursor import/export licensing under Decrees 24/2026/ND-CP and 26/2026/ND-CP.",
+      "zh": "须依据24/2026/NĐ-CP和26/2026/NĐ-CP号议定通过国家单一窗口申报进口并办理第二类前体化学品进出口许可证。"
+    },
+    "licensingAndControl": {
+      "vi": "Cơ sở kinh doanh, tồn trữ và sử dụng phải lập sổ theo dõi xuất nhập tồn tiền chất, lưu giữ chứng từ hợp pháp và đáp ứng điều kiện an toàn cháy nổ theo Nghị định 24/2026/NĐ-CP và 25/2026/NĐ-CP.",
+      "en": "Facilities trading, storing, or using MEK must maintain precursor inventory ledgers, lawful transaction records, and fire-safety compliance under Decrees 24/2026/ND-CP and 25/2026/ND-CP.",
+      "zh": "经营、储存及使用单位须建立前体化学品出入库台账、留存合法流向凭证，并满足防火防爆安全条件。"
+    },
+    "mixtureThreshold": {
+      "vi": "Kiểm tra ngưỡng hàm lượng hỗn hợp chứa MEK phải xin phép tiền chất hoặc khai báo theo phụ lục quy định tại Nghị định 24/2026/NĐ-CP và SDS của nhà cung cấp.",
+      "en": "Verify mixture concentration thresholds triggering precursor licensing or declaration under Decree 24/2026/ND-CP annexes and supplier SDS.",
+      "zh": "请核查24/2026/NĐ-CP号议定附录中含丁酮混合物的管控浓度阈值及供应商SDS。"
+    },
+    "legalVerifiedAt": "2026-12-26"
+  },
+  "updatedAt": "2026-12-26",
+  "nguon": [
+    {
+      "name": "PubChem Compound Summary — 2-Butanone (CID 6569)",
+      "refId": "CID 6569",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6569"
+    },
+    {
+      "name": "NIOSH Pocket Guide to Chemical Hazards — 2-Butanone",
+      "refId": "CAS 78-93-3",
+      "url": "https://www.cdc.gov/niosh/npg/npgd0069.html"
+    },
+    {
+      "name": "PRC National Standard GB/T 7815-2021 & GB 12268-2012",
+      "refId": "GB/T 7815-2021"
+    },
+    {
+      "name": "Luật Hóa chất 69/2025/QH15 & Nghị định 24/2026/NĐ-CP",
+      "refId": "69/2025/QH15"
+    }
+  ]
+}

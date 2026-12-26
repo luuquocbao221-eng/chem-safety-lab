@@ -1,0 +1,597 @@
+{
+  "id": "kmno4",
+  "group": "A",
+  "dataCompleteness": "scaffold",
+  "category": "oxidizer",
+  "aqueousDilutionSupported": true,
+  "aqueousDilutionNote": {
+    "vi": "Tinh thể rắn KMnO₄ tan trong nước tối đa khoảng ~6,4 g/100 mL (~6,0% kl/kl) ở 20°C. Trong thực hành pha dung dịch chuẩn/dung dịch gốc từ 1–5% kl/kl (hoặc tối đa 6% kl/kl ở 20°C), sau đó pha loãng tiếp với nước khử khoáng sạch.",
+    "en": "Solid KMnO₄ crystals dissolve in water up to ~6.4 g/100 mL (~6.0% w/w) at 20°C. Standard aqueous stock solutions are prepared up to 5–6% w/w at 20°C and then diluted further with clean deionized water.",
+    "zh": "高锰酸钾固体结晶在20°C时水中最大溶解度约为6.4 g/100 mL（约6.0% w/w）。常规水溶液储备液配制至5–6% w/w，再用纯净去离子水进一步稀释。"
+  },
+  "identity": {
+    "name": {
+      "vi": "Kali pemanganat (Thuốc tím / KMnO₄)",
+      "en": "Potassium Permanganate (KMnO₄)",
+      "zh": "高锰酸钾"
+    },
+    "chineseGb": {
+      "hanzi": "高锰酸钾",
+      "pinyin": "gāoměngsuānjiǎ",
+      "gbStandardRef": "GB/T 1608-2017; GB 12268-2012"
+    },
+    "iupacName": "potassium permanganate",
+    "tradeNames": {
+      "vi": ["Thuốc tím", "Kali pemanganat", "KMnO4"],
+      "en": ["Potassium permanganate", "Permanganate of potash", "Condy's crystals"],
+      "zh": ["高锰酸钾", "灰锰氧", "PP粉"]
+    },
+    "formula": "KMnO4",
+    "formulaDisplay": "KMnO₄",
+    "smiles": "[K+].[O-][Mn](=O)(=O)=O",
+    "pubchemCid": 516875,
+    "cas": "7722-64-7",
+    "hsCode": "2841.61.00",
+    "unNumber": "UN 1490",
+    "ghs": {
+      "signalWord": "danger",
+      "pictograms": ["GHS03", "GHS05", "GHS07", "GHS08", "GHS09"],
+      "hStatements": [
+        {
+          "code": "H272",
+          "text": {
+            "vi": "Có thể làm tăng cường độ đám cháy; chất oxy hóa mạnh.",
+            "en": "May intensify fire; oxidizer.",
+            "zh": "可能加剧燃烧；氧化剂。"
+          }
+        },
+        {
+          "code": "H302",
+          "text": {
+            "vi": "Có hại nếu nuốt phải.",
+            "en": "Harmful if swallowed.",
+            "zh": "吞咽有害。"
+          }
+        },
+        {
+          "code": "H314",
+          "text": {
+            "vi": "Gây bỏng da nghiêm trọng và tổn thương mắt nặng.",
+            "en": "Causes severe skin burns and eye damage.",
+            "zh": "造成严重皮肤灼伤和眼损伤。"
+          }
+        },
+        {
+          "code": "H361d",
+          "text": {
+            "vi": "Nghi ngờ gây hại cho thai nhi.",
+            "en": "Suspected of damaging the unborn child.",
+            "zh": "怀疑对胎儿造成伤害。"
+          }
+        },
+        {
+          "code": "H373",
+          "text": {
+            "vi": "Có thể gây tổn thương cơ quan (hệ thần kinh) khi phơi nhiễm kéo dài hoặc lặp lại.",
+            "en": "May cause damage to organs through prolonged or repeated exposure.",
+            "zh": "长期或反复接触可能对器官造成损害。"
+          }
+        },
+        {
+          "code": "H410",
+          "text": {
+            "vi": "Rất độc đối với sinh vật thủy sinh với ảnh hưởng kéo dài.",
+            "en": "Very toxic to aquatic life with long lasting effects.",
+            "zh": "对水生生物毒性极大并具有长期持续影响。"
+          }
+        }
+      ],
+      "pStatements": [
+        {
+          "code": "P210",
+          "text": {
+            "vi": "Tránh xa nguồn nhiệt, tia lửa, ngọn lửa trần.",
+            "en": "Keep away from heat, hot surfaces, sparks, open flames and other ignition sources.",
+            "zh": "远离热源、热表面、火花和明火。"
+          }
+        },
+        {
+          "code": "P220",
+          "text": {
+            "vi": "Giữ/bảo quản tránh xa quần áo và vật liệu dễ cháy.",
+            "en": "Keep away from clothing and other combustible materials.",
+            "zh": "远离衣物及其他可燃物料。"
+          }
+        },
+        {
+          "code": "P273",
+          "text": {
+            "vi": "Tránh thải ra môi trường.",
+            "en": "Avoid release to the environment.",
+            "zh": "避免释放到环境中。"
+          }
+        },
+        {
+          "code": "P280",
+          "text": {
+            "vi": "Đeo găng tay bảo hộ, quần áo bảo hộ, kính bảo vệ mắt/mặt.",
+            "en": "Wear protective gloves/protective clothing/eye protection/face protection.",
+            "zh": "穿戴防护手套/防护服/防护眼镜/防护面罩。"
+          }
+        },
+        {
+          "code": "P305+P351+P338",
+          "text": {
+            "vi": "NẾU VÀO MẮT: Rửa cẩn thận bằng nước trong vài phút. Tháo kính áp tròng nếu có và tiếp tục rửa.",
+            "en": "IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses, if present and easy to do. Continue rinsing.",
+            "zh": "如进入眼睛：用水小心冲洗几分钟。如戴隐形眼镜且可方便地取出，取出隐形眼镜。继续冲洗。"
+          }
+        }
+      ]
+    }
+  },
+  "structure": {
+    "svg2dPath": "structures/2d/kmno4.svg",
+    "sdf3dPath": "structures/3d/kmno4.sdf",
+    "bondType": {
+      "vi": "Tinh thể ion giữa cation K⁺ và anion pemanganat MnO₄⁻ (liên kết Mn=O cộng hóa trị phân cực)",
+      "en": "Ionic crystal lattice between K⁺ cation and tetrahedral MnO₄⁻ anion",
+      "zh": "钾离子（K⁺）与高锰酸根阴离子（MnO₄⁻）构成的离子晶体"
+    },
+    "molecularGeometry": {
+      "vi": "Anion MnO₄⁻ có cấu trúc tứ diện đều (~109,5°)",
+      "en": "Tetrahedral permanganate anion (MnO₄⁻, ~109.5°)",
+      "zh": "高锰酸根阴离子（MnO₄⁻）为正四面体构型（约109.5°）"
+    },
+    "polarity": {
+      "vi": "Hợp chất ion phân ly hoàn toàn thành K⁺ và MnO₄⁻ trong nước",
+      "en": "Ionic compound dissociating completely into K⁺ and MnO₄⁻ in water",
+      "zh": "离子化合物，在水中完全电离为 K⁺ 和 MnO₄⁻"
+    }
+  },
+  "properties": {
+    "molarMass": 158.03,
+    "appearance": {
+      "vi": "Tinh thể màu tím sẫm ánh đồng/tím đen không mùi (tạo dung dịch màu tím hoa cà đặc trưng trong nước)",
+      "en": "Odorless dark purple-bronze crystals (forming intense deep violet-purple aqueous solutions)",
+      "zh": "无臭深紫色带金属光泽结晶（在水中形成深紫红色溶液）"
+    },
+    "density": {
+      "vi": "2,703 g/mL (tinh thể rắn ở 20°C); ~1,035 g/mL (dung dịch nước 5% kl/kl ở 20°C)",
+      "en": "2.703 g/mL (solid crystal at 20°C); ~1.035 g/mL (5% w/w aqueous solution at 20°C)",
+      "zh": "2.703 g/mL（20°C固体结晶）；约1.035 g/mL（5%水溶液，20°C）"
+    },
+    "meltingPoint": {
+      "vi": "Phân hủy khoảng 240 °C (giải phóng khí oxy O₂)",
+      "en": "Decomposes around 240 °C (evolving oxygen gas)",
+      "zh": "约240 °C分解（释放氧气）"
+    },
+    "boilingPoint": {
+      "vi": "Không áp dụng (phân hủy nhiệt trước khi sôi)",
+      "en": "Not applicable (decomposes prior to boiling)",
+      "zh": "不适用（沸腾前先发生热分解）"
+    },
+    "solubilityInWater": {
+      "vi": "6,4 g/100 mL ở 20°C (~6,0% kl/kl); ~25 g/100 mL ở 65°C",
+      "en": "6.4 g/100 mL at 20°C (~6.0% w/w); ~25 g/100 mL at 65°C",
+      "zh": "20°C时6.4 g/100 mL（约6.0% w/w）；65°C时约25 g/100 mL"
+    },
+    "ph": {
+      "vi": "~7,0 – 9,0 (gần trung tính đến hơi kiềm nhẹ trong dung dịch nước sạch)",
+      "en": "~7.0 – 9.0 (near neutral to mildly alkaline in clean water)",
+      "zh": "约7.0 – 9.0（在纯水溶液中呈中性至微碱性）"
+    },
+    "vaporPressure": {
+      "vi": "Không đáng kể (chất rắn không bay hơi)",
+      "en": "Negligible (non-volatile solid)",
+      "zh": "可忽略不计（非挥发性固体）"
+    },
+    "flashPoint": {
+      "vi": "Không cháy, nhưng là chất oxy hóa mạnh làm bùng cháy dữ dội vật liệu dễ cháy",
+      "en": "Non-flammable, but strong oxidizer that intensifies fire and ignites combustibles",
+      "zh": "本身不燃，但为强氧化剂，遇可燃物极易引发剧烈燃烧"
+    },
+    "explosiveLimits": {
+      "vi": "Không tự nổ đơn lẻ, nhưng tạo hỗn hợp tự cháy hoặc gây nổ khi tiếp xúc chất khử và dung môi hữu cơ",
+      "en": "Non-explosive alone, but forms shock-sensitive or spontaneously igniting mixtures with reducing agents and organics",
+      "zh": "单独不爆炸，但与还原剂、有机物混合可引发自燃或爆炸"
+    }
+  },
+  "commercialGrades": {
+    "commonConcentrations": [
+      {
+        "label": {
+          "vi": "Dung dịch gốc 5% kl/kl (pha từ tinh thể 99%)",
+          "en": "5% w/w Aqueous Stock Solution (prepared from 99% crystals)",
+          "zh": "5% 水溶液储备液（由99%结晶配制）"
+        },
+        "massPercent": 5,
+        "molarityApprox": 0.327,
+        "densityAt20C": 1.035
+      },
+      {
+        "label": {
+          "vi": "Dung dịch làm việc 3% kl/kl",
+          "en": "3% w/w Working Solution",
+          "zh": "3% 工作液"
+        },
+        "massPercent": 3,
+        "molarityApprox": 0.193,
+        "densityAt20C": 1.019
+      },
+      {
+        "label": {
+          "vi": "Dung dịch 1% kl/kl",
+          "en": "1% w/w Aqueous Solution",
+          "zh": "1% 水溶液"
+        },
+        "massPercent": 1,
+        "molarityApprox": 0.064,
+        "densityAt20C": 1.005
+      }
+    ],
+    "purityGrades": [
+      {
+        "grade": "Technical Solid Crystals ≥99.0%",
+        "description": {
+          "vi": "Tinh thể rắn 99% dùng trong xử lý nước, tẩy màu và tổng hợp công nghiệp (GB/T 1608).",
+          "en": "99% solid crystals for water treatment, bleaching, and industrial oxidation (GB/T 1608).",
+          "zh": "≥99.0%工业固体结晶，用于水处理、脱色及工业氧化（GB/T 1608）。"
+        }
+      },
+      {
+        "grade": "Analytical Reagent (AR) ≥99.5%",
+        "description": {
+          "vi": "Dùng pha dung dịch chuẩn độ oxy hóa-khử (phép chuẩn độ permanganat) trong phòng thí nghiệm.",
+          "en": "High-purity reagent grade for redox permanganometric titrations.",
+          "zh": "分析纯，用于实验室高锰酸钾法氧化还原滴定标准液配制。"
+        }
+      }
+    ],
+    "standards": ["GB/T 1608", "GB 12268", "AWWA B603"],
+    "conversionTable": [
+      { "massPercent": 1, "densityGPerMl": 1.005, "gPerL": 10.05, "molPerL": 0.064 },
+      { "massPercent": 3, "densityGPerMl": 1.019, "gPerL": 30.57, "molPerL": 0.193 },
+      { "massPercent": 5, "densityGPerMl": 1.035, "gPerL": 51.75, "molPerL": 0.327 },
+      { "massPercent": 6, "densityGPerMl": 1.042, "gPerL": 62.52, "molPerL": 0.396 }
+    ]
+  },
+  "dilutionParams": {
+    "maxCommercialMassPercent": 6,
+    "maxCommercialMolarity": 0.4,
+    "molarHeatOfDilutionKjPerMol": 1.0,
+    "additionOrder": "solute_to_water",
+    "additionOrderRule": {
+      "vi": "Hòa tan tinh thể (tối đa ~5–6% kl/kl ở 20°C) hoặc rót dung dịch gốc KMnO₄ vào nước sạch/nước cất; đảm bảo dụng cụ sạch hoàn toàn tạp chất hữu cơ.",
+      "en": "Dissolve crystals (up to ~5–6% w/w at 20°C) or pour stock KMnO₄ solution into clean deionized water using glassware strictly free of organic residues.",
+      "zh": "将结晶（20°C下最多约5–6% w/w）或储备液加入洁净去离子水中，所用容器必须彻底清除有机残留物。"
+    },
+    "recommendedContainers": {
+      "vi": "Thủy tinh tối màu sạch, thép không gỉ sạch hoặc HDPE sạch (chỉ chứa dung dịch, không chứa tạp chất hữu cơ).",
+      "en": "Clean amber glass, clean stainless steel, or clean HDPE containers.",
+      "zh": "洁净棕色玻璃瓶、洁净不锈钢或洁净HDPE容器。"
+    },
+    "incompatibleContainers": {
+      "vi": "Giấy, bìa carton, gỗ, nhựa bẩn dính dầu mỡ/dung môi hữu cơ (nguy cơ tự cháy với tinh thể khô).",
+      "en": "Paper, cardboard, wood, or containers contaminated with oils, grease, or organic solvents.",
+      "zh": "纸张、纸箱、木材或沾有油脂、有机溶剂的容器（干晶接触易引发火灾）。"
+    },
+    "requiresFumeHood": false,
+    "requiresIceBathThresholdDeltaT": 15,
+    "requiredPpeIds": ["goggles", "gloves_nitrile", "labcoat", "respirator"]
+  },
+  "industrialProduction": {
+    "processName": {
+      "vi": "Oxy hóa kiềm quặng pyrolusit kết hợp điện phân tạo KMnO₄",
+      "en": "Alkaline Fusion Roasting of Pyrolusite Followed by Electrolytic Oxidation",
+      "zh": "软锰矿碱熔氧化—电解制备高锰酸钾工艺"
+    },
+    "feedstocks": {
+      "vi": "Quặng mangan dioxit (MnO₂), kali hydroxit (KOH) và oxy không khí (O₂)",
+      "en": "Pyrolusite ore (MnO₂), potassium hydroxide (KOH), and air/oxygen (O₂)",
+      "zh": "二氧化锰矿（MnO₂）、氢氧化钾（KOH）及空气（O₂）"
+    },
+    "overallEquation": "4 MnO₂ + 4 KOH + 3 O₂ → 4 KMnO₄ + 2 H₂O",
+    "blockDiagramSteps": [
+      {
+        "stepTitle": {
+          "vi": "1. Oxy hóa MnO₂ trong môi trường kiềm",
+          "en": "1. Alkaline Oxidation to Potassium Manganate",
+          "zh": "1. 碱性氧化生成锰酸钾"
+        },
+        "description": {
+          "vi": "Chuyển hóa quặng mangan dioxit và KOH thành hợp chất trung gian kali manganat (K₂MnO₄).",
+          "en": "Oxidizing MnO₂ with KOH and air to produce intermediate potassium manganate (K₂MnO₄).",
+          "zh": "二氧化锰在氢氧化钾和空气作用下氧化转化为中间体锰酸钾（K₂MnO₄）。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "2. Hòa tách và lọc tách bã",
+          "en": "2. Leaching and Filtration",
+          "zh": "2. 浸取与过滤分离"
+        },
+        "description": {
+          "vi": "Hòa tách dung dịch manganat kiềm và loại bỏ tạp chất rắn không tan từ quặng.",
+          "en": "Dissolving alkaline manganate and filtering out insoluble mineral gangue.",
+          "zh": "浸取碱性锰酸钾溶液并滤除矿石不溶残渣。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "3. Oxy hóa điện phân thành KMnO₄",
+          "en": "3. Electrolytic Oxidation to Permanganate",
+          "zh": "3. 电解氧化制高锰酸钾"
+        },
+        "description": {
+          "vi": "Oxy hóa anot dung dịch K₂MnO₄ thành kali pemanganat KMnO₄.",
+          "en": "Anodic oxidation converting K₂MnO₄ solution into potassium permanganate.",
+          "zh": "通过阳极氧化将锰酸钾转化为高锰酸钾。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "4. Kết tinh, ly tâm và sấy khô",
+          "en": "4. Crystallization, Centrifugation & Drying",
+          "zh": "4. 结晶、离心与干燥"
+        },
+        "description": {
+          "vi": "Thu hồi tinh thể KMnO₄ tinh khiết ≥99% và tuần hoàn dung dịch kiềm.",
+          "en": "Isolating ≥99% KMnO₄ crystals while recycling alkaline mother liquor.",
+          "zh": "分离干燥得到≥99%高锰酸钾成品结晶并回收碱液循环使用。"
+        }
+      }
+    ],
+    "economicSignificance": {
+      "vi": "Chất oxy hóa đa dụng không tạo phụ phẩm clo độc hại trong xử lý nước sạch, khử mùi, xử lý nước thải và nuôi trồng thủy sản.",
+      "en": "Versatile non-chlorine oxidizer essential for potable water treatment, odor control, wastewater remediation, and aquaculture.",
+      "zh": "高效无氯氧化剂，广泛用于饮用水净化、除臭、工业废水处理及水产养殖。"
+    }
+  },
+  "applications": {
+    "byIndustry": [
+      {
+        "industry": {
+          "vi": "Xử lý nước cấp & nước thải công nghiệp",
+          "en": "Water & Industrial Wastewater Treatment",
+          "zh": "给水与工业废水处理"
+        },
+        "role": {
+          "vi": "Oxy hóa loại bỏ sắt, mangan hòa tan, H₂S, mùi hôi và chất hữu cơ khó phân hủy.",
+          "en": "Oxidation of dissolved iron, manganese, hydrogen sulfide, odors, and refractory organics.",
+          "zh": "氧化去除水中溶解铁、锰、硫化氢、异味及难降解有机物。"
+        }
+      },
+      {
+        "industry": {
+          "vi": "Phòng thí nghiệm phân tích & dệt may",
+          "en": "Analytical Chemistry & Textile Processing",
+          "zh": "分析化学与纺织工业"
+        },
+        "role": {
+          "vi": "Thuốc thử chuẩn độ oxy hóa-khử và xử lý tạo hiệu ứng mài/tẩy màu cục bộ vải denim.",
+          "en": "Primary redox titrant and controlled decolorization/finishing agent in denim processing.",
+          "zh": "氧化还原滴定标准试剂及牛仔织物局部脱色处理剂。"
+        }
+      }
+    ],
+    "vietnamAndDongNaiContext": {
+      "vi": "Được dùng tại các trạm xử lý nước cấp/nước thải khu công nghiệp Đồng Nai, các nhà máy dệt nhuộm wash denim và trong nuôi trồng thủy sản, đồng thời chịu kiểm soát chặt chẽ do là tiền chất.",
+      "en": "Used in Dong Nai industrial water/wastewater plants, textile wash facilities, and aquaculture, under strict precursor inventory controls.",
+      "zh": "用于同奈省工业区水处理站、牛仔水洗纺织厂及水产养殖，同时受前体化学品严格监管。"
+    }
+  },
+  "degradationAndStorage": {
+    "mechanism": {
+      "vi": "Dung dịch nước KMnO₄ bị khử chậm bởi ánh sáng, nhiệt hoặc vết tạp chất hữu cơ/bụi bẩn tạo kết tủa nâu mangan dioxit (MnO₂), làm mất nồng độ oxy hóa.",
+      "en": "Aqueous KMnO₄ solutions slowly reduce under light, heat, or trace organic impurities to form brown insoluble manganese dioxide (MnO₂) precipitate, losing oxidizing strength.",
+      "zh": "高锰酸钾水溶液受光照、受热或微量有机物/灰尘污染后会缓慢还原生成棕色二氧化锰（MnO₂）沉淀，导致有效浓度下降。"
+    },
+    "visualSigns": {
+      "vi": "Dung dịch tím sẫm chuyển dần sang màu nâu đục và xuất hiện cặn nâu MnO₂ bám thành chai hoặc lắng đáy.",
+      "en": "Deep purple solution turns brownish/turbid and deposits brown MnO₂ film on container walls or bottom.",
+      "zh": "深紫色溶液逐渐变为棕褐色浑浊，并在瓶壁或瓶底附着棕色MnO₂沉淀。"
+    },
+    "acceleratingFactors": {
+      "vi": "Ánh sáng trực tiếp, bình chứa không sạch, nguồn nước pha có tạp chất hữu cơ và nhiệt độ cao.",
+      "en": "Direct light, unclean glassware, organic-contaminated dilution water, and elevated temperature.",
+      "zh": "直射光照、容器不洁、配制用水含微量有机物及高温。"
+    },
+    "storageInstructions": {
+      "vi": "Bảo quản tinh thể rắn trong thùng kín chống ẩm nơi khô mát, tách biệt hoàn toàn với chất hữu cơ, chất khử, axit và vật liệu dễ cháy; dung dịch pha sẵn đựng trong chai thủy tinh tối màu.",
+      "en": "Store dry crystals in sealed moisture-proof drums in a cool, dry area strictly segregated from organics, reducing agents, acids, and combustibles; keep solutions in amber glass.",
+      "zh": "固体结晶密封防潮存放在阴凉干燥库房，严禁与有机物、还原剂、酸类及易燃物混放；水溶液应储存在棕色玻璃瓶中。"
+    },
+    "shelfLife": {
+      "vi": "Tinh thể rắn bền nhiều năm nếu khô kín; dung dịch nước 3–6 tháng trong chai tối màu (cần chuẩn độ kiểm tra lại định kỳ hoặc theo SDS).",
+      "en": "Dry crystals remain stable for years when sealed dry; aqueous solutions ~3–6 months in dark glass (re-standardize periodically per SDS).",
+      "zh": "干燥密封固体可长期稳定保存；水溶液在避光玻璃瓶中约3–6个月（建议定期标定或以SDS为准）。"
+    }
+  },
+  "operationalRisks": [
+    {
+      "mistake": {
+        "vi": "Để tinh thể hoặc bụi KMnO₄ tiếp xúc với glixerol (glycerin), etylen glicol hoặc dung môi hữu cơ.",
+        "en": "Allowing KMnO₄ crystals or powder to contact glycerol, ethylene glycol, or organic solvents.",
+        "zh": "使高锰酸钾结晶或粉末接触甘油、乙二醇或有机溶剂。"
+      },
+      "consequence": {
+        "vi": "Phản ứng oxy hóa tự phát tỏa nhiệt cực nhanh, bùng cháy dữ dội chỉ sau vài giây đến vài chục giây.",
+        "en": "Spontaneous, violently exothermic oxidation causing rapid self-ignition and fire.",
+        "zh": "发生剧烈自发放热氧化反应，短时间内即可引起猛烈自燃起火。"
+      },
+      "correctWay": {
+        "vi": "Cách ly tuyệt đối KMnO₄ với mọi chất hữu cơ, dung môi, cồn, dầu mỡ và dùng muỗng cân sạch riêng biệt.",
+        "en": "Strictly segregate KMnO₄ from all organics, alcohols, glycols, and oils; use dedicated clean stainless/ceramic scoops.",
+        "zh": "将高锰酸钾与所有有机物、醇类、甘油及油脂严格隔离，使用专用洁净取样勺。"
+      }
+    },
+    {
+      "mistake": {
+        "vi": "Đổ nhầm axit clohydric (HCl) vào KMnO₄ để rửa vết ố nâu MnO₂ ngay trên bàn mở.",
+        "en": "Pouring hydrochloric acid (HCl) onto KMnO₄ on an open bench to clean brown stains.",
+        "zh": "在敞开实验台直接用盐酸冲洗高锰酸钾或褐色二氧化锰污渍。"
+      },
+      "consequence": {
+        "vi": "Giải phóng trực tiếp khí clo (Cl₂) rất độc gây bỏng và phù phổi cấp.",
+        "en": "Immediately evolves highly toxic chlorine gas (Cl₂), risking severe inhalation injury.",
+        "zh": "立即反应释放剧毒氯气（Cl₂），导致严重吸入性中毒和肺水肿。"
+      },
+      "correctWay": {
+        "vi": "Làm sạch vết ố MnO₂ bằng dung dịch khử nhẹ an toàn như natri bisulfit (NaHSO₃) hoặc axit oxalic loãng theo SOP trong tủ hút.",
+        "en": "Remove MnO₂ stains safely with dilute sodium bisulfite or oxalic acid solutions per laboratory SOP inside a fume hood.",
+        "zh": "按照实验室SOP在通风橱内使用稀亚硫酸氢钠或稀草酸溶液安全去除二氧化锰污渍。"
+      }
+    }
+  ],
+  "incompatibilitySummary": [
+    {
+      "targetGroup": {
+        "vi": "Glixerol, etylen glicol, cồn và chất hữu cơ dễ cháy",
+        "en": "Glycerol, ethylene glycol, alcohols, and combustible organics",
+        "zh": "甘油、乙二醇、醇类及可燃有机物"
+      },
+      "hazardWarning": {
+        "vi": "Nguy cơ bốc cháy tự phát dữ dội hoặc nổ khi tiếp xúc.",
+        "en": "Severe spontaneous ignition, fire, or explosion hazard on contact.",
+        "zh": "接触存在剧烈自燃、火灾或爆炸风险。"
+      }
+    },
+    {
+      "targetGroup": {
+        "vi": "Axit clohydric (HCl)",
+        "en": "Hydrochloric acid (HCl)",
+        "zh": "盐酸（HCl）"
+      },
+      "hazardWarning": {
+        "vi": "Phản ứng giải phóng khí clo (Cl₂) độc hại gây tổn thương hô hấp nghiêm trọng.",
+        "en": "Reacts to liberate toxic chlorine gas (Cl₂), causing severe respiratory hazard.",
+        "zh": "反应释放剧毒氯气（Cl₂），造成严重呼吸道危害。"
+      }
+    },
+    {
+      "targetGroup": {
+        "vi": "Axit sunfuric đặc (H₂SO₄ đặc), chất khử mạnh, bột kim loại, lưu huỳnh",
+        "en": "Concentrated sulfuric acid, strong reducing agents, powdered metals, sulfur",
+        "zh": "浓硫酸、强还原剂、金属粉末及硫磺"
+      },
+      "hazardWarning": {
+        "vi": "Nguy cơ hình thành hợp chất oxy hóa cực kỳ không ổn định và gây nổ.",
+        "en": "Risk of forming extremely unstable oxidizing species and violent explosion.",
+        "zh": "可能生成极不稳定强氧化性物质并引发猛烈爆炸。"
+      }
+    }
+  ],
+  "safety": {
+    "mandatoryPpe": {
+      "vi": "Kính bảo hộ kín, găng tay nitrile chống hóa chất, áo choàng bảo hộ và khẩu trang lọc bụi (khi cân tinh thể KMnO₄ khô).",
+      "en": "Chemical safety goggles, nitrile gloves, lab coat, and particulate respirator when weighing dry KMnO₄ crystals.",
+      "zh": "化学护目镜、丁腈耐化手套、实验服；称量干燥结晶时佩戴防尘口罩。"
+    },
+    "ventilationAndEmergencyEquipment": {
+      "vi": "Thông gió cục bộ tốt (tủ hút khi pha dung dịch lớn hoặc tạo bụi), bồn rửa mắt và vòi tắm khẩn cấp.",
+      "en": "Good local exhaust ventilation (fume hood for dusty weighing), emergency eyewash, and safety shower.",
+      "zh": "良好局部排风（称量粉尘时在通风橱内操作）、紧急洗眼器及淋浴装置。"
+    },
+    "firstAid": {
+      "eye": {
+        "vi": "Rửa mắt ngay dưới dòng nước sạch liên tục tối thiểu 15–20 phút, mở rộng mí mắt và đưa đi khám nhãn khoa ngay.",
+        "en": "Flush eyes immediately with running water for at least 15–20 minutes and obtain prompt ophthalmic evaluation.",
+        "zh": "立即用流动清水冲洗至少15–20分钟并尽快眼科就医。"
+      },
+      "skin": {
+        "vi": "Gạt nhẹ tinh thể khô nếu có, sau đó rửa ngay bằng nhiều nước trong 15 phút (da có thể bị nhuộm nâu vô hại tạm thời, nếu bỏng rát phải khám y tế).",
+        "en": "Brush off dry crystals if present, then flush thoroughly with water for 15 minutes (temporary brown staining may occur; seek medical care for burns).",
+        "zh": "如皮肤沾有干晶先轻刷除去，再用大量清水冲洗15分钟（可能暂时染成褐色，如有灼伤请就医）。"
+      },
+      "inhalation": {
+        "vi": "Đưa nạn nhân ra nơi thoáng khí, súc họng và chuyển đến cơ sở y tế nếu khó thở hoặc ho kéo dài.",
+        "en": "Move person to fresh air, rinse mouth/throat, and seek medical care if coughing or breathing difficulty occurs.",
+        "zh": "转移至空气新鲜处漱口，若出现咳嗽或呼吸困难请就医。"
+      },
+      "ingestion": {
+        "vi": "Không gây nôn. Súc miệng với nước nếu tỉnh táo và đưa đi cấp cứu ngay (nguy cơ bỏng thực quản/dạ dày).",
+        "en": "Do NOT induce vomiting. Rinse mouth with water if conscious and seek immediate emergency medical attention.",
+        "zh": "严禁催吐。若清醒可清水漱口，并立即送医急救。"
+      }
+    },
+    "spillResponse": {
+      "vi": "Không quét khô bằng chổi rơm/giấy dễ cháy! Thu gom tinh thể rơi vãi bằng xẻng sạch không cháy (kim loại/nhựa trơ), phần dung dịch thấm bằng chất hấp thụ vô cơ (cát, vermiculite) — không dùng mùn cưa hay giẻ cotton.",
+      "en": "Never sweep with combustible brooms/paper or absorb with sawdust/rags! Collect dry crystals carefully into clean non-combustible waste; absorb spills with inert mineral sorbent (sand/vermiculite).",
+      "zh": "严禁用木屑、棉布或可燃扫帚清扫！干燥结晶小心铲入洁净不燃容器，液体泄漏用砂土或蛭石等惰性无机吸附剂吸收。"
+    },
+    "wasteAndQcvn": {
+      "vi": "Rất độc với thủy sinh (H410). Không xả dung dịch KMnO₄ dư chưa khử xuống cống hoặc nguồn nước mặt; khử an toàn bằng dung dịch bisulfit loãng theo SOP và tuân thủ ngưỡng Mn theo QCVN 40:2021/BTNMT.",
+      "en": "Very toxic to aquatic life (H410). Never discharge unreduced KMnO₄ to drains; reduce safely per SOP and meet manganese limits under QCVN 40:2021/BTNMT.",
+      "zh": "对水生生物剧毒（H410）。严禁直接排入下水道或地表水体；应按SOP安全还原处理并符合QCVN 40:2021/BTNMT锰排放限值。"
+    },
+    "fireProtection": {
+      "vi": "Chất oxy hóa mạnh UN 1490. Khi cháy xung quanh, dùng lượng nước thật lớn để làm mát và dập lửa (tránh dùng bình bột khô hóa chất hoặc halon có thể kém hiệu quả với chất tự cấp oxy).",
+      "en": "Strong oxidizer (UN 1490). In fire situations, flood with large quantities of water to cool and extinguish; oxidizers supply their own oxygen.",
+      "zh": "强氧化剂（UN 1490）。发生火灾时应使用大量水冷却灭火（氧化剂本身可提供氧气）。"
+    },
+    "occupationalExposureLimits": {
+      "twa": {
+        "vi": "0,02 mg/m³ (bụi hô hấp, tính theo Mn) / 0,1 mg/m³ (bụi hít vào, ACGIH TLV-TWA) — đối chiếu QCVN 03:2019/BYT",
+        "en": "0.02 mg/m³ (respirable, as Mn) / 0.1 mg/m³ (inhalable, ACGIH TLV-TWA)",
+        "zh": "0.02 mg/m³（可吸入性，以Mn计）/ 0.1 mg/m³（总吸入性，ACGIH TLV-TWA，对照QCVN 03:2019/BYT）"
+      },
+      "stel": {
+        "vi": "Giới hạn trần: 5 mg/m³ (tính theo Mn, OSHA PEL Ceiling)",
+        "en": "5 mg/m³ Ceiling (as Mn, OSHA PEL)",
+        "zh": "5 mg/m³ 最高容许浓度（以Mn计，OSHA PEL）"
+      },
+      "referenceStandard": "ACGIH TLV / OSHA PEL / QCVN 03:2019/BYT"
+    }
+  },
+  "vietnamLegal": {
+    "classification": {
+      "vi": "Tiền chất công nghiệp (thuộc danh mục tiền chất liên quan ma túy — cần đối chiếu phân nhóm Nhóm 1 hoặc Nhóm 2 cụ thể trong Phụ lục Nghị định 24/2026/NĐ-CP) và chất oxy hóa nguy hiểm theo Luật Hóa chất 69/2025/QH15.",
+      "en": "Controlled industrial precursor (check exact Group 1 vs Group 2 schedule under Decree 24/2026/ND-CP) and hazardous oxidizer under Vietnam Chemical Law 69/2025/QH15.",
+      "zh": "受控工业前体化学品（需对照24/2026/NĐ-CP号议定附录确认第一类或第二类具体分组）及《化学品法》69/2025/QH15项下危险氧化剂。"
+    },
+    "legalBasis": [
+      "Luật Hóa chất 69/2025/QH15",
+      "Nghị định 24/2026/NĐ-CP",
+      "Nghị định 25/2026/NĐ-CP",
+      "Nghị định 26/2026/NĐ-CP"
+    ],
+    "importDeclaration": {
+      "vi": "Bắt buộc xin giấy phép xuất/nhập khẩu tiền chất công nghiệp và khai báo hóa chất nhập khẩu qua Cổng thông tin một cửa quốc gia theo Nghị định 24/2026/NĐ-CP và 26/2026/NĐ-CP.",
+      "en": "Mandatory precursor import/export licensing and chemical import declaration via National Single Window under Decrees 24/2026/ND-CP and 26/2026/ND-CP.",
+      "zh": "须依据24/2026/NĐ-CP和26/2026/NĐ-CP号议定办理前体化学品进出口许可证并通过国家单一窗口申报。"
+    },
+    "licensingAndControl": {
+      "vi": "Đơn vị kinh doanh và sử dụng phải có giấy phép đủ điều kiện (nếu thuộc diện cấp phép tiền chất/kinh doanh có điều kiện), khóa kho an toàn, lập sổ theo dõi xuất-nhập-tồn và báo cáo định kỳ theo Nghị định 24/2026/NĐ-CP và 25/2026/NĐ-CP.",
+      "en": "Facilities must hold applicable precursor/chemical permits, maintain secured storage, keep strict inventory ledgers, and submit periodic reports under Decrees 24/2026/ND-CP and 25/2026/ND-CP.",
+      "zh": "经营及使用单位须取得相应许可，实行双人双锁或安保库房管理，建立严格出入库台账并按期申报。"
+    },
+    "mixtureThreshold": {
+      "vi": "Kiểm tra ngưỡng nồng độ miễn trừ/kiểm soát đối với hỗn hợp chứa KMnO₄ theo phụ lục Nghị định 24/2026/NĐ-CP và SDS của nhà cung cấp.",
+      "en": "Verify mixture exemption/control thresholds for KMnO₄ formulations under Decree 24/2026/ND-CP annexes and supplier SDS.",
+      "zh": "请按24/2026/NĐ-CP号议定附录及供应商SDS核查含高锰酸钾混合物的管控浓度阈值。"
+    },
+    "legalVerifiedAt": "2026-12-26"
+  },
+  "updatedAt": "2026-12-26",
+  "nguon": [
+    {
+      "name": "PubChem Compound Summary — Potassium permanganate (CID 516875)",
+      "refId": "CID 516875",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/516875"
+    },
+    {
+      "name": "ICSC 0672 — Potassium Permanganate (ILO/WHO)",
+      "refId": "ICSC 0672",
+      "url": "https://www.ilo.org/dyn/icsc/showcard.display?p_card_id=0672"
+    },
+    {
+      "name": "PRC National Standard GB/T 1608-2017 & GB 12268-2012",
+      "refId": "GB/T 1608-2017"
+    },
+    {
+      "name": "Luật Hóa chất 69/2025/QH15 & Nghị định 24/2026/NĐ-CP",
+      "refId": "69/2025/QH15"
+    }
+  ]
+}

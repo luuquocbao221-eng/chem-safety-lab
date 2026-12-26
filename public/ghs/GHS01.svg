@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="GHS01 - Exploding Bomb">
+  <title>GHS01 - Exploding Bomb</title>
+  <polygon points="64,7 121,64 64,121 7,64" fill="#ffffff" stroke="#dc2626" stroke-width="8" stroke-linejoin="miter"/>
+  <g fill="#0f172a">
+    <!-- Bomb sphere & collar -->
+    <circle cx="54" cy="73" r="11.5"/>
+    <rect x="61" y="59" width="7" height="6" rx="1" transform="rotate(40 64.5 62)"/>
+    <!-- Blast core & radiating spikes -->
+    <path d="M67,59 L74,40 L73,54 L89,45 L77,58 L95,62 L78,66 L90,77 L75,71 L79,88 L68,75 L64,89 L61,77 L54,84 L58,72 L45,67 L58,64 L44,50 L60,58 L56,42 Z"/>
+    <!-- Flying fragments -->
+    <polygon points="39,55 46,58 43,63"/>
+    <polygon points="82,36 87,39 81,43"/>
+    <polygon points="94,70 100,69 96,75"/>
+    <polygon points="41,81 47,79 45,86"/>
+    <circle cx="71" cy="36" r="2"/>
+    <circle cx="94" cy="53" r="2"/>
+    <circle cx="85" cy="86" r="2"/>
+  </g>
+</svg>

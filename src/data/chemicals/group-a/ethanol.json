@@ -1,0 +1,515 @@
+{
+  "id": "ethanol",
+  "group": "A",
+  "dataCompleteness": "scaffold",
+  "category": "organic_solvent",
+  "aqueousDilutionSupported": true,
+  "identity": {
+    "name": {
+      "vi": "Ethanol (Cồn etylic)",
+      "en": "Ethanol",
+      "zh": "乙醇"
+    },
+    "chineseGb": {
+      "hanzi": "乙醇",
+      "pinyin": "yǐchún",
+      "gbStandardRef": "GB/T 678-2002 / GB 12268-2012"
+    },
+    "iupacName": "Ethanol",
+    "tradeNames": {
+      "vi": ["Cồn etylic", "Cồn 70° / 96°", "Ancol etylic", "Etanol tuyệt đối"],
+      "en": ["Ethyl alcohol", "Absolute ethanol", "EtOH", "Grain alcohol"],
+      "zh": ["乙醇", "酒精", "无水乙醇"]
+    },
+    "formula": "C2H5OH",
+    "formulaDisplay": "C₂H₅OH",
+    "smiles": "CCO",
+    "pubchemCid": 702,
+    "cas": "64-17-5",
+    "hsCode": "2207.10.00",
+    "unNumber": "UN1170",
+    "ghs": {
+      "signalWord": "danger",
+      "pictograms": ["GHS02", "GHS07"],
+      "hStatements": [
+        {
+          "code": "H225",
+          "text": {
+            "vi": "Chất lỏng và hơi rất dễ cháy",
+            "en": "Highly flammable liquid and vapor",
+            "zh": "高度易燃液体和蒸气"
+          }
+        },
+        {
+          "code": "H319",
+          "text": {
+            "vi": "Gây kích ứng mắt nghiêm trọng",
+            "en": "Causes serious eye irritation",
+            "zh": "造成严重眼刺激"
+          }
+        }
+      ],
+      "pStatements": [
+        {
+          "code": "P210",
+          "text": {
+            "vi": "Tránh xa nguồn nhiệt, bề mặt nóng, tia lửa, ngọn lửa trần và các nguồn gây cháy khác. Cấm hút thuốc",
+            "en": "Keep away from heat, hot surfaces, sparks, open flames and other ignition sources. No smoking",
+            "zh": "远离热源、热表面、火花、明火及其他点火源。禁止吸烟"
+          }
+        },
+        {
+          "code": "P233",
+          "text": {
+            "vi": "Đậy kín thùng chứa",
+            "en": "Keep container tightly closed",
+            "zh": "保持容器密闭"
+          }
+        },
+        {
+          "code": "P280",
+          "text": {
+            "vi": "Đeo găng tay bảo hộ và kính bảo vệ mắt",
+            "en": "Wear protective gloves and eye protection",
+            "zh": "戴防护手套和防护眼镜"
+          }
+        },
+        {
+          "code": "P305+P351+P338",
+          "text": {
+            "vi": "NẾU DÍNH MẮT: Rửa cẩn thận bằng nước trong vài phút. Tháo kính áp tròng nếu có thể và tiếp tục rửa",
+            "en": "IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses if present and easy to do",
+            "zh": "如进入眼睛：用水小心冲洗几分钟。如戴隐形眼镜且可方便取出，取出并继续冲洗"
+          }
+        }
+      ]
+    }
+  },
+  "structure": {
+    "svg2dPath": "structures/2d/ethanol.svg",
+    "sdf3dPath": "structures/3d/ethanol.sdf",
+    "bondType": {
+      "vi": "Liên kết cộng hóa trị với nhóm hydroxyl (-OH) phân cực gắn trên gốc etyl (-C₂H₅)",
+      "en": "Covalent bonding with a polar hydroxyl (-OH) group attached to a hydrophobic ethyl (-C₂H₅) group",
+      "zh": "共价键合，极性羟基（-OH）连接于乙基（-C₂H₅）上"
+    },
+    "molecularGeometry": {
+      "vi": "Tứ diện tại hai nguyên tử Cacbon (sp³) và góc gập tại nguyên tử Oxy (~108,9°)",
+      "en": "Tetrahedral at both carbons (sp³) and bent geometry around oxygen (~108.9°)",
+      "zh": "两个碳原子均呈四面体构型（sp³杂化），氧原子呈折线形（约 108.9°）"
+    },
+    "polarity": {
+      "vi": "Dung môi protic phân cực trung bình-mạnh (ε ≈ 24,5 ở 25 °C), vừa hòa tan chất phân cực vừa hòa tan nhiều chất hữu cơ",
+      "en": "Moderately polar protic solvent (ε ≈ 24.5 at 25 °C), dissolving both polar and many organic solutes",
+      "zh": "极性质子溶剂（25 °C 时介电常数 ε ≈ 24.5），兼具水溶性和良好有机溶解性"
+    }
+  },
+  "properties": {
+    "molarMass": 46.069,
+    "appearance": {
+      "vi": "Chất lỏng trong suốt không màu, dễ bay hơi, mùi thơm đặc trưng của cồn",
+      "en": "Clear colorless volatile liquid with a characteristic vinous alcoholic odor",
+      "zh": "无色透明易挥发液体，具有特征性醇香酒味"
+    },
+    "density": {
+      "vi": "0,7893 g/mL (100% tinh khiết) / 0,7908 g/mL (99,5%) ở 20 °C",
+      "en": "0.7893 g/mL (100% pure) / 0.7908 g/mL (99.5%) at 20 °C",
+      "zh": "0.7893 g/mL（100%纯）/ 0.7908 g/mL（99.5%，20 °C）"
+    },
+    "meltingPoint": {
+      "vi": "-114,1 °C",
+      "en": "-114.1 °C",
+      "zh": "-114.1 °C"
+    },
+    "boilingPoint": {
+      "vi": "78,37 °C (tinh khiết); 78,15 °C (hỗn hợp đẳng phí 95,6% w/w)",
+      "en": "78.37 °C (anhydrous); 78.15 °C (95.6% w/w azeotrope)",
+      "zh": "78.37 °C（无水）；78.15 °C（95.6% w/w 共沸物）"
+    },
+    "solubilityInWater": {
+      "vi": "Tan vô hạn trong nước, gây co thể tích rõ rệt (~3,6% ở tỷ lệ 50:50 theo thể tích) và tỏa nhiệt nhẹ (~10,2 kJ/mol ở vô cùng loãng)",
+      "en": "Completely miscible with water with noticeable volume contraction (~3.6% for 50:50 v/v) and mild heat release (~10.2 kJ/mol)",
+      "zh": "与水以任意比例混溶，伴随明显体积收缩（50:50 体积比混溶时约收缩 3.6%）和轻微放热（约 10.2 kJ/mol）"
+    },
+    "ph": {
+      "vi": "Trung tính (~7,0 trong nước)",
+      "en": "Neutral (~7.0 in water)",
+      "zh": "中性（水溶液中约 7.0）"
+    },
+    "vaporPressure": {
+      "vi": "5,95 kPa ở 20 °C",
+      "en": "5.95 kPa at 20 °C",
+      "zh": "5.95 kPa（20 °C）"
+    },
+    "flashPoint": {
+      "vi": "13 °C (cốc kín, cồn khan); ~16,6 °C (cồn 95%); ~21 °C (cồn 70% w/w)",
+      "en": "13 °C (closed cup, anhydrous); ~16.6 °C (95%); ~21 °C (70% w/w)",
+      "zh": "13 °C（闭杯，无水）；约 16.6 °C（95%）；约 21 °C（70% w/w）"
+    },
+    "explosiveLimits": {
+      "vi": "3,3 – 19,0% thể tích trong không khí",
+      "en": "3.3 – 19.0% vol in air",
+      "zh": "空气中爆炸极限：3.3 – 19.0%（体积分数）"
+    }
+  },
+  "commercialGrades": {
+    "commonConcentrations": [
+      {
+        "label": {
+          "vi": "Cồn sát khuẩn 70% w/w (~76,9% v/v)",
+          "en": "Disinfectant Ethanol 70% w/w (~76.9% v/v)",
+          "zh": "消毒乙醇 70% w/w（约 76.9% v/v）"
+        },
+        "massPercent": 70,
+        "molarityApprox": 13.18,
+        "densityAt20C": 0.8677
+      },
+      {
+        "label": {
+          "vi": "Cồn công nghiệp / đẳng phí 95% w/w (~96,8% v/v)",
+          "en": "Industrial / Rectified Ethanol 95% w/w (~96.8% v/v)",
+          "zh": "工业/精馏乙醇 95% w/w（约 96.8% v/v）"
+        },
+        "massPercent": 95,
+        "molarityApprox": 16.58,
+        "densityAt20C": 0.8042
+      },
+      {
+        "label": {
+          "vi": "Ethanol khan / tinh khiết 99,5% w/w",
+          "en": "Anhydrous / Absolute Ethanol 99.5% w/w",
+          "zh": "无水乙醇 99.5% w/w"
+        },
+        "massPercent": 99.5,
+        "molarityApprox": 17.08,
+        "densityAt20C": 0.7908
+      }
+    ],
+    "purityGrades": [
+      {
+        "grade": "Absolute / AR (≥ 99.5%)",
+        "description": {
+          "vi": "Cần kiểm tra theo SDS của nhà cung cấp (tinh khiết phân tích, lưu ý có chứa chất biến tính nếu là cồn công nghiệp)",
+          "en": "Verify per supplier SDS (analytical grade; check whether denatured for industrial supply)",
+          "zh": "请以供应商SDS为准（分析纯级；工业用需核对是否含变性剂）"
+        }
+      },
+      {
+        "grade": "95–96% v/v & 70% Sanitizing",
+        "description": {
+          "vi": "Cần kiểm tra theo SDS của nhà cung cấp (tiêu chuẩn dược điển hoặc công nghiệp sạch)",
+          "en": "Verify per supplier SDS (pharmacopeial or cleanroom industrial grade)",
+          "zh": "请以供应商SDS为准（药典级或工业洁净级）"
+        }
+      }
+    ],
+    "standards": ["GB/T 678-2002", "TCVN 7043:2013", "USP / Ph.Eur. Ethanol"],
+    "conversionTable": [
+      { "massPercent": 10, "densityGPerMl": 0.9819, "gPerL": 98.2, "molPerL": 2.13 },
+      { "massPercent": 40, "densityGPerMl": 0.9352, "gPerL": 374.1, "molPerL": 8.12 },
+      { "massPercent": 70, "densityGPerMl": 0.8677, "gPerL": 607.4, "molPerL": 13.18 },
+      { "massPercent": 95, "densityGPerMl": 0.8042, "gPerL": 764.0, "molPerL": 16.58 },
+      { "massPercent": 99.5, "densityGPerMl": 0.7908, "gPerL": 786.8, "molPerL": 17.08 }
+    ]
+  },
+  "dilutionParams": {
+    "maxCommercialMassPercent": 100,
+    "maxCommercialMolarity": 17.15,
+    "molarHeatOfDilutionKjPerMol": 10.2,
+    "additionOrder": "solute_to_water",
+    "additionOrderRule": {
+      "vi": "Rót ethanol vào nước khử khoáng và lưu ý HIỆN TƯỢNG CO THỂ TÍCH (ví dụ 500 mL ethanol + 500 mL nước chỉ thu ~964 mL dung dịch); cần cân khối lượng hoặc định mức bằng bình định mức sau khi làm nguội về 20 °C.",
+      "en": "Add ethanol to demineralized water and account for VOLUME CONTRACTION (e.g., 500 mL ethanol + 500 mL water yields ~964 mL); weigh by mass or make up to mark in a volumetric flask after cooling to 20 °C.",
+      "zh": "将乙醇加入去离子水中并注意体积收缩效应（如 500 mL 乙醇 + 500 mL 水混合后总体积仅约 964 mL）；应按质量配制或冷却至 20 °C 后用容量瓶定容。"
+    },
+    "recommendedContainers": {
+      "vi": "Thủy tinh borosilicate, thép không gỉ 304/316 hoặc can HDPE cấp thực phẩm/hóa chất có nối đất khi chiết rót dung tích lớn",
+      "en": "Borosilicate glass, 304/316 stainless steel, or chemical/food-grade HDPE containers with grounding for large drums",
+      "zh": "硼硅玻璃、304/316 不锈钢或食品/化工级 HDPE 容器（大桶分装需静电接地）"
+    },
+    "incompatibleContainers": {
+      "vi": "Nhựa PS, PVC mềm dễ giòn nứt theo thời gian và kim loại nhôm ở nhiệt độ cao",
+      "en": "Polystyrene (PS), plasticized PVC (crazes/hardens over time), and hot aluminum",
+      "zh": "聚苯乙烯（PS）、增塑 PVC（易脆裂）及高温下的铝材"
+    },
+    "requiresFumeHood": false,
+    "requiresIceBathThresholdDeltaT": 30,
+    "requiredPpeIds": ["goggles", "gloves_nitrile", "labcoat"]
+  },
+  "industrialProduction": {
+    "processName": {
+      "vi": "Lên men sinh khối tinh bột/đường hoặc hydrat hóa etilen công nghiệp",
+      "en": "Biomass Fermentation or Industrial Ethylene Hydration",
+      "zh": "生物质发酵法或工业乙烯水合法制乙醇"
+    },
+    "feedstocks": {
+      "vi": "Sinh khối đường/tinh bột (mía, sắn, ngô) hoặc khí etilen (C₂H₄) và nước (H₂O)",
+      "en": "Sugar/starch biomass (sugarcane, cassava, corn) or ethylene (C₂H₄) and water (H₂O)",
+      "zh": "糖类/淀粉生物质（甘蔗、木薯、玉米）或乙烯（C₂H₄）与水（H₂O）"
+    },
+    "overallEquation": "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂  (hoặc C₂H₄ + H₂O → C₂H₅OH)",
+    "blockDiagramSteps": [
+      {
+        "stepTitle": {
+          "vi": "1. Đường hóa và lên men (hoặc hydrat hóa)",
+          "en": "1. Saccharification and Fermentation (or Hydration)",
+          "zh": "1. 糖化与发酵（或水合反应）"
+        },
+        "description": {
+          "vi": "Chuyển hóa nguyên liệu sinh khối thành dịch cồn loãng nhờ nấm men hoặc phản ứng cộng nước vào etilen.",
+          "en": "Converts biomass sugars into dilute ethanol broth via yeast fermentation, or hydrates ethylene feedstock.",
+          "zh": "利用酵母将糖类发酵为稀乙醇醪液，或由乙烯水合生成乙醇。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "2. Chưng cất tinh luyện & tách nước",
+          "en": "2. Rectification Distillation and Dehydration",
+          "zh": "2. 精馏与脱水"
+        },
+        "description": {
+          "vi": "Chưng cất thu cồn đẳng phí 95–96% và tách nước bằng rây phân tử để đạt cồn khan ≥ 99,5%.",
+          "en": "Distills to 95–96% azeotropic ethanol and dehydrates via molecular sieves to achieve ≥99.5% anhydrous grade.",
+          "zh": "精馏得到 95–96% 共沸乙醇，再经分子筛脱水获得 ≥99.5% 无水乙醇。"
+        }
+      }
+    ],
+    "economicSignificance": {
+      "vi": "Là dung môi đa dụng sạch ít độc nhất trong nhóm rượu công nghiệp, trụ cột của ngành dược phẩm, thực phẩm, mỹ phẩm, sát khuẩn y tế và nhiên liệu sinh học E5/E10.",
+      "en": "The least toxic versatile industrial alcohol solvent, underpinning pharmaceuticals, food/cosmetics, medical disinfection, and E5/E10 biofuels.",
+      "zh": "工业醇类中毒性最低的多用途溶剂，是医药、食品、化妆品、医疗消毒及生物燃料的重要支柱。"
+    }
+  },
+  "applications": {
+    "byIndustry": [
+      {
+        "industry": {
+          "vi": "Y tế, dược phẩm & phòng sạch",
+          "en": "Healthcare, Pharmaceuticals & Cleanrooms",
+          "zh": "医疗卫生、制药及洁净室"
+        },
+        "role": {
+          "vi": "Pha cồn sát khuẩn 70° diệt khuẩn tối ưu (nồng độ 70% thấm qua màng tế bào vi khuẩn hiệu quả hơn cồn 96°)",
+          "en": "Formulating 70% disinfectant (70% penetrates bacterial cell walls more effectively than 96% without instant protein coagulation)",
+          "zh": "配制 70% 消毒乙醇（70% 浓度比 96% 更易穿透细菌细胞膜实现彻底灭活）"
+        }
+      },
+      {
+        "industry": {
+          "vi": "Thực phẩm, mỹ phẩm & phòng thí nghiệm QC",
+          "en": "Food, Cosmetics & QC Laboratories",
+          "zh": "食品、化妆品及质检实验室"
+        },
+        "role": {
+          "vi": "Dung môi chiết xuất hương liệu, chuẩn độ chỉ thị và pha dung dịch rửa dụng cụ thủy tinh",
+          "en": "Flavor/botanical extraction solvent, titration indicator solvent, and glassware rinsing",
+          "zh": "香精植物萃取溶剂、滴定指示剂溶剂及玻璃仪器清洗"
+        }
+      }
+    ],
+    "vietnamAndDongNaiContext": {
+      "vi": "Tại Đồng Nai, nhiều nhà máy sản xuất nhiên liệu sinh học (Tùng Lâm / Xuân Lộc từ sắn lát), thực phẩm – đồ uống (Biên Hòa, Amata) và dược – mỹ phẩm sử dụng etanol 70% và 96% để sát khuẩn dây chuyền và chiết xuất.",
+      "en": "In Dong Nai, bio-ethanol producers, food-and-beverage plants (Bien Hoa, Amata), and pharmaceutical/cosmetic facilities widely utilize 70% and 96% ethanol for line sanitization and extraction.",
+      "zh": "在同奈省，木薯生物乙醇厂、食品饮料企业（边和、Amata 园区）及医药化妆品厂广泛使用 70% 和 96% 乙醇进行产线消毒和萃取。"
+    }
+  },
+  "degradationAndStorage": {
+    "mechanism": {
+      "vi": "Ethanol khan (99,5%) có tính hút ẩm mạnh, nhanh chóng hút hơi ẩm không khí và hạ dần nồng độ; đồng thời dễ bay hơi làm sai lệch tỷ lệ pha nếu nắp hở.",
+      "en": "Anhydrous ethanol (99.5%) is strongly hygroscopic, rapidly absorbing ambient humidity and dropping in assay; volatile evaporation also alters mixture strength if unsealed.",
+      "zh": "无水乙醇（99.5%）吸湿性强，易吸收空气水分导致含量下降；若未密闭亦会快速挥发。"
+    },
+    "visualSigns": {
+      "vi": "Không đổi màu; kiểm tra bằng cồn kế (tỷ trọng kế) hoặc khúc xạ kế thấy tỷ trọng tăng nhẹ so với chuẩn.",
+      "en": "No color change; detected by alcoholmeter (hydrometer) or refractometer showing increased density/water content.",
+      "zh": "无颜色变化；可通过酒精计（密度计）或折光仪测得密度上升。"
+    },
+    "acceleratingFactors": {
+      "vi": "Độ ẩm không khí cao, mở nắp lâu, bảo quản gần nguồn nhiệt.",
+      "en": "High ambient humidity, prolonged open caps, or storage near heat sources.",
+      "zh": "空气湿度大、长期敞口或靠近热源存放。"
+    },
+    "storageInstructions": {
+      "vi": "Đậy kín nắp ngay sau khi dùng, bảo quản trong tủ/kho mát phòng chống cháy nổ (< 25–30 °C), thông gió tốt, tránh xa nguồn tia lửa điện và chất oxy hóa.",
+      "en": "Re-cap tightly immediately after use; store in a cool, ventilated flammable-storage cabinet/room (< 25–30 °C) away from ignition sources and oxidizers.",
+      "zh": "使用后立即拧紧瓶盖，存于阴凉通风防爆柜/库房（< 25–30 °C），远离点火源及氧化剂。"
+    },
+    "shelfLife": {
+      "vi": "Cần kiểm tra theo SDS của nhà cung cấp (thường 24–36 tháng nếu bảo quản kín)",
+      "en": "Verify per supplier SDS (typically 24–36 months in sealed storage)",
+      "zh": "请以供应商SDS为准（密封条件下通常为 24–36 个月）"
+    }
+  },
+  "operationalRisks": [
+    {
+      "mistake": {
+        "vi": "Pha cồn 70° bằng cách lấy 700 mL cồn 100% + 300 mL nước mà bỏ qua co thể tích hoặc dùng cồn 96° như cồn 100%",
+        "en": "Preparing 70% ethanol by blindly mixing 700 mL + 300 mL water without accounting for volume contraction or source %",
+        "zh": "配制 70% 乙醇时直接按 700 mL 乙醇 + 300 mL 水混合而忽略体积收缩及原液实际浓度"
+      },
+      "consequence": {
+        "vi": "Tổng thể tích thực tế nhỏ hơn 1000 mL và sai lệch nồng độ sát khuẩn/phân tích; đặc biệt lưu ý phân biệt % v/v (độ cồn) và % w/w.",
+        "en": "Actual total volume is less than 1000 mL and target concentration deviates; % v/v vs % w/w confusion causes assay errors.",
+        "zh": "实际总体积小于 1000 mL 且最终浓度偏离，同时易混淆体积分数（% v/v）与质量分数（% w/w）。"
+      },
+      "correctWay": {
+        "vi": "Tính toán theo bảng quy đổi tỷ trọng ở 20 °C hoặc định mức bằng bình định mức sau khi dung dịch nguội.",
+        "en": "Calculate using the 20 °C density conversion table or make up to volume in a volumetric flask after cooling.",
+        "zh": "使用 20 °C 密度换算表按质量计算，或待冷却后用容量瓶准确补水定容。"
+      }
+    },
+    {
+      "mistake": {
+        "vi": "Xịt phun sương cồn 70–96% gần bếp đốt, công tắc điện không phòng nổ hoặc hàn cắt",
+        "en": "Spraying 70–96% ethanol mist near burners, non-explosion-proof switches, or welding work",
+        "zh": "在明火、普通电器开关或动火作业附近大量喷洒 70–96% 酒精"
+      },
+      "consequence": {
+        "vi": "Sương cồn và hơi etanol bắt lửa chớp cháy bao trùm cực nhanh gây bỏng diện rộng và cháy lan.",
+        "en": "Aerosolized ethanol and vapor flash-ignite instantaneously, causing widespread burns and fire propagation.",
+        "zh": "酒精气溶胶与蒸气极易发生闪燃爆燃，导致大面积烧伤及火灾蔓延。"
+      },
+      "correctWay": {
+        "vi": "Chỉ lau ẩm bằng khăn thấm cồn trong khu vực thông gió, cách ly hoàn toàn nguồn nhiệt/tia lửa.",
+        "en": "Wipe surfaces with ethanol-dampened cloths in ventilated areas completely free of ignition sources.",
+        "zh": "在通风良好且彻底隔离火源的区域内使用浸润抹布擦拭消毒，避免大面积喷雾。"
+      }
+    }
+  ],
+  "incompatibilitySummary": [
+    {
+      "targetGroup": {
+        "vi": "Chất oxy hóa mạnh (KMnO₄, HNO₃ đặc, H₂O₂ đậm đặc, NaOCl, CrO₃)",
+        "en": "Strong oxidizers (KMnO₄, conc. HNO₃, conc. H₂O₂, NaOCl, CrO₃)",
+        "zh": "强氧化剂（高锰酸钾、浓硝酸、浓过氧化氢、次氯酸钠、三氧化铬）"
+      },
+      "hazardWarning": {
+        "vi": "Gây phản ứng oxy hóa tỏa nhiệt mạnh, có thể bốc cháy hoặc nổ; với NaOCl có thể tạo cloroform độc hại.",
+        "en": "Causes vigorous exothermic oxidation, fire/explosion hazard; with NaOCl may form toxic chloroform.",
+        "zh": "引发剧烈氧化放热反应甚至起火爆炸；与次氯酸钠反应可能产生有毒氯仿。"
+      }
+    },
+    {
+      "targetGroup": {
+        "vi": "Kim loại kiềm (Na, K) và chất khử nước mạnh",
+        "en": "Alkali metals (Na, K) and strong dehydrating halides",
+        "zh": "碱金属（钠、钾）及强酰氯/卤化物"
+      },
+      "hazardWarning": {
+        "vi": "Sinh khí hydro dễ cháy nổ và nhiệt lượng lớn kích cháy hơi cồn.",
+        "en": "Generates flammable hydrogen gas and heat sufficient to ignite ethanol vapor.",
+        "zh": "放出易燃氢气并大量放热，足以引燃乙醇蒸气。"
+      }
+    }
+  ],
+  "safety": {
+    "mandatoryPpe": {
+      "vi": "Kính bảo hộ chống văng bắn, găng tay nitrile hoặc butyl, áo choàng phòng thí nghiệm chống tĩnh điện.",
+      "en": "Chemical safety goggles, nitrile or butyl gloves, anti-static lab coat.",
+      "zh": "防化学护目镜、丁腈或丁基橡胶手套、防静电实验服。"
+    },
+    "ventilationAndEmergencyEquipment": {
+      "vi": "Thông gió chung tốt hoặc tủ hút khi đun/pha lượng lớn; vòi rửa mắt khẩn cấp gần khu vực thao tác.",
+      "en": "Good general exhaust ventilation or fume hood for large transfers; nearby emergency eyewash.",
+      "zh": "良好的全面排风或大量操作时使用通风橱；附近配备紧急洗眼器。"
+    },
+    "firstAid": {
+      "eye": {
+        "vi": "Rửa mắt ngay bằng nước sạch tối thiểu 15 phút, tháo kính áp tròng nếu dễ thực hiện.",
+        "en": "Rinse eyes immediately with water for at least 15 minutes; remove contact lenses if easy to do.",
+        "zh": "立即用清水冲洗眼睛至少 15 分钟，如戴隐形眼镜可方便取出则取出。"
+      },
+      "skin": {
+        "vi": "Rửa với nước sạch; thay quần áo thấm đẫm cồn ngay để tránh nguy cơ bắt lửa.",
+        "en": "Wash with water; immediately remove ethanol-soaked clothing to eliminate ignition hazard.",
+        "zh": "用清水冲洗；立即脱去被酒精浸湿的衣物以防起火危险。"
+      },
+      "inhalation": {
+        "vi": "Đưa ra nơi thoáng khí nếu cảm thấy chóng mặt hoặc buồn ngủ.",
+        "en": "Move to fresh air if dizziness or drowsiness develops.",
+        "zh": "如感头晕或嗜睡，迅速转移至空气新鲜处。"
+      },
+      "ingestion": {
+        "vi": "Cồn công nghiệp thường chứa chất biến tính (như methanol hoặc MEK) — KHÔNG được uống; nếu nuốt phải, súc miệng và gọi cấp cứu ngay kèm thông tin SDS.",
+        "en": "Industrial ethanol is often denatured (e.g., with methanol or MEK)—NEVER ingest; if swallowed, rinse mouth and seek urgent medical help with SDS details.",
+        "zh": "工业乙醇常含变性剂（如甲醇或丁酮）——严禁饮用；若误服请漱口并携带 SDS 立即就医。"
+      }
+    },
+    "spillResponse": {
+      "vi": "Dập tắt mọi nguồn lửa, thông gió; lượng nhỏ lau bằng khăn ướt nước hoặc cát/chất thấm trơ, tránh xả cồn đậm đặc thẳng vào cống thoát nước kín.",
+      "en": "Eliminate ignition sources and ventilate; absorb small spills with inert absorbent pads/sand; avoid flushing concentrated ethanol into enclosed sewers.",
+      "zh": "消除火源并通风；小量泄漏用惰性吸附材料吸收，严禁将高浓度乙醇直接冲入密闭下水道。"
+    },
+    "wasteAndQcvn": {
+      "vi": "Dung môi thải thu gom riêng vào can dung môi hữu cơ không halogen để xử lý CTNH; dung dịch loãng xử lý sinh học đạt COD/BOD theo QCVN 40:2021/BTNMT.",
+      "en": "Collect waste ethanol in non-halogenated organic solvent drums for hazardous waste disposal; dilute streams treated biologically to meet QCVN 40:2021/BTNMT COD/BOD limits.",
+      "zh": "废乙醇应收集于非卤代有机废液桶内交危废处置；低浓度废水经生化处理符合 QCVN 40:2021/BTNMT 后排放。"
+    },
+    "fireProtection": {
+      "vi": "Dùng bọt chữa cháy kháng cồn (AR-AFFF), bình CO₂, bột khô hoặc nước phun sương số lượng lớn để làm loãng và hạ nhiệt.",
+      "en": "Use alcohol-resistant foam (AR-AFFF), CO₂, dry chemical, or large water spray to dilute and cool.",
+      "zh": "使用抗溶性泡沫（AR-AFFF）、二氧化碳、干粉或大量雾状水稀释降温灭火。"
+    },
+    "occupationalExposureLimits": {
+      "twa": {
+        "vi": "1000 mg/m³ (QCVN 03:2019/BYT: TWA 1000 mg/m³, ~530 ppm)",
+        "en": "1000 mg/m³ (QCVN 03:2019/BYT TWA 1000 mg/m³; ACGIH TLV-STEL 1000 ppm)",
+        "zh": "1000 mg/m³（QCVN 03:2019/BYT TWA 限值；ACGIH TLV-STEL 1000 ppm）"
+      },
+      "stel": {
+        "vi": "3000 mg/m³ (QCVN 03:2019/BYT: STEL 3000 mg/m³)",
+        "en": "3000 mg/m³ (QCVN 03:2019/BYT STEL 3000 mg/m³)",
+        "zh": "3000 mg/m³（QCVN 03:2019/BYT STEL 限值）"
+      },
+      "referenceStandard": "QCVN 03:2019/BYT & ACGIH TLV"
+    }
+  },
+  "vietnamLegal": {
+    "classification": {
+      "vi": "Chất lỏng dễ cháy nhóm H225; quản lý theo Luật Hóa chất 69/2025/QH15 và quy định an toàn PCCC kho dung môi dễ cháy.",
+      "en": "Flammable liquid (H225); regulated under Chemical Law 69/2025/QH15 and Vietnam flammable-solvent fire safety rules.",
+      "zh": "易燃液体（H225）；受第 69/2025/QH15 号化学品法及易燃溶剂消防安全法规监管。"
+    },
+    "legalBasis": [
+      "Luật Hóa chất số 69/2025/QH15",
+      "Nghị định 24/2026/NĐ-CP",
+      "Nghị định 25/2026/NĐ-CP",
+      "Nghị định 26/2026/NĐ-CP",
+      "QCVN 03:2019/BYT"
+    ],
+    "importDeclaration": {
+      "vi": "Khai báo hóa chất nhập khẩu (nếu thuộc danh mục hóa chất công nghiệp khai báo theo Nghị định 24/2026/NĐ-CP & 26/2026/NĐ-CP, HS 2207.10.00).",
+      "en": "Import declaration applies when listed in industrial chemical schedules under Decrees 24/2026/ND-CP & 26/2026/ND-CP (HS 2207.10.00).",
+      "zh": "按第 24/2026/NĐ-CP 及 26/2026/NĐ-CP 号议定附表要求办理进口申报（HS 2207.10.00）。"
+    },
+    "licensingAndControl": {
+      "vi": "Kho chứa dung môi phải đáp ứng khoảng cách an toàn PCCC, nối đất tĩnh điện và trang bị phương tiện chữa cháy phù hợp; đối với cồn công nghiệp/biến tính lưu ý quy định quản lý cồn và thuế tiêu thụ đặc biệt nếu chưa biến tính.",
+      "en": "Storage facilities require fire-safety compliance, static grounding, and proper fire suppression; undenatured ethanol also faces alcohol/excise controls.",
+      "zh": "储罐与仓库须符合消防防爆规范及静电接地要求；未变性乙醇还受酒精及特别消费税法规监管。"
+    },
+    "mixtureThreshold": {
+      "vi": "Hỗn hợp chứa ethanol ≥ 50% thường kích ứng mắt mức 2 (H319); điểm chớp cháy xác định mức độ dễ cháy (nhóm 2 nếu FP < 23 °C, nhóm 3 nếu 23–60 °C) theo Nghị định 24/2026/NĐ-CP.",
+      "en": "Mixtures ≥50% ethanol commonly trigger Eye Irrit. 2 (H319); flammability category depends on closed-cup flash point under Decree 24/2026/ND-CP.",
+      "zh": "含乙醇 ≥ 50% 的混合物通常具眼刺激 2 类危害（H319）；易燃等级依据闭杯闪点及第 24/2026/NĐ-CP 号议定确定。"
+    },
+    "legalVerifiedAt": "2026-12-26"
+  },
+  "updatedAt": "2026-12-26",
+  "nguon": [
+    {
+      "name": "PubChem Compound Summary for CID 702 (Ethanol)",
+      "refId": "CID 702",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/702"
+    },
+    {
+      "name": "IFA GESTIS Substance Database (Ethanol, CAS 64-17-5)",
+      "refId": "GESTIS 010720",
+      "url": "https://gestis-database.dguv.de/data?name=010720"
+    },
+    {
+      "name": "ILO / WHO ICSC 0044 - Ethanol",
+      "refId": "ICSC 0044",
+      "url": "https://www.ilo.org/dyn/icsc/showcard.display?p_card_id=0044"
+    }
+  ]
+}

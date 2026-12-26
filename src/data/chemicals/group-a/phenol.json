@@ -1,0 +1,603 @@
+{
+  "id": "phenol",
+  "group": "A",
+  "dataCompleteness": "scaffold",
+  "category": "organic_solvent",
+  "aqueousDilutionSupported": true,
+  "aqueousDilutionNote": {
+    "vi": "Phenol có độ tan hạn chế trong nước ở 20°C (~8,3 g/100 mL, tương đương ~7,7% kl/kl); ở nồng độ cao hơn nhưng dưới 66°C sẽ tách thành hai pha lỏng (hòa tan hoàn toàn trên 66°C). Pha loãng nước đồng nhất ở nhiệt độ phòng chỉ áp dụng đến ~7,7–8% kl/kl.",
+    "en": "Phenol has limited solubility in water at 20°C (~8.3 g/100 mL, ~7.7% w/w); between ~7.7% and ~70% below 66°C it forms a two-phase liquid mixture (completely miscible above 66°C). Homogeneous ambient aqueous dilution is valid up to ~7.7–8% w/w.",
+    "zh": "苯酚在20°C时水中溶解度有限（约8.3 g/100 mL，约7.7% w/w）；在66°C以下超过该浓度会形成两相液体（66°C以上完全混溶）。常温均相水溶液稀释仅在约7.7–8% w/w以内有效。"
+  },
+  "identity": {
+    "name": {
+      "vi": "Phenol (Axit carbolic)",
+      "en": "Phenol (Carbolic Acid)",
+      "zh": "苯酚 (石炭酸)"
+    },
+    "chineseGb": {
+      "hanzi": "苯酚",
+      "pinyin": "běnfēn",
+      "gbStandardRef": "GB/T 339-2001; GB 12268-2012"
+    },
+    "iupacName": "phenol",
+    "tradeNames": {
+      "vi": ["Phenol", "Axit carbolic", "Phenol tinh thể", "Phenol lỏng 88–90%"],
+      "en": ["Phenol", "Carbolic acid", "Hydroxybenzene", "Liquefied phenol"],
+      "zh": ["苯酚", "石炭酸", "羟基苯"]
+    },
+    "formula": "C6H6O",
+    "formulaDisplay": "C₆H₅OH",
+    "smiles": "Oc1ccccc1",
+    "pubchemCid": 996,
+    "cas": "108-95-2",
+    "hsCode": "2907.11.00",
+    "unNumber": "UN 1671 (rắn) / UN 2312 (nóng chảy) / UN 2821 (dung dịch)",
+    "ghs": {
+      "signalWord": "danger",
+      "pictograms": ["GHS05", "GHS06", "GHS08"],
+      "hStatements": [
+        {
+          "code": "H301",
+          "text": {
+            "vi": "Ngộ độc nếu nuốt phải.",
+            "en": "Toxic if swallowed.",
+            "zh": "吞咽会中毒。"
+          }
+        },
+        {
+          "code": "H311",
+          "text": {
+            "vi": "Ngộ độc khi tiếp xúc với da (hấp thu qua da rất nhanh).",
+            "en": "Toxic in contact with skin (rapid dermal absorption).",
+            "zh": "皮肤接触会中毒（极易经皮吸收）。"
+          }
+        },
+        {
+          "code": "H331",
+          "text": {
+            "vi": "Ngộ độc nếu hít phải.",
+            "en": "Toxic if inhaled.",
+            "zh": "吸入会中毒。"
+          }
+        },
+        {
+          "code": "H314",
+          "text": {
+            "vi": "Gây bỏng da nghiêm trọng và tổn thương mắt nặng.",
+            "en": "Causes severe skin burns and eye damage.",
+            "zh": "造成严重皮肤灼伤和眼损伤。"
+          }
+        },
+        {
+          "code": "H341",
+          "text": {
+            "vi": "Nghi ngờ gây khuyết tật di truyền.",
+            "en": "Suspected of causing genetic defects.",
+            "zh": "怀疑可导致遗传性缺陷。"
+          }
+        },
+        {
+          "code": "H373",
+          "text": {
+            "vi": "Có thể gây tổn thương cơ quan (thận, gan, hệ thần kinh) khi phơi nhiễm kéo dài hoặc lặp lại.",
+            "en": "May cause damage to organs through prolonged or repeated exposure.",
+            "zh": "长期或反复接触可能对器官（肾、肝、神经系统）造成损害。"
+          }
+        }
+      ],
+      "pStatements": [
+        {
+          "code": "P201",
+          "text": {
+            "vi": "Đọc hướng dẫn an toàn chuyên biệt trước khi sử dụng.",
+            "en": "Obtain special instructions before use.",
+            "zh": "使用前取得专用说明。"
+          }
+        },
+        {
+          "code": "P260",
+          "text": {
+            "vi": "Không hít bụi/khói/khí/sương/hơi.",
+            "en": "Do not breathe dust/fume/gas/mist/vapours/spray.",
+            "zh": "不要吸入粉尘/烟/气体/烟雾/蒸气/喷雾。"
+          }
+        },
+        {
+          "code": "P280",
+          "text": {
+            "vi": "Đeo găng tay bảo hộ, quần áo bảo hộ, kính và tấm che mặt toàn phần.",
+            "en": "Wear protective gloves/protective clothing/eye protection/face protection.",
+            "zh": "穿戴防护手套/防护服/防护眼镜/防护面罩。"
+          }
+        },
+        {
+          "code": "P301+P310",
+          "text": {
+            "vi": "NẾU NUỐT PHẢI: Gọi ngay trung tâm chống độc hoặc cấp cứu y tế.",
+            "en": "IF SWALLOWED: Immediately call a POISON CENTER/doctor.",
+            "zh": "如误吞咽：立即呼叫解毒中心/医生。"
+          }
+        },
+        {
+          "code": "P303+P361+P353",
+          "text": {
+            "vi": "NẾU DÍNH DA: Cởi bỏ ngay quần áo nhiễm bẩn. Rửa sạch bằng PEG-300/400 (nếu có) hoặc xối nước liên tục.",
+            "en": "IF ON SKIN: Take off immediately all contaminated clothing. Decontaminate with PEG-300/400 or rinse thoroughly with water.",
+            "zh": "如皮肤接触：立即脱掉所有受污染衣物，使用PEG-300/400擦洗或用大量清水冲洗。"
+          }
+        }
+      ]
+    }
+  },
+  "structure": {
+    "svg2dPath": "structures/2d/phenol.svg",
+    "sdf3dPath": "structures/3d/phenol.sdf",
+    "bondType": {
+      "vi": "Vòng thơm liên hợp sp² gắn trực tiếp nhóm hydroxyl phenol (-OH) phân cực",
+      "en": "Conjugated sp² aromatic ring directly bonded to a polar phenolic hydroxyl (-OH) group",
+      "zh": "sp²共轭苯环与极性酚羟基（-OH）直接相连"
+    },
+    "molecularGeometry": {
+      "vi": "Vòng benzen phẳng lục giác; góc liên kết C–O–H dạng gấp khúc (~109°)",
+      "en": "Planar hexagonal aromatic ring with bent C–O–H angle (~109°)",
+      "zh": "平面六元芳环，C–O–H键角为折线型（约109°）"
+    },
+    "polarity": {
+      "vi": "Hợp chất thơm phân cực có khả năng tạo liên kết hydro (momen lưỡng cực ~1,45 D; axit yếu pKa ≈ 9,95)",
+      "en": "Polar protic aromatic compound capable of hydrogen bonding (dipole moment ~1.45 D; weak acid pKa ≈ 9.95)",
+      "zh": "极性芳香族化合物，可形成氢键（偶极矩约1.45 D；弱酸性 pKa ≈ 9.95）"
+    }
+  },
+  "properties": {
+    "molarMass": 94.11,
+    "appearance": {
+      "vi": "Tinh thể hình kim hoặc khối kết tinh màu trắng/không màu (ngả hồng hoặc đỏ khi tiếp xúc không khí và ánh sáng); dạng lỏng ~88–90% nhớt nhẹ",
+      "en": "Colorless to white crystalline mass/needles (turns pink or red upon air/light exposure); or colorless-to-pink viscous liquefied phenol (~88–90%)",
+      "zh": "无色或白色针状结晶（暴露于空气和光照下变粉红或红色）；液化苯酚（88–90%）为微黏稠液体"
+    },
+    "density": {
+      "vi": "1,071 g/mL ở 25°C (rắn); ~1,065 g/mL (phenol lỏng 88–90% ở 20°C)",
+      "en": "1.071 g/mL at 25°C (solid); ~1.065 g/mL (liquefied 88–90% at 20°C)",
+      "zh": "1.071 g/mL (25°C，固体)；约1.065 g/mL（88–90%液化苯酚，20°C）"
+    },
+    "meltingPoint": {
+      "vi": "40,5 °C (phenol khan tinh khiết)",
+      "en": "40.5 °C (pure anhydrous phenol)",
+      "zh": "40.5 °C（纯无水苯酚）"
+    },
+    "boilingPoint": {
+      "vi": "181,7 °C",
+      "en": "181.7 °C",
+      "zh": "181.7 °C"
+    },
+    "solubilityInWater": {
+      "vi": "Tan hạn chế ở 20°C (~8,3 g/100 mL, ~7,7% kl/kl); hòa tan hoàn toàn ở >66°C",
+      "en": "Limited solubility at 20°C (~8.3 g/100 mL, ~7.7% w/w); completely miscible above 66°C",
+      "zh": "20°C时有限溶解（约8.3 g/100 mL，约7.7% w/w）；66°C以上完全混溶"
+    },
+    "ph": {
+      "vi": "~5,0 – 6,0 trong dung dịch nước (axit yếu, pKa = 9,95)",
+      "en": "~5.0 – 6.0 in aqueous solution (weak acid, pKa = 9.95)",
+      "zh": "水溶液中 pH 约 5.0–6.0（弱酸性，pKa = 9.95）"
+    },
+    "vaporPressure": {
+      "vi": "0,047 kPa (0,35 mmHg) ở 20°C",
+      "en": "0.047 kPa (0.35 mmHg) at 20°C",
+      "zh": "0.047 kPa (0.35 mmHg, 20°C)"
+    },
+    "flashPoint": {
+      "vi": "79 °C (cốc kín)",
+      "en": "79 °C (closed cup)",
+      "zh": "79 °C（闭杯）"
+    },
+    "explosiveLimits": {
+      "vi": "1,7% – 8,6% (theo thể tích trong không khí)",
+      "en": "1.7% – 8.6% (v/v in air)",
+      "zh": "1.7% – 8.6%（空气中体积分数）"
+    }
+  },
+  "commercialGrades": {
+    "commonConcentrations": [
+      {
+        "label": {
+          "vi": "Phenol tinh thể công nghiệp 99%",
+          "en": "99% Crystalline Phenol",
+          "zh": "99% 结晶苯酚"
+        },
+        "massPercent": 99,
+        "molarityApprox": 11.27,
+        "densityAt20C": 1.071
+      },
+      {
+        "label": {
+          "vi": "Phenol lỏng 89% (pha sẵn ~10–12% nước)",
+          "en": "89% Liquefied Phenol (with ~10–12% water)",
+          "zh": "89% 液化苯酚（含10–12%水）"
+        },
+        "massPercent": 89,
+        "molarityApprox": 10.07,
+        "densityAt20C": 1.065
+      },
+      {
+        "label": {
+          "vi": "Dung dịch nước 5% kl/kl",
+          "en": "5% w/w Aqueous Solution",
+          "zh": "5% 苯酚水溶液"
+        },
+        "massPercent": 5,
+        "molarityApprox": 0.53,
+        "densityAt20C": 1.004
+      }
+    ],
+    "purityGrades": [
+      {
+        "grade": "Crystalline Technical ≥99.0%",
+        "description": {
+          "vi": "Tinh thể rắn dùng cho tổng hợp nhựa phenolic, bisphenol A và caprolactam (GB/T 339).",
+          "en": "Solid crystalline grade for phenolic resins, bisphenol A, and caprolactam synthesis (GB/T 339).",
+          "zh": "工业结晶级，用于酚醛树脂、双酚A及己内酰胺生产（GB/T 339）。"
+        }
+      },
+      {
+        "grade": "Liquefied Phenol ~88–90%",
+        "description": {
+          "vi": "Dạng lỏng ở nhiệt độ phòng nhờ bổ sung ~10–12% nước, thuận tiện cân đong trong phòng thí nghiệm.",
+          "en": "Liquid at ambient temperature via ~10–12% water addition for convenient lab dispensing.",
+          "zh": "加入约10–12%水分使其在室温下保持液态，便于实验室取用。"
+        }
+      }
+    ],
+    "standards": ["GB/T 339", "GB 12268", "ASTM D2439"],
+    "conversionTable": [
+      { "massPercent": 2, "densityGPerMl": 1.001, "gPerL": 20.02, "molPerL": 0.21 },
+      { "massPercent": 5, "densityGPerMl": 1.004, "gPerL": 50.2, "molPerL": 0.53 },
+      { "massPercent": 7.5, "densityGPerMl": 1.006, "gPerL": 75.45, "molPerL": 0.8 },
+      { "massPercent": 89, "densityGPerMl": 1.065, "gPerL": 947.85, "molPerL": 10.07 },
+      { "massPercent": 99, "densityGPerMl": 1.071, "gPerL": 1060.29, "molPerL": 11.27 }
+    ]
+  },
+  "dilutionParams": {
+    "maxCommercialMassPercent": 99,
+    "maxCommercialMolarity": 11.27,
+    "molarHeatOfDilutionKjPerMol": 12.9,
+    "additionOrder": "solute_to_water",
+    "additionOrderRule": {
+      "vi": "Cho từ từ phenol lỏng (hoặc cân tinh thể) vào nước trong tủ hút; chỉ pha loãng dung dịch nước đồng nhất tối đa ~7,7% kl/kl ở 20°C.",
+      "en": "Add liquefied phenol (or weighed crystals) slowly to water inside a fume hood; keep ambient aqueous solutions ≤7.7% w/w at 20°C to avoid phase separation.",
+      "zh": "在通风橱内将液化苯酚或称量结晶缓慢加入水中；常温下均相水溶液浓度应控制在≤7.7% w/w。"
+    },
+    "recommendedContainers": {
+      "vi": "Thủy tinh hổ phách (tránh sáng), thép không gỉ 316 hoặc bình HDPE chuyên dụng theo SDS.",
+      "en": "Amber borosilicate glass (light-protected), 316 stainless steel, or compatible HDPE per supplier SDS.",
+      "zh": "避光棕色玻璃瓶、316不锈钢或符合SDS要求的专用高密度聚乙烯容器。"
+    },
+    "incompatibleContainers": {
+      "vi": "Nhựa PVC, polycarbonate (PC), polystyrene, đồng, kẽm và nhôm (khi có nhiệt hoặc ẩm).",
+      "en": "PVC, polycarbonate (PC), polystyrene, copper, zinc, and aluminum (especially with heat or moisture).",
+      "zh": "PVC、聚碳酸酯（PC）、聚苯乙烯以及铜、锌、铝等金属容器（尤其在受热或含水时）。"
+    },
+    "requiresFumeHood": true,
+    "requiresIceBathThresholdDeltaT": 15,
+    "requiredPpeIds": ["goggles", "faceshield", "gloves_butyl", "labcoat", "apron", "respirator", "fumehood"]
+  },
+  "industrialProduction": {
+    "processName": {
+      "vi": "Quy trình Cumene (Quy trình Hock)",
+      "en": "Cumene Process (Hock Process)",
+      "zh": "异丙苯法（霍克法）"
+    },
+    "feedstocks": {
+      "vi": "Benzen (C₆H₆), propen (C₃H₆) và không khí/oxy (O₂)",
+      "en": "Benzene (C₆H₆), propene (C₃H₆), and oxygen/air (O₂)",
+      "zh": "苯（C₆H₆）、丙烯（C₃H₆）及空气/氧气（O₂）"
+    },
+    "overallEquation": "C₆H₆ + CH₃CH=CH₂ + O₂ → C₆H₅OH + (CH₃)₂CO",
+    "blockDiagramSteps": [
+      {
+        "stepTitle": {
+          "vi": "1. Ankyl hóa benzen tạo cumene",
+          "en": "1. Benzene Alkylation to Cumene",
+          "zh": "1. 苯烷基化生成异丙苯"
+        },
+        "description": {
+          "vi": "Phản ứng giữa benzen và propen tạo nguyên liệu trung gian cumene.",
+          "en": "Reaction of benzene with propene to produce the cumene intermediate.",
+          "zh": "苯与丙烯发生烷基化反应生成中间体异丙苯。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "2. Oxy hóa cumene thành cumene hydroperoxit",
+          "en": "2. Oxidation to Cumene Hydroperoxide",
+          "zh": "2. 异丙苯氧化制过氧化氢异丙苯"
+        },
+        "description": {
+          "vi": "Oxy hóa cumene bằng không khí tạo cumene hydroperoxit (CHP).",
+          "en": "Air oxidation of cumene to form cumene hydroperoxide (CHP).",
+          "zh": "异丙苯经空气氧化生成过氧化氢异丙苯（CHP）。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "3. Phân cắt axit tạo phenol và axeton",
+          "en": "3. Acid Cleavage to Phenol and Acetone",
+          "zh": "3. 酸催化分解生成苯酚与丙酮"
+        },
+        "description": {
+          "vi": "Phân cắt cumene hydroperoxit thu đồng thời phenol và axeton đồng sản phẩm.",
+          "en": "Cleavage of cumene hydroperoxide yielding phenol and co-product acetone.",
+          "zh": "过氧化氢异丙苯裂解同时生成苯酚与副产丙酮。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "4. Trung hòa & chưng cất tinh chế",
+          "en": "4. Neutralization & Distillation Purification",
+          "zh": "4. 中和与精馏提纯"
+        },
+        "description": {
+          "vi": "Tách riêng axeton, tạp chất nặng và thu hồi phenol tinh khiết ≥99%.",
+          "en": "Separation of acetone and heavy ends to recover ≥99% purified phenol.",
+          "zh": "分离丙酮及重组分，精馏得到纯度≥99%的成品苯酚。"
+        }
+      }
+    ],
+    "economicSignificance": {
+      "vi": "Chiếm đa số sản lượng phenol toàn cầu nhờ tạo đồng thời hai hóa chất nền tảng giá trị cao là phenol và axeton.",
+      "en": "Accounts for the majority of global phenol output by co-producing two foundational industrial chemicals: phenol and acetone.",
+      "zh": "占据全球苯酚主要产能，一次反应同步联产苯酚和丙酮两种大宗基础化工原料。"
+    }
+  },
+  "applications": {
+    "byIndustry": [
+      {
+        "industry": {
+          "vi": "Nhựa nhiệt rắn phenolic & ván ép gỗ công nghiệp",
+          "en": "Phenolic Resins & Wood Composite Adhesives",
+          "zh": "酚醛树脂及人造板胶粘剂"
+        },
+        "role": {
+          "vi": "Tổng hợp nhựa phenol-formaldehyd (PF) làm keo dán chịu ẩm cho ván ép, vật liệu ma sát và đúc khuôn.",
+          "en": "Synthesis of phenol-formaldehyde (PF) moisture-resistant resins for plywood, friction materials, and molding.",
+          "zh": "用于合成耐水型酚醛树脂（PF），作胶合板胶粘剂、摩擦材料及模塑料。"
+        }
+      },
+      {
+        "industry": {
+          "vi": "Hóa chất kỹ thuật & phòng thí nghiệm sinh học phân tử",
+          "en": "Polymer Precursors & Molecular Biology Reagents",
+          "zh": "工程塑料前体及分子生物学试剂"
+        },
+        "role": {
+          "vi": "Sản xuất bisphenol A (nhựa epoxy/polycarbonate) và tách chiết axit nucleic (phenol/chloroform) ở quy mô phòng thí nghiệm.",
+          "en": "Feedstock for bisphenol A (epoxy/polycarbonate) and laboratory nucleic acid extraction.",
+          "zh": "用于生产双酚A（环氧树脂/聚碳酸酯）及实验室核酸提取试剂。"
+        }
+      }
+    ],
+    "vietnamAndDongNaiContext": {
+      "vi": "Được sử dụng trong các nhà máy sản xuất keo dán gỗ chịu nước, nhựa phenolic, sơn cách điện và linh kiện công nghiệp tại Đồng Nai và khu vực kinh tế trọng điểm phía Nam.",
+      "en": "Utilized in waterproof wood-resin plants, phenolic molding, insulating varnishes, and industrial manufacturing across Dong Nai and Southern Vietnam.",
+      "zh": "应用于同奈省及越南南部重点经济区的防水木器胶、酚醛树脂、绝缘漆及工业制造企业。"
+    }
+  },
+  "degradationAndStorage": {
+    "mechanism": {
+      "vi": "Oxy hóa chậm khi tiếp xúc không khí, oxy và tia UV tạo các sản phẩm quinon/phenoquinon có màu hồng đỏ.",
+      "en": "Slow oxidation upon exposure to air, oxygen, and UV light forming colored quinone and phenoquinone species.",
+      "zh": "接触空气、氧气及紫外光照后缓慢氧化，生成粉红或红色的醌类及酚醌类衍生物。"
+    },
+    "visualSigns": {
+      "vi": "Tinh thể trắng hoặc dung dịch không màu chuyển sang màu hồng, đỏ sẫm hoặc nâu.",
+      "en": "White crystals or clear liquid turning pink, dark red, or brown.",
+      "zh": "白色结晶或无色液体逐渐变为粉红色、暗红色或棕色。"
+    },
+    "acceleratingFactors": {
+      "vi": "Ánh nắng trực tiếp, nhiệt độ cao, tiếp xúc không khí ẩm và tạp chất ion sắt/đồng.",
+      "en": "Direct sunlight, elevated temperature, humid air exposure, and trace iron/copper contamination.",
+      "zh": "阳光直射、高温、潮湿空气接触及微量铁、铜离子杂质。"
+    },
+    "storageInstructions": {
+      "vi": "Bảo quản trong bao bì tối màu kín khí, nơi khô mát có thông gió tốt, tránh ánh sáng trực tiếp và tách biệt hoàn toàn với chất oxy hóa mạnh và bazơ.",
+      "en": "Store in airtight dark/light-resistant containers in a cool, dry, well-ventilated area away from sunlight, oxidizers, and strong bases.",
+      "zh": "密封避光储存于阴凉、干燥、通风良好的库房，远离阳光、强氧化剂及强碱。"
+    },
+    "shelfLife": {
+      "vi": "12–24 tháng trong bao bì kín tránh sáng (cần kiểm tra màu sắc và chỉ tiêu theo SDS nhà cung cấp).",
+      "en": "12–24 months in sealed light-protected packaging (verify color and assay per supplier SDS).",
+      "zh": "避光密封包装保质期12–24个月（请以供应商SDS及色度检测为准）。"
+    }
+  },
+  "operationalRisks": [
+    {
+      "mistake": {
+        "vi": "Chủ quan khi dính phenol lên da vì không thấy đau rát ngay lập tức.",
+        "en": "Ignoring minor skin contact with phenol because immediate sharp pain is absent.",
+        "zh": "因皮肤沾染苯酚后未立即感到剧痛而掉以轻心。"
+      },
+      "consequence": {
+        "vi": "Phenol gây tê cục bộ đầu mút thần kinh rồi thấm cực nhanh qua da gây ngộ độc toàn thân nghiêm trọng (rối loạn nhịp tim, suy thận, trụy hô hấp).",
+        "en": "Phenol numbs local nerve endings while rapidly absorbing systemically, causing fatal cardiac arrhythmias, renal damage, and CNS depression.",
+        "zh": "苯酚会麻痹局部神经末梢并迅速经皮肤吸收引发严重全身中毒（心律失常、肾损伤及中枢抑制）。"
+      },
+      "correctWay": {
+        "vi": "Cởi bỏ ngay đồ nhiễm bẩn, khử nhiễm tức thì bằng PEG-300/PEG-400 (hoặc xả nước mạnh liên tục nếu không có PEG) và chuyển đi cấp cứu y tế ngay.",
+        "en": "Immediately strip contaminated garments, decontaminate with PEG-300/PEG-400 (or copious continuous water if unavailable), and call emergency medical care.",
+        "zh": "立即脱去污染衣物，用PEG-300/400（无条件时立即用大量流动清水）持续清洗并立刻送医抢救。"
+      }
+    },
+    {
+      "mistake": {
+        "vi": "Gia nhiệt làm tan chảy phenol tinh thể trực tiếp bằng ngọn lửa trần hoặc gia nhiệt quá mức không có tủ hút.",
+        "en": "Melting solid crystalline phenol over an open flame or overheating outside a fume hood.",
+        "zh": "在通风橱外用明火直接加热或过度加热融化固态苯酚。"
+      },
+      "consequence": {
+        "vi": "Phát tán hơi phenol độc hại đậm đặc gây bỏng đường hô hấp, ngộ độc cấp và nguy cơ bắt cháy trên điểm chớp cháy 79°C.",
+        "en": "Releases dense toxic phenol vapors causing inhalation poisoning and fire risk above the 79°C flash point.",
+        "zh": "产生高浓度有毒苯酚蒸气导致吸入中毒，且超过79°C闪点时存在火灾风险。"
+      },
+      "correctWay": {
+        "vi": "Sử dụng bể ổn nhiệt gián tiếp (nhiệt độ vừa đủ trên 45°C trong tủ hút) hoặc dùng sẵn phenol lỏng 88–90%.",
+        "en": "Use controlled indirect warm water bath in a fume hood or purchase pre-liquefied 88–90% phenol.",
+        "zh": "在通风橱内使用受控间接水浴温和融化，或直接选用88–90%液化苯酚。"
+      }
+    },
+    {
+      "mistake": {
+        "vi": "Pha dung dịch nước phenol ở 15–20% tại nhiệt độ phòng 20°C.",
+        "en": "Preparing 15–20% aqueous phenol solutions at 20°C room temperature.",
+        "zh": "在20°C室温下配制15–20%的苯酚水溶液。"
+      },
+      "consequence": {
+        "vi": "Dung dịch tách thành pha nước loãng ở trên và lớp phenol bão hòa đậm đặc lắng xuống đáy, gây nguy hiểm khi hút nhầm lớp đáy.",
+        "en": "Forms two phases with a dense concentrated phenol-rich bottom layer, risking accidental pipetting of corrosive concentrated phenol.",
+        "zh": "发生分层，底部析出高浓度苯酚相，移液时极易误吸高腐蚀性浓缩苯酚。"
+      },
+      "correctWay": {
+        "vi": "Giới hạn nồng độ dung dịch nước ở nhiệt độ phòng ≤7,7% kl/kl hoặc giữ đồng nhất ở nhiệt độ kiểm soát theo quy trình.",
+        "en": "Keep ambient aqueous phenol solutions ≤7.7% w/w or follow validated co-solvent/temperature-controlled protocols.",
+        "zh": "常温水溶液配制浓度控制在≤7.7% w/w，或按经验证的共溶剂/控温规程操作。"
+      }
+    }
+  ],
+  "incompatibilitySummary": [
+    {
+      "targetGroup": {
+        "vi": "Chất oxy hóa mạnh (HNO₃, H₂O₂ đậm đặc, KMnO₄, hypochlorite)",
+        "en": "Strong oxidizers (HNO₃, concentrated H₂O₂, KMnO₄, hypochlorites)",
+        "zh": "强氧化剂（硝酸、浓双氧水、高锰酸钾、次氯酸盐）"
+      },
+      "hazardWarning": {
+        "vi": "Nguy cơ phản ứng oxy hóa tỏa nhiệt dữ dội, cháy nổ hoặc tạo khói độc.",
+        "en": "Risk of violent exothermic oxidation, fire, explosion, or toxic fumes.",
+        "zh": "存在剧烈放热氧化、火灾爆炸或释放有毒烟雾风险。"
+      }
+    },
+    {
+      "targetGroup": {
+        "vi": "Axit mạnh và kiềm mạnh nóng, hợp chất halogen hóa phản ứng mạnh",
+        "en": "Strong mineral acids, hot strong alkalis, and reactive halogenating agents",
+        "zh": "强无机酸、热强碱及活性卤化剂"
+      },
+      "hazardWarning": {
+        "vi": "Phản ứng tỏa nhiệt mạnh, ăn mòn thiết bị và giải phóng hơi độc kích ứng.",
+        "en": "Causes strong exothermic reactions, equipment corrosion, and toxic irritating vapor release.",
+        "zh": "引起强烈放热反应、设备腐蚀并释放有毒刺激性蒸气。"
+      }
+    }
+  ],
+  "safety": {
+    "mandatoryPpe": {
+      "vi": "Kính bảo hộ kín kết hợp tấm che mặt toàn phần, găng tay cao su butyl hoặc neoprene (khuyến nghị đeo hai lớp), tạp dề chống hóa chất, áo choàng và thao tác bắt buộc trong tủ hút.",
+      "en": "Chemical goggles plus full face shield, butyl or neoprene gloves (double-gloving recommended), chemical apron, lab coat, and mandatory fume hood use.",
+      "zh": "密封防溅护目镜配全面罩、丁基或氯丁橡胶手套（建议双层佩戴）、防化围裙、实验服，且必须在通风橱内操作。"
+    },
+    "ventilationAndEmergencyEquipment": {
+      "vi": "Tủ hút khí độc hiệu suất cao, bộ dụng cụ khử nhiễm PEG-300/400 đặt ngay tại khu vực làm việc, vòi tắm khẩn cấp và bồn rửa mắt.",
+      "en": "High-efficiency fume hood, emergency PEG-300/400 skin decontamination kit staged at point of use, safety shower, and eyewash station.",
+      "zh": "高效排风通风橱、操作点就近配备PEG-300/400皮肤洗消包、紧急淋浴及洗眼装置。"
+    },
+    "firstAid": {
+      "eye": {
+        "vi": "Rửa mắt ngay dưới vòi nước sạch liên tục ít nhất 15–30 phút (không dùng PEG nhỏ mắt trừ khi có chỉ định y khoa đặc biệt) và chuyển đi cấp cứu nhãn khoa ngay.",
+        "en": "Flush eyes immediately with copious running water for at least 15–30 minutes and obtain emergency ophthalmic medical attention.",
+        "zh": "立即用大量流动清水冲洗眼睛至少15–30分钟并立即送眼科急诊。"
+      },
+      "skin": {
+        "vi": "Cởi ngay quần áo/giày nhiễm phenol. Dùng gạc thấm PEG-300 hoặc PEG-400 lau rửa kỹ liên tục trong ít nhất 15 phút (hoặc xối nước cực mạnh liên tục nếu không có PEG; tránh rửa ít nước gây loang rộng), sau đó cấp cứu y tế khẩn cấp do nguy cơ ngộ độc toàn thân nhanh.",
+        "en": "Remove contaminated clothing immediately. Swab and wash thoroughly with PEG-300 or PEG-400 (polyethylene glycol) for at least 15 minutes (or flush continuously with copious high-flow water if PEG is unavailable — avoid small amounts of water that spread phenol), then seek emergency medical care for systemic toxicity.",
+        "zh": "立即脱去污染衣物。使用聚乙二醇（PEG-300或PEG-400）反复擦洗至少15分钟（无PEG时立即用大量高速流动清水持续冲洗，切忌少量水冲洗导致扩散），并因经皮剧毒吸收风险立即送医急救。"
+      },
+      "inhalation": {
+        "vi": "Di chuyển nạn nhân ra nơi thoáng khí, giữ yên tĩnh, theo dõi nhịp tim và hô hấp; gọi cấp cứu ngay.",
+        "en": "Move victim to fresh air, keep calm and warm, monitor breathing and pulse, and call emergency medical services.",
+        "zh": "将患者移至空气新鲜处静卧保暖，密切监测呼吸和心率并立即呼叫急救。"
+      },
+      "ingestion": {
+        "vi": "KHÔNG gây nôn. Cho súc miệng nhẹ nếu còn tỉnh và chuyển ngay đến bệnh viện cấp cứu chống độc.",
+        "en": "Do NOT induce vomiting. Rinse mouth gently if conscious and transport immediately for emergency toxicology care.",
+        "zh": "严禁催吐。若神志清醒可轻柔漱口，并立即送医院进行中毒急救。"
+      }
+    },
+    "spillResponse": {
+      "vi": "Cô lập khu vực, đeo đầy đủ PPE chống thấm và mặt nạ phòng hơi hữu cơ, thu gom bằng vật liệu thấm hút trơ (đất sét/vermiculite) vào thùng CTNH kín dán nhãn độc; không xả xuống cống.",
+      "en": "Isolate spill zone, wear full impervious PPE and organic-vapor respirator, absorb with inert sorbent (vermiculite/clay) into sealed hazardous waste drums; never flush to drains.",
+      "zh": "隔离泄漏区，穿戴全套防化服及有机蒸气防毒面具，用惰性吸附材料吸收后密封装入危险废物容器，严禁冲入下水道。"
+    },
+    "wasteAndQcvn": {
+      "vi": "Nước thải nhiễm phenol có độc tính sinh thái rất cao và gây mùi khét khi clo hóa; phải xử lý triệt để đạt giới hạn phenol tổng theo QCVN 40:2021/BTNMT trước khi xả thải hoặc giao đơn vị CTNH xử lý.",
+      "en": "Phenol-contaminated wastewater is highly ecotoxic and forms chlorophenols during chlorination; treat to meet QCVN 40:2021/BTNMT limits or dispose via licensed hazardous waste contractors.",
+      "zh": "含酚废水具有极高生态毒性，且氯化处理会产生氯酚恶臭；须处理达到QCVN 40:2021/BTNMT限值或交由有资质危废单位处置。"
+    },
+    "fireProtection": {
+      "vi": "Chất lỏng/rắn cháy được (điểm chớp cháy 79°C) tỏa khói phenol rất độc khi cháy. Dùng CO₂, bột khô, bọt chống cồn hoặc sương nước làm mát từ xa.",
+      "en": "Combustible solid/liquid (flash point 79°C) emitting toxic phenol fumes in fire. Use CO₂, dry chemical, alcohol-resistant foam, or water spray from upwind.",
+      "zh": "可燃固体/液体（闪点79°C），火灾时释放剧毒苯酚烟雾。使用二氧化碳、干粉、抗溶性泡沫或上风向水雾灭火。"
+    },
+    "occupationalExposureLimits": {
+      "twa": {
+        "vi": "5 ppm (19 mg/m³) [Cảnh báo hấp thu qua da - Skin] — đối chiếu QCVN 03:2019/BYT",
+        "en": "5 ppm (19 mg/m³) [Skin] (OSHA PEL / NIOSH REL / ACGIH TLV-TWA)",
+        "zh": "5 ppm (19 mg/m³) [皮]（OSHA PEL / NIOSH REL / ACGIH TLV-TWA，对照QCVN 03:2019/BYT）"
+      },
+      "stel": {
+        "vi": "Giới hạn trần 15 phút: 15,6 ppm (60 mg/m³) [NIOSH Ceiling]",
+        "en": "15.6 ppm (60 mg/m³) [15-min Ceiling, NIOSH REL]",
+        "zh": "15.6 ppm (60 mg/m³) [15分钟最高容许浓度，NIOSH REL]"
+      },
+      "referenceStandard": "NIOSH REL / ACGIH TLV / OSHA PEL / QCVN 03:2019/BYT"
+    }
+  },
+  "vietnamLegal": {
+    "classification": {
+      "vi": "Hóa chất độc hại nguy hiểm cao (độc cấp tính nhóm 3, ăn mòn, nghi ngờ đột biến) thuộc danh mục hóa chất phải khai báo và kiểm soát chặt chẽ an toàn theo Luật Hóa chất 69/2025/QH15.",
+      "en": "High-hazard toxic and corrosive chemical subject to mandatory declaration and strict safety management under Vietnam Chemical Law 69/2025/QH15.",
+      "zh": "越南《化学品法》69/2025/QH15项下须申报并实施严格安全管控的高毒腐蚀性危险化学品。"
+    },
+    "legalBasis": [
+      "Luật Hóa chất 69/2025/QH15",
+      "Nghị định 24/2026/NĐ-CP",
+      "Nghị định 25/2026/NĐ-CP",
+      "Nghị định 26/2026/NĐ-CP"
+    ],
+    "importDeclaration": {
+      "vi": "Bắt buộc khai báo hóa chất nhập khẩu qua Cổng thông tin một cửa quốc gia và đính kèm SDS tiếng Việt đầy đủ theo Nghị định 26/2026/NĐ-CP.",
+      "en": "Mandatory import chemical declaration via the National Single Window with compliant Vietnamese SDS under Decree 26/2026/ND-CP.",
+      "zh": "须依据26/2026/NĐ-CP号议定通过国家单一窗口完成进口申报并附规范越文SDS。"
+    },
+    "licensingAndControl": {
+      "vi": "Cơ sở sản xuất, kinh doanh và sử dụng phải tuân thủ điều kiện an toàn hóa chất, lập phiếu kiểm soát mua bán hóa chất độc (nếu thuộc diện kiểm soát) và phương án ứng phó sự cố theo Nghị định 25/2026/NĐ-CP và 26/2026/NĐ-CP.",
+      "en": "Facilities must meet chemical safety licensing/storage conditions, maintain toxic chemical control slips where applicable, and establish spill response plans under Decrees 25/2026/ND-CP and 26/2026/ND-CP.",
+      "zh": "生产、经营和使用单位须满足化学品安全条件，按规定建立毒害品流向控制记录及应急预案。"
+    },
+    "mixtureThreshold": {
+      "vi": "Cần kiểm tra ngưỡng phân loại nguy hại hỗn hợp chứa phenol (≥1%–≥3% gây ăn mòn/độc hại theo GHS) và ngưỡng miễn trừ theo Nghị định 24/2026/NĐ-CP và SDS nhà cung cấp.",
+      "en": "Check phenol mixture GHS classification cut-offs (typically ≥1%–≥3%) and statutory thresholds under Decree 24/2026/ND-CP and supplier SDS.",
+      "zh": "请按24/2026/NĐ-CP号议定及供应商SDS核查含苯酚混合物的GHS分类与管控阈值。"
+    },
+    "legalVerifiedAt": "2026-12-26"
+  },
+  "updatedAt": "2026-12-26",
+  "nguon": [
+    {
+      "name": "PubChem Compound Summary — Phenol (CID 996)",
+      "refId": "CID 996",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/996"
+    },
+    {
+      "name": "NIOSH Pocket Guide to Chemical Hazards — Phenol",
+      "refId": "CAS 108-95-2",
+      "url": "https://www.cdc.gov/niosh/npg/npgd0493.html"
+    },
+    {
+      "name": "PRC National Standard GB/T 339-2001 & GB 12268-2012",
+      "refId": "GB/T 339-2001"
+    },
+    {
+      "name": "Luật Hóa chất 69/2025/QH15 & QCVN 40:2021/BTNMT",
+      "refId": "69/2025/QH15"
+    }
+  ]
+}

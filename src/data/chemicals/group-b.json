@@ -1,0 +1,520 @@
+[
+  {
+    "id": "cyanide-compounds",
+    "group": "B",
+    "name": {
+      "vi": "Hợp chất Xyanua (Natri xyanua, Kali xyanua, Axit xyanhyđric)",
+      "en": "Cyanide compounds (Sodium cyanide, Potassium cyanide, Hydrogen cyanide)",
+      "zh": "氰化物（氰化钠、氰化钾、氰化氢）"
+    },
+    "chineseGb": {
+      "hanzi": "氰化物（氰化钠、氰化钾、氰化氢）",
+      "pinyin": "Qínghuàwù (Qīnghuànà, Qīnghuàjiǎ, Qīnghuàqīng)",
+      "gbStandardRef": "GB 12268 / GB 30000.18"
+    },
+    "representativeFormulas": [
+      "NaCN",
+      "KCN",
+      "HCN"
+    ],
+    "casExamples": [
+      "143-33-9",
+      "151-50-8",
+      "74-90-8"
+    ],
+    "ghsPictograms": [
+      "GHS06",
+      "GHS09"
+    ],
+    "vietnamLegalStatus": {
+      "vi": "Hóa chất cần kiểm soát đặc biệt (Nhóm B — kiểm soát nghiêm ngặt xuất nhập khẩu, mua bán, tồn trữ, phiếu kiểm soát và cấp phép chuyên ngành) theo Luật Hóa chất 69/2025/QH15 và Nghị định 24/2026/NĐ-CP.",
+      "en": "Specially controlled hazardous chemical (strict licensing, import/export permits, controlled-purchase logbooks, and end-user tracking) under Chemical Law 69/2025/QH15 and Decree 24/2026/ND-CP.",
+      "zh": "特别管控危险化学品（依据越南《化学品法》69/2025/QH15 及第 24/2026/NĐ-CP 号议定，对进出口、购销、储存及最终用途实施严格许可与流向追踪）。"
+    },
+    "legalBasis": [
+      "Luật Hóa chất số 69/2025/QH15",
+      "Nghị định số 24/2026/NĐ-CP",
+      "Nghị định số 25/2026/NĐ-CP",
+      "Nghị định số 26/2026/NĐ-CP"
+    ],
+    "hazardSummary": {
+      "vi": "Độc tính cấp cực mạnh: ion CN- ức chế enzyme cytochrome c oxidase trong ty thể, làm tế bào mất khả năng sử dụng oxy gây ngừng hô hấp tế bào và tử vong nhanh chóng. Tiếp xúc với axit hoặc độ ẩm cao giải phóng khí HCN cực độc, dễ gây ngộ độc hàng loạt và ô nhiễm nguồn nước nghiêm trọng.",
+      "en": "Extreme acute systemic toxicity: the cyanide ion (CN-) potently inhibits mitochondrial cytochrome c oxidase, blocking cellular oxygen utilization and causing rapid histotoxic hypoxia and fatality. Contact with acids or moisture liberates lethal hydrogen cyanide gas and poses severe aquatic toxicity hazards.",
+      "zh": "极强急性毒性：氰根离子（CN-）抑制线粒体细胞色素 c 氧化酶，阻断细胞利用氧气并迅速导致细胞内窒息死亡；遇酸或潮湿环境可释放剧毒氰化氢气体，并造成严重水体污染。"
+    },
+    "legitimateAuthorizedUses": {
+      "vi": "Chỉ được phép sử dụng tại các cơ sở có giấy phép hợp lệ trong công nghiệp xi mạ kim loại quý/kỹ thuật, tuyển nổi khai thác vàng–bạc có kiểm soát khép kín, xử lý nhiệt luyện thép chuyên dụng và tổng hợp trung gian dược phẩm–hóa chất.",
+      "en": "Authorized strictly for licensed facilities in precious-metal and technical electroplating, closed-loop gold/silver ore leaching, specialized metal heat treatment, and licensed pharmaceutical/chemical intermediate synthesis.",
+      "zh": "仅限持证单位在合规条件下用于贵金属及精密电镀、闭环金银矿浸出冶金、特种金属热处理以及受控医药化工中间体生产。"
+    },
+    "controlRationale": {
+      "vi": "Liều gây tử vong rất thấp, nguy cơ thất thoát gây đầu độc, tai nạn khí độc HCN trong công nghiệp và thảm họa sinh thái thủy sinh nếu không kiểm soát chặt chẽ chuỗi cung ứng và chứng từ mua bán.",
+      "en": "Extremely low lethal dose, high potential for poisoning misuse, industrial HCN gas release incidents, and catastrophic aquatic contamination require strict end-to-end chain-of-custody control.",
+      "zh": "致死剂量极低，存在投毒滥用、工业场所氰化氢中毒事故及水生生态灾难的高风险，因此必须实施全链条闭环流向管控。"
+    },
+    "legalVerifiedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "nguon": [
+      {
+        "name": "Luật Hóa chất 69/2025/QH15 & Nghị định 24, 25, 26/2026/NĐ-CP",
+        "refId": "69/2025/QH15",
+        "url": "https://chinhphu.vn"
+      },
+      {
+        "name": "PubChem — Sodium cyanide (CID 8929) & Hydrogen cyanide (CID 768)",
+        "refId": "CID 8929 / CAS 143-33-9",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Sodium-cyanide"
+      },
+      {
+        "name": "PRC GB 12268 & GB 30000.18",
+        "refId": "GB 12268",
+        "note": "Chinese dangerous goods classification and acute toxicity labeling standard"
+      }
+    ]
+  },
+  {
+    "id": "mercury-compounds",
+    "group": "B",
+    "name": {
+      "vi": "Thủy ngân và hợp chất thủy ngân (Hg, HgCl2...)",
+      "en": "Mercury and mercury compounds (Hg, HgCl2, etc.)",
+      "zh": "汞及汞化合物（金属汞、氯化汞等）"
+    },
+    "chineseGb": {
+      "hanzi": "汞及汞化合物",
+      "pinyin": "Gǒng jí gǒng huàhéwù",
+      "gbStandardRef": "GB 12268 / GB 30000.18"
+    },
+    "representativeFormulas": [
+      "Hg",
+      "HgCl2",
+      "HgO"
+    ],
+    "casExamples": [
+      "7439-97-6",
+      "7487-94-7",
+      "21908-53-2"
+    ],
+    "ghsPictograms": [
+      "GHS06",
+      "GHS08",
+      "GHS09"
+    ],
+    "vietnamLegalStatus": {
+      "vi": "Hóa chất kiểm soát đặc biệt và thuộc lộ trình hạn chế/loại bỏ nghiêm ngặt theo Công ước Minamata về thủy ngân, Luật Hóa chất 69/2025/QH15 và Nghị định 24/2026/NĐ-CP.",
+      "en": "Specially controlled hazardous chemical subject to strict phase-down and licensing restrictions under the Minamata Convention on Mercury, Chemical Law 69/2025/QH15, and Decree 24/2026/ND-CP.",
+      "zh": "特别管控化学品，依据《关于汞的水俣公约》、越南《化学品法》69/2025/QH15 及第 24/2026/NĐ-CP 号议定实行严格许可与淘汰削减管理。"
+    },
+    "legalBasis": [
+      "Luật Hóa chất số 69/2025/QH15",
+      "Nghị định số 24/2026/NĐ-CP",
+      "Nghị định số 26/2026/NĐ-CP",
+      "Công ước Minamata về Thủy ngân"
+    ],
+    "hazardSummary": {
+      "vi": "Độc thần kinh, độc thận và tích lũy sinh học bền vững: hơi thủy ngân kim loại hấp thu nhanh qua phổi gây tổn thương hệ thần kinh trung ương; muối thủy ngân (như HgCl2) gây hoại tử thận cấp. Trong môi trường nước, thủy ngân chuyển hóa thành methylthủy ngân tích tụ theo chuỗi thức ăn và gây dị tật thai nhi.",
+      "en": "Severe neurotoxin, nephrotoxin, and persistent bioaccumulative pollutant: elemental mercury vapor is readily absorbed via inhalation damaging the central nervous system, while soluble salts (e.g., HgCl2) cause acute renal necrosis. Aquatic methylation forms methylmercury that biomagnifies in food chains and harms fetal development.",
+      "zh": "强神经毒物、肾毒物及持久性生物蓄积污染物：金属汞蒸气易经呼吸道吸收损害中枢神经系统，可溶性汞盐（如氯化汞）可致急性肾衰竭；进入水体后易甲基化形成甲基汞并沿食物链富集，危害胎儿发育。"
+    },
+    "legitimateAuthorizedUses": {
+      "vi": "Hạn chế tối đa; chỉ cấp phép đặc biệt cho một số thiết bị đo chuẩn hiệu chuẩn phòng thí nghiệm, chuẩn phân tích COD/hóa nghiệm kín hoặc các ngoại lệ còn hiệu lực theo Công ước Minamata với thu hồi chất thải nguy hại khép kín.",
+      "en": "Severely restricted; authorized only under special permits for specialized laboratory reference calibration, closed analytical standards, and narrow Minamata Convention exemptions with mandatory hazardous-waste recovery.",
+      "zh": "受到严格限制；仅在专项许可下用于少数实验室基准校准仪器、受控检测标准及《水俣公约》保留豁免用途，并须对含汞废物实施闭环回收处置。"
+    },
+    "controlRationale": {
+      "vi": "Không phân hủy sinh học trong tự nhiên, tích lũy sinh học lâu dài gây bệnh Minamata và tồn tại cam kết quốc tế bắt buộc loại bỏ dần khỏi sản xuất công nghiệp và sản phẩm tiêu dùng.",
+      "en": "Non-biodegradable environmental persistence, irreversible biomagnification (Minamata disease), and binding international treaty obligations require strict supply prohibition and phase-out.",
+      "zh": "在自然界中不可降解并长期生物富集，可引发严重环境与健康公害（水俣病），同时受国际公约强制削减淘汰约束。"
+    },
+    "legalVerifiedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "nguon": [
+      {
+        "name": "Luật Hóa chất 69/2025/QH15 & Nghị định 24, 26/2026/NĐ-CP",
+        "refId": "69/2025/QH15",
+        "url": "https://chinhphu.vn"
+      },
+      {
+        "name": "UNEP Minamata Convention on Mercury",
+        "refId": "Minamata Convention",
+        "url": "https://minamataconvention.org"
+      },
+      {
+        "name": "PubChem — Mercury (CID 23931) & Mercuric chloride (CID 24085)",
+        "refId": "CID 23931 / CAS 7439-97-6",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Mercury"
+      }
+    ]
+  },
+  {
+    "id": "chlorine-gas",
+    "group": "B",
+    "name": {
+      "vi": "Khí Clo (Clo hóa lỏng Cl2)",
+      "en": "Chlorine gas (Liquefied chlorine, Cl2)",
+      "zh": "氯（液氯 / 氯气）"
+    },
+    "chineseGb": {
+      "hanzi": "氯（液氯）",
+      "pinyin": "Lǜ (Yèlǜ)",
+      "gbStandardRef": "GB 12268 / GB/T 5138-2021"
+    },
+    "representativeFormulas": [
+      "Cl2"
+    ],
+    "casExamples": [
+      "7782-50-5"
+    ],
+    "ghsPictograms": [
+      "GHS03",
+      "GHS04",
+      "GHS05",
+      "GHS06",
+      "GHS09"
+    ],
+    "vietnamLegalStatus": {
+      "vi": "Hóa chất nguy hiểm kiểm soát đặc biệt và bắt buộc lập Kế hoạch phòng ngừa, ứng phó sự cố hóa chất cấp nghiêm ngặt (khí nén/hóa lỏng độc hại khối lượng lớn) theo Luật Hóa chất 69/2025/QH15 và Nghị định 24, 25, 26/2026/NĐ-CP.",
+      "en": "Specially controlled hazardous gas requiring strict licensing, pressurized-vessel safety management, and mandatory Chemical Incident Prevention and Response Plans under Chemical Law 69/2025/QH15 and Decrees 24, 25, and 26/2026/ND-CP.",
+      "zh": "特别管控剧毒危险气体；依据越南《化学品法》69/2025/QH15 及第 24、25、26/2026/NĐ-CP 号议定，须取得专项许可并强制制定化学品事故预防与应急预案。"
+    },
+    "legalBasis": [
+      "Luật Hóa chất số 69/2025/QH15",
+      "Nghị định số 24/2026/NĐ-CP",
+      "Nghị định số 25/2026/NĐ-CP",
+      "Nghị định số 26/2026/NĐ-CP"
+    ],
+    "hazardSummary": {
+      "vi": "Khí màu vàng lục nặng hơn không khí ~2.5 lần, tích tụ sát mặt đất khi rò rỉ. Gây ăn mòn đường hô hấp dữ dội, co thắt phế quản và phù phổi cấp gây tử vong ở nồng độ cao; đồng thời là chất oxy hóa mạnh có thể phản ứng cháy nổ với hydro, amoniac và chất hữu cơ.",
+      "en": "Greenish-yellow toxic gas ~2.5 times denser than air that hugs low ground upon release. Causes severe respiratory tract corrosion, bronchospasm, and potentially fatal pulmonary edema; also a strong oxidizer capable of violent reactions with hydrogen, ammonia, and organics.",
+      "zh": "黄绿色剧毒气体，密度约为空气的 2.5 倍，泄漏后易沿地面扩散积聚。吸入会严重腐蚀呼吸道并引起支气管痉挛与急性肺水肿致死；同时为强氧化剂，与氢气、氨及有机物接触易引发燃爆。"
+    },
+    "legitimateAuthorizedUses": {
+      "vi": "Được cấp phép sử dụng tại các nhà máy cấp nước sạch quy mô lớn có hệ thống trung hòa kiềm khẩn cấp (scrubber), tổ hợp hóa chất xút–clo, sản xuất PVC/chất tẩy và xử lý nước công nghiệp có giám sát an toàn nghiêm ngặt.",
+      "en": "Authorized at licensed large municipal water treatment plants equipped with emergency caustic scrubbers, chlor-alkali chemical complexes, polymer/bleach manufacturing, and regulated industrial chlorination systems.",
+      "zh": "仅限持证并配备碱液应急吸收中和塔的大型自来水厂、氯碱化工联合装置、PVC 及含氯化学品生产企业受控使用。"
+    },
+    "controlRationale": {
+      "vi": "Một sự cố rò rỉ bình chứa Cl2 hóa lỏng có thể tạo đám mây khí độc lan rộng nhanh chóng sang khu dân cư lân cận, đòi hỏi khoảng cách an toàn, hệ thống cảnh báo tự động, tháp hấp thụ kiềm và kiểm soát vận hành chuyên biệt (không mô phỏng pha chế ở phòng lab).",
+      "en": "A liquefied Cl2 cylinder or tank rupture can generate a wide-area toxic plume threatening surrounding communities, requiring strict zoning, gas scrubbing systems, and exclusion from routine lab dilution workflows.",
+      "zh": "液氯钢瓶或储罐一旦泄漏将迅速形成大范围有毒气云威胁周边社区安全，必须严格执行安全防护距离、气体洗涤应急系统和专业许可管控。"
+    },
+    "legalVerifiedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "nguon": [
+      {
+        "name": "Luật Hóa chất 69/2025/QH15 & Nghị định 24, 25, 26/2026/NĐ-CP",
+        "refId": "69/2025/QH15",
+        "url": "https://chinhphu.vn"
+      },
+      {
+        "name": "PubChem — Chlorine (CID 24526) & NIOSH Pocket Guide",
+        "refId": "CID 24526 / CAS 7782-50-5",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Chlorine"
+      },
+      {
+        "name": "PRC GB 12268 & GB/T 5138-2021 (Industrial Liquid Chlorine)",
+        "refId": "GB/T 5138-2021",
+        "note": "Industrial liquid chlorine standard and dangerous goods nomenclature"
+      }
+    ]
+  },
+  {
+    "id": "ammonium-nitrate",
+    "group": "B",
+    "name": {
+      "vi": "Amoni nitrat hàm lượng cao (NH4NO3)",
+      "en": "Ammonium nitrate (high-concentration / technical grade, NH4NO3)",
+      "zh": "硝酸铵（高含量，NH4NO3）"
+    },
+    "chineseGb": {
+      "hanzi": "硝酸铵（高含量）",
+      "pinyin": "Xiāosuān'ǎn (Gāohánliàng)",
+      "gbStandardRef": "GB 12268 / GB/T 2945-2017"
+    },
+    "representativeFormulas": [
+      "NH4NO3"
+    ],
+    "casExamples": [
+      "6484-52-2"
+    ],
+    "ghsPictograms": [
+      "GHS03",
+      "GHS07"
+    ],
+    "vietnamLegalStatus": {
+      "vi": "Tiền chất thuốc nổ công nghiệp và hóa chất kiểm soát đặc biệt đối với amoni nitrat hàm lượng cao (≥ 98.5% hoặc theo ngưỡng quy định chuyên ngành) theo Luật Hóa chất 69/2025/QH15, Nghị định 24/2026/NĐ-CP và pháp luật quản lý vật liệu nổ công nghiệp.",
+      "en": "Controlled explosive precursor and specially regulated chemical (for high-purity/technical grades) under Chemical Law 69/2025/QH15, Decrees 24/25/26/2026/ND-CP, and industrial explosives precursor regulations.",
+      "zh": "受严密管控的工业炸药前体与特别管控化学品；依据越南《化学品法》69/2025/QH15 及第 24、25、26/2026/NĐ-CP 号议定以及民爆物品法规实施专营与流向许可管理。"
+    },
+    "legalBasis": [
+      "Luật Hóa chất số 69/2025/QH15",
+      "Nghị định số 24/2026/NĐ-CP",
+      "Nghị định số 25/2026/NĐ-CP",
+      "Nghị định số 26/2026/NĐ-CP"
+    ],
+    "hazardSummary": {
+      "vi": "Chất oxy hóa mạnh có khả năng tự phân hủy tỏa nhiệt và kích nổ hàng loạt nếu bị gia nhiệt trong không gian kín, nhiễm bẩn dầu/chất hữu cơ/bột kim loại hoặc gặp xung kích nổ mạnh. Khi cháy tạo khói oxit nitơ (NOx) cực độc.",
+      "en": "Strong oxidizer capable of thermal runaway decomposition and mass detonation when heated under confinement, contaminated with fuels/organics/metal powders, or exposed to strong shock. Fires evolve highly toxic nitrogen oxides (NOx).",
+      "zh": "强氧化剂；在密闭受热、混入油类/有机物/金属粉尘污染或遭遇强冲击时可能发生热失控并引发大规模爆轰，燃烧时释放剧毒氮氧化物（NOx）烟雾。"
+    },
+    "legitimateAuthorizedUses": {
+      "vi": "Chỉ cấp phép cho doanh nghiệp sản xuất/sử dụng thuốc nổ công nghiệp hợp pháp phục vụ khai thác khoáng sản, xây dựng hạ tầng và một số ứng dụng công nghiệp hóa chất hoặc phân bón phức hợp đã biến tính chống nổ đạt quy chuẩn.",
+      "en": "Authorized strictly for licensed industrial explosives manufacturers (mining and civil blasting) and regulated chemical/fertilizer producers using stabilized non-detonable formulations.",
+      "zh": "仅限持证民用爆破器材生产及矿山基建爆破单位，以及符合防爆改性和安全标准的合规化工或复合肥企业使用。"
+    },
+    "controlRationale": {
+      "vi": "Lịch sử các thảm họa nổ kho cảng quy mô lớn trên thế giới và nguy cơ lạm dụng chế tạo vật liệu nổ bất hợp pháp đòi hỏi quản lý định danh người mua, giới hạn tồn trữ và chống nhiễm tạp hữu cơ.",
+      "en": "Catastrophic port/warehouse detonation history and high diversion risk for illicit explosives require strict licensing, stockpile limits, and segregation from fuels and combustibles.",
+      "zh": "历史上多起大型港口仓储爆轰灾难及非法制爆流转风险，决定必须对其实施严格准入许可、储量上限控制及防污染隔离监管。"
+    },
+    "legalVerifiedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "nguon": [
+      {
+        "name": "Luật Hóa chất 69/2025/QH15 & Nghị định 24, 25, 26/2026/NĐ-CP",
+        "refId": "69/2025/QH15",
+        "url": "https://chinhphu.vn"
+      },
+      {
+        "name": "PubChem — Ammonium nitrate (CID 22985)",
+        "refId": "CID 22985 / CAS 6484-52-2",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Ammonium-nitrate"
+      },
+      {
+        "name": "PRC GB 12268 & GB/T 2945-2017 (Ammonium Nitrate)",
+        "refId": "GB/T 2945-2017",
+        "note": "Chinese ammonium nitrate specification and dangerous goods list"
+      }
+    ]
+  },
+  {
+    "id": "explosive-precursors",
+    "group": "B",
+    "name": {
+      "vi": "Nhóm tiền chất thuốc nổ bị kiểm soát (KClO3, KClO4, NaClO3, hợp chất nitro...)",
+      "en": "Controlled explosive precursors (KClO3, KClO4, NaClO3, nitro-compounds, etc.)",
+      "zh": "易制爆危险化学品（氯酸钾、高氯酸钾、氯酸钠、硝基化合物等）"
+    },
+    "chineseGb": {
+      "hanzi": "易制爆危险化学品（氯酸盐、高氯酸盐、硝基化合物等）",
+      "pinyin": "Yìzhìbào wēixiǎn huàxuépǐn (Lǜsuānyán, Gāolǜsuānyán, Xiāojī huàhéwù děng)",
+      "gbStandardRef": "GB 12268 / 公安部易制爆危险化学品名录"
+    },
+    "representativeFormulas": [
+      "KClO3",
+      "KClO4",
+      "NaClO3"
+    ],
+    "casExamples": [
+      "3811-04-9",
+      "7778-74-7",
+      "7775-09-9"
+    ],
+    "ghsPictograms": [
+      "GHS01",
+      "GHS03",
+      "GHS06",
+      "GHS09"
+    ],
+    "vietnamLegalStatus": {
+      "vi": "Hóa chất cần kiểm soát đặc biệt và tiền chất vật liệu nổ chịu sự quản lý kép về an ninh trật tự, cấp phép kinh doanh có điều kiện chặt chẽ và kiểm soát hồ sơ người mua theo Luật Hóa chất 69/2025/QH15 và Nghị định 24, 25, 26/2026/NĐ-CP.",
+      "en": "Specially controlled hazardous chemicals and explosive precursors subject to dual security and chemical licensing, end-user verification, and transaction recordkeeping under Chemical Law 69/2025/QH15 and Decrees 24/25/26/2026/ND-CP.",
+      "zh": "特别管控危险化学品及易制爆化学品；依据越南《化学品法》69/2025/QH15 及第 24、25、26/2026/NĐ-CP 号议定，实行严格的治安流向管控、经营许可及实名购买登记制度。"
+    },
+    "legalBasis": [
+      "Luật Hóa chất số 69/2025/QH15",
+      "Nghị định số 24/2026/NĐ-CP",
+      "Nghị định số 25/2026/NĐ-CP",
+      "Nghị định số 26/2026/NĐ-CP"
+    ],
+    "hazardSummary": {
+      "vi": "Các chất oxy hóa mạnh nhóm clorat/peclorat và hợp chất nitro có thể gây cháy bùng phát hoặc nổ nhạy ma sát/va đập khi tiếp xúc với lưu huỳnh, photpho, bột kim loại hoặc chất hữu cơ; đồng thời có độc tính toàn thân và nguy hại môi trường thủy sinh.",
+      "en": "Strong chlorate/perchlorate oxidizers and nitro-compounds can ignite violently or detonate upon friction, shock, or heat when contacted with combustibles, sulfur, or metal powders; many also carry systemic toxicity and aquatic hazards.",
+      "zh": "氯酸盐、高氯酸盐强氧化剂及硝基化合物与可燃物、硫、磷或金属粉接触后，受摩擦、撞击或受热极易引发猛烈燃烧或爆轰；同时部分物质具系统毒性及水生环境危害。"
+    },
+    "legitimateAuthorizedUses": {
+      "vi": "Chỉ cấp phép cho sản xuất diêm an toàn, pháo hoa kỹ thuật được nhà nước cho phép, tẩy trắng bột giấy công nghiệp (NaClO3 tại chỗ trong hệ thống kín) và các tổ chức nghiên cứu/kiểm nghiệm có đăng ký.",
+      "en": "Authorized strictly for licensed match manufacturing, state-permitted pyrotechnics, closed-loop pulp-bleaching chemical plants (NaClO3), and registered analytical laboratories.",
+      "zh": "仅限持证单位用于安全火柴制造、国家许可的特种烟花工业、造纸闭环漂白制浆（氯酸钠）及备案科研检测机构。"
+    },
+    "controlRationale": {
+      "vi": "Ngăn chặn tuyệt đối việc mua bán trôi nổi, thất thoát để tự chế hỗn hợp cháy nổ gây mất an toàn tính mạng và an ninh trật tự xã hội.",
+      "en": "Essential to prevent illicit diversion for improvised explosive/incendiary devices and protect public security and workplace safety.",
+      "zh": "旨在严防非法流转并用于自制爆炸燃烧混合物，保障公共安全、社会治安及作业场所安全。"
+    },
+    "legalVerifiedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "nguon": [
+      {
+        "name": "Luật Hóa chất 69/2025/QH15 & Nghị định 24, 25, 26/2026/NĐ-CP",
+        "refId": "69/2025/QH15",
+        "url": "https://chinhphu.vn"
+      },
+      {
+        "name": "PubChem — Potassium chlorate (CID 19668) & Sodium chlorate (CID 516902)",
+        "refId": "CID 19668 / CAS 3811-04-9",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Potassium-chlorate"
+      },
+      {
+        "name": "PRC GB 12268 & Public Security Explosive Precursor List",
+        "refId": "GB 12268",
+        "note": "Chinese national dangerous goods and explosive precursor control reference"
+      }
+    ]
+  },
+  {
+    "id": "narcotic-precursors",
+    "group": "B",
+    "name": {
+      "vi": "Tiền chất ma túy kiểm soát đặc biệt Nhóm 1 (Safrole, Isosafrole, Piperonal, Ephedrine, Acetic anhydride...)",
+      "en": "Category 1 specially controlled narcotic precursors (Safrole, Isosafrole, Piperonal, Ephedrine, Acetic anhydride, etc.)",
+      "zh": "第一类易制毒化学品（黄樟素、异黄樟素、胡椒醛、麻黄碱、乙酸酐等）"
+    },
+    "chineseGb": {
+      "hanzi": "第一类易制毒化学品（黄樟素、异黄樟素、胡椒醛、麻黄碱、乙酸酐等）",
+      "pinyin": "Dì-yī lèi yìzhìdú huàxuépǐn (Huángzhāngsù, Yìhuángzhāngsù, Hújiāoquán, Máhuángjiǎn, Yǐsuāngān děng)",
+      "gbStandardRef": "GB 12268 / 易制毒化学品管理条例"
+    },
+    "representativeFormulas": [
+      "C10H10O2 (Safrole/Isosafrole)",
+      "C8H6O3 (Piperonal)",
+      "C10H15NO (Ephedrine)",
+      "(CH3CO)2O (Acetic anhydride)"
+    ],
+    "casExamples": [
+      "94-59-7",
+      "120-58-1",
+      "120-57-0",
+      "299-42-3",
+      "108-24-7"
+    ],
+    "ghsPictograms": [
+      "GHS02",
+      "GHS05",
+      "GHS06",
+      "GHS08"
+    ],
+    "vietnamLegalStatus": {
+      "vi": "Tiền chất ma túy kiểm soát đặc biệt theo Luật Phòng, chống ma túy, Luật Hóa chất 69/2025/QH15 và các Nghị định 24, 25, 26/2026/NĐ-CP; bắt buộc có giấy phép xuất/nhập khẩu từng chuyến, theo dõi định mức sử dụng và báo cáo cơ quan công an/công thương.",
+      "en": "Category 1 strictly controlled narcotic precursors under Vietnam Narcotics Control Law, Chemical Law 69/2025/QH15, and Decrees 24/25/26/2026/ND-CP; requires per-shipment import/export permits, consumption reconciliation, and law-enforcement reporting.",
+      "zh": "受严格管制的易制毒化学品；依据越南《禁毒法》、《化学品法》69/2025/QH15 及第 24、25、26/2026/NĐ-CP 号议定，实行逐批进出口许可、核销台账及向公安与工贸部门定期报告制度。"
+    },
+    "legalBasis": [
+      "Luật Hóa chất số 69/2025/QH15",
+      "Nghị định số 24/2026/NĐ-CP",
+      "Nghị định số 25/2026/NĐ-CP",
+      "Nghị định số 26/2026/NĐ-CP",
+      "Công ước Liên Hợp Quốc 1988 về chống buôn bán trái phép chất ma túy (INCB Table I)"
+    ],
+    "hazardSummary": {
+      "vi": "Ngoài nguy cơ lạm dụng sản xuất chất ma túy bất hợp pháp, các chất trong nhóm mang nhiều nguy hại trực tiếp: Safrole nghi ngờ gây ung thư/độc gan (GHS08); Acetic anhydride dễ cháy và gây bỏng ăn mòn nặng (GHS02/GHS05); Ephedrine gây độc tim mạch–thần kinh khi quá liều.",
+      "en": "In addition to high diversion risk for illicit drug synthesis, members present direct chemical hazards: Safrole is a suspected carcinogen/hepatotoxin (GHS08); Acetic anhydride is flammable and severely corrosive (GHS02/GHS05); Ephedrine causes acute cardiovascular/CNS toxicity.",
+      "zh": "除存在被用于非法制毒的高流转风险外，各类物质亦具有直接化学品危害：黄樟素具有致癌及肝毒性风险（GHS08），乙酸酐易燃且具强腐蚀性（GHS02/GHS05），麻黄碱过量可引发严重心血管及中枢神经毒性。"
+    },
+    "legitimateAuthorizedUses": {
+      "vi": "Được cấp phép hạn chế cho sản xuất dược phẩm hợp pháp (ví dụ sản xuất hoạt chất thuốc cảm/hen phế quản, tổng hợp aspirin/paracetamol từ acetic anhydride), công nghiệp hương liệu–mỹ phẩm kiểm soát nghiêm ngặt và chất chuẩn kiểm nghiệm dược phẩm.",
+      "en": "Restricted under license to legitimate pharmaceutical manufacturing (e.g., regulated analgesics/decongestants, acetylation via acetic anhydride), controlled fragrance/flavoring production, and certified reference standards.",
+      "zh": "仅在专项许可下用于合规制药工业（如合法药品原料及乙酰化生产）、受控香料工业及药品检验标准品。"
+    },
+    "controlRationale": {
+      "vi": "Thực thi cam kết quốc tế theo Công ước Liên Hợp Quốc 1988 (Bảng I INCB), ngăn chặn thất thoát tiền chất sang sản xuất trái phép chất ma túy tổng hợp và bảo vệ sức khỏe cộng đồng.",
+      "en": "Implements 1988 UN Convention (INCB Table I) obligations to prevent precursor diversion into illicit synthetic narcotics and safeguard public health.",
+      "zh": "履行联合国 1988 年禁毒公约（INCB 表 I）国际义务，严防易制毒前体流向非法合成毒品生产并保护公众健康。"
+    },
+    "legalVerifiedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "nguon": [
+      {
+        "name": "Luật Hóa chất 69/2025/QH15 & Nghị định 24, 25, 26/2026/NĐ-CP",
+        "refId": "69/2025/QH15",
+        "url": "https://chinhphu.vn"
+      },
+      {
+        "name": "INCB — List of Precursors and Chemicals Frequently Used in the Illicit Manufacture of Narcotic Drugs (Table I)",
+        "refId": "UN 1988 Convention Table I",
+        "url": "https://www.incb.org"
+      },
+      {
+        "name": "PubChem — Safrole (CID 5144) & Acetic anhydride (CID 7918)",
+        "refId": "CID 5144 / CID 7918",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Safrole"
+      }
+    ]
+  },
+  {
+    "id": "cwc-scheduled-chemicals",
+    "group": "B",
+    "name": {
+      "vi": "Hóa chất thuộc Bảng 1, 2, 3 Công ước Cấm Vũ khí Hóa học (CWC)",
+      "en": "Chemical Weapons Convention (CWC) Schedule 1, 2, and 3 chemicals",
+      "zh": "《禁止化学武器公约》（CWC）附表一、二、三监控化学品"
+    },
+    "chineseGb": {
+      "hanzi": "《禁止化学武器公约》附表一、二、三化学品",
+      "pinyin": "«Jìnzhǐ Huàxué Wǔqì Gōngyuē» Fùbiǎo Yī, Èr, Sān huàxuépǐn",
+      "gbStandardRef": "GB 12268 / 监控化学品管理条例"
+    },
+    "representativeFormulas": [
+      "C4H10FO2P (Schedule 1 ref: Sarin)",
+      "C4H10O2S (Schedule 2 ref: Thiodiglycol)",
+      "COCl2 (Schedule 3 ref: Phosgene)"
+    ],
+    "casExamples": [
+      "107-44-8",
+      "111-48-8",
+      "75-44-5",
+      "506-77-4"
+    ],
+    "ghsPictograms": [
+      "GHS05",
+      "GHS06",
+      "GHS08"
+    ],
+    "vietnamLegalStatus": {
+      "vi": "Hóa chất cấm (Bảng 1 — trừ nghiên cứu y tế/phòng vệ cực kỳ hạn chế theo phê duyệt cấp quốc gia) và hóa chất kiểm soát đặc biệt (Bảng 2, 3) theo Luật Hóa chất 69/2025/QH15, Nghị định 24/2026/NĐ-CP và quy định thực thi Công ước CWC (OPCW) tại Việt Nam.",
+      "en": "Prohibited chemicals (Schedule 1, save minuscule state-authorized medical/protective research) and specially controlled dual-use chemicals (Schedules 2 and 3) subject to mandatory OPCW/national declarations and licensing under Chemical Law 69/2025/QH15 and Decrees 24/25/26/2026/ND-CP.",
+      "zh": "依据越南《化学品法》69/2025/QH15、第 24、25、26/2026/NĐ-CP 号议定及履约法规，附表一化学品原则上严禁生产使用（极微量国家级批准防护/医学研究除外），附表二、三实行特别许可与年度履约申报。"
+    },
+    "legalBasis": [
+      "Luật Hóa chất số 69/2025/QH15",
+      "Nghị định số 24/2026/NĐ-CP",
+      "Nghị định số 25/2026/NĐ-CP",
+      "Nghị định số 26/2026/NĐ-CP",
+      "Công ước Cấm Vũ khí Hóa học (CWC / OPCW)"
+    ],
+    "hazardSummary": {
+      "vi": "Bao gồm các tác nhân thần kinh/gây phồng rộp cực độc (Bảng 1) và các tiền chất hoặc khí độc công nghiệp có thể gây tử vong tức thì như phosgene, xyanogen clorua (Bảng 2, 3). Nguy cơ sát thương hàng loạt, đầu độc thần kinh không hồi phục và bỏng phổi nặng.",
+      "en": "Encompasses lethal nerve and blister agents (Schedule 1) as well as dual-use precursors and acutely lethal industrial toxic gases such as phosgene and cyanogen chloride (Schedules 2 and 3), posing mass-casualty, irreversible neurotoxic, and severe pulmonary hazards.",
+      "zh": "涵盖极高致死性的神经性毒剂与糜烂性毒剂（附表一）以及光气、氯化氰等军民两用前体和剧毒工业气体（附表二、三），具有大规模杀伤、不可逆神经损伤及致命肺损伤风险。"
+    },
+    "legitimateAuthorizedUses": {
+      "vi": "Bảng 1: hoàn toàn cấm sử dụng thương mại, chỉ cho phép lượng vết cực nhỏ tại cơ sở nghiên cứu phòng vệ/y tế được Nhà nước chỉ định và OPCW thanh sát. Bảng 2 & 3: chỉ được dùng trong sản xuất công nghiệp hợp pháp (như tổng hợp polyurethane/polycarbonate từ phosgene khép kín, dệt nhuộm từ thiodiglycol) dưới sự khai báo, kiểm kê và thanh sát nghiêm ngặt.",
+      "en": "Schedule 1: zero commercial use permitted; restricted exclusively to minuscule state-designated protective/medical research under OPCW inspection. Schedules 2 & 3: licensed industrial manufacturing (e.g., closed-loop polycarbonate/isocyanate intermediates, textile intermediates) under strict reporting and verification.",
+      "zh": "附表一严禁任何商业用途，仅限国家指定机构在 OPCW 核查下开展极微量防护或医学研究；附表二、三仅限持证合规工业用途（如闭环聚碳酸酯/异氰酸酯工艺及印染中间体），并接受严格年度申报与现场核查。"
+    },
+    "controlRationale": {
+      "vi": "Tuân thủ tuyệt đối điều ước quốc tế giải trừ vũ khí hủy diệt hàng loạt (CWC), ngăn ngừa phổ biến vũ khí hóa học và kiểm soát chặt hóa chất lưỡng dụng.",
+      "en": "Enforces binding international disarmament obligations under the Chemical Weapons Convention (CWC) to prevent proliferation of chemical weapons and dual-use precursors.",
+      "zh": "严格履行《禁止化学武器公约》国际裁军义务，防止化学武器及军民两用有毒化学品的扩散与滥用。"
+    },
+    "legalVerifiedAt": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "nguon": [
+      {
+        "name": "Luật Hóa chất 69/2025/QH15 & Nghị định 24, 25, 26/2026/NĐ-CP",
+        "refId": "69/2025/QH15",
+        "url": "https://chinhphu.vn"
+      },
+      {
+        "name": "OPCW — Chemical Weapons Convention Annex on Chemicals (Schedules 1, 2, 3)",
+        "refId": "CWC Annex on Chemicals",
+        "url": "https://www.opcw.org/chemical-weapons-convention/annexes/annex-chemicals"
+      },
+      {
+        "name": "PRC GB 12268 & Regulations on Administration of Controlled Chemicals",
+        "refId": "GB 12268",
+        "note": "Chinese controlled chemicals scheduling and dangerous goods reference"
+      }
+    ]
+  }
+]

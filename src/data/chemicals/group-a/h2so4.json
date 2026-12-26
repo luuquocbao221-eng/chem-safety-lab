@@ -1,0 +1,708 @@
+{
+  "id": "h2so4",
+  "group": "A",
+  "dataCompleteness": "full",
+  "category": "acid",
+  "aqueousDilutionSupported": true,
+  "aqueousDilutionNote": {
+    "vi": "Pha loãng axit sunfuric đặc (96–98% w/w) tỏa nhiệt cực mạnh (85 kJ/mol) và gây co thể tích đáng kể. Luôn tuân thủ quy tắc rót từ từ axit vào nước lạnh đang khuấy và làm mát bằng bể nước đá khi mức tăng nhiệt dự kiến cao.",
+    "en": "Diluting concentrated sulfuric acid (96–98% w/w) is intensely exothermic (85 kJ/mol) and exhibits significant volume contraction. Strictly pour acid slowly into pre-chilled stirred water and use an ice bath when projected ΔT is high.",
+    "zh": "稀释浓硫酸（96–98% w/w）剧烈放热（85 kJ/mol）且伴随显著体积收缩。务必遵守“酸入水”原则，在搅拌下缓慢加入冷水中，并在预测温升较高时使用冰浴降温。"
+  },
+  "identity": {
+    "name": {
+      "vi": "Axit sunfuric",
+      "en": "Sulfuric acid",
+      "zh": "硫酸"
+    },
+    "chineseGb": {
+      "hanzi": "硫酸",
+      "pinyin": "liúsuān",
+      "gbStandardRef": "GB/T 534-2014 / GB 12268-2012"
+    },
+    "iupacName": "Sulfuric acid",
+    "tradeNames": {
+      "vi": ["Axit sunfuric đậm đặc", "Dầu vitriol", "Axit ắc quy (33–37%)"],
+      "en": ["Oil of vitriol", "Battery acid (33–37%)", "Hydrogen sulfate"],
+      "zh": ["工业硫酸", "浓硫酸", "蓄电池酸（33–37%）", "磺镪水"]
+    },
+    "formula": "H2SO4",
+    "formulaDisplay": "H₂SO₄",
+    "smiles": "OS(=O)(=O)O",
+    "pubchemCid": 1118,
+    "cas": "7664-93-9",
+    "hsCode": "2807.00.00",
+    "unNumber": "UN 1830 (>51% acid) / UN 2796 (≤51% or battery fluid)",
+    "ghs": {
+      "signalWord": "danger",
+      "pictograms": ["GHS05"],
+      "hStatements": [
+        {
+          "code": "H290",
+          "text": {
+            "vi": "Có thể ăn mòn kim loại.",
+            "en": "May be corrosive to metals.",
+            "zh": "可能腐蚀金属。"
+          }
+        },
+        {
+          "code": "H314",
+          "text": {
+            "vi": "Gây bỏng da nghiêm trọng và hỏng mắt.",
+            "en": "Causes severe skin burns and eye damage.",
+            "zh": "造成严重皮肤灼伤和眼损伤。"
+          }
+        }
+      ],
+      "pStatements": [
+        {
+          "code": "P234",
+          "text": {
+            "vi": "Chỉ bảo quản trong bao bì gốc.",
+            "en": "Keep only in original packaging.",
+            "zh": "只能在原容器中存放。"
+          }
+        },
+        {
+          "code": "P260",
+          "text": {
+            "vi": "Không hít sương mù axit hoặc hơi bốc ra.",
+            "en": "Do not breathe mist/vapors/spray.",
+            "zh": "不要吸入酸雾/蒸气/喷雾。"
+          }
+        },
+        {
+          "code": "P280",
+          "text": {
+            "vi": "Đeo găng tay bảo hộ, quần áo chống axit, kính bảo hộ kín và tấm che mặt.",
+            "en": "Wear protective gloves, acid-resistant clothing, goggles, and face protection.",
+            "zh": "戴防护手套/穿防酸服/戴护目镜/戴防护面具。"
+          }
+        },
+        {
+          "code": "P301+P330+P331",
+          "text": {
+            "vi": "NẾU NUỐT PHẢI: Súc miệng. KHÔNG gây nôn.",
+            "en": "IF SWALLOWED: Rinse mouth. Do NOT induce vomiting.",
+            "zh": "如误吞咽：漱口。不要诱导呕吐。"
+          }
+        },
+        {
+          "code": "P303+P361+P353",
+          "text": {
+            "vi": "NẾU DÍNH VÀO DA (hoặc tóc): Cởi bỏ ngay quần áo nhiễm hóa chất. Rửa sạch da bằng nhiều nước.",
+            "en": "IF ON SKIN (or hair): Take off immediately all contaminated clothing. Rinse skin with water.",
+            "zh": "如皮肤（或头发）沾染：立即脱掉所有沾染的衣服。用水清洗皮肤。"
+          }
+        },
+        {
+          "code": "P305+P351+P338",
+          "text": {
+            "vi": "NẾU VÀO MẮT: Rửa cẩn thận bằng nước trong vài phút. Tháo kính áp tròng nếu có và dễ tháo. Tiếp tục rửa.",
+            "en": "IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses, if present and easy to do. Continue rinsing.",
+            "zh": "如进入眼睛：用水小心冲洗几分钟。如戴隐形眼镜并可方便地取出，取出隐形眼镜。继续冲洗。"
+          }
+        },
+        {
+          "code": "P310",
+          "text": {
+            "vi": "Gọi ngay cho TRUNG TÂM CHỐNG ĐỘC hoặc bác sĩ.",
+            "en": "Immediately call a POISON CENTER or doctor.",
+            "zh": "立即呼叫解毒中心或医生。"
+          }
+        }
+      ]
+    }
+  },
+  "structure": {
+    "svg2dPath": "structures/2d/h2so4.svg",
+    "sdf3dPath": "structures/3d/h2so4.sdf",
+    "bondType": {
+      "vi": "Liên kết cộng hóa trị phân cực giữa nguyên tử lưu huỳnh trung tâm với hai nhóm –OH và hai nguyên tử oxy (=O).",
+      "en": "Polar covalent bonds linking the central sulfur atom to two –OH groups and two oxo (=O) oxygen atoms.",
+      "zh": "中心硫原子与两个羟基（–OH）及两个氧代基（=O）之间均为极性共价键。"
+    },
+    "molecularGeometry": {
+      "vi": "Tứ diện quanh nguyên tử lưu huỳnh trung tâm (nhóm đối xứng C₂).",
+      "en": "Tetrahedral geometry around the central sulfur atom (C₂ symmetry).",
+      "zh": "以硫原子为中心的四面体构型（C₂对称性）。"
+    },
+    "polarity": {
+      "vi": "Phân tử phân cực mạnh, liên kết hiđro liên phân tử bền vững nên có độ nhớt cao và điểm sôi cao.",
+      "en": "Strongly polar molecule with extensive intermolecular hydrogen bonding, causing high viscosity and high boiling point.",
+      "zh": "强极性分子，分子间存在大量氢键，导致黏度大、沸点高。"
+    }
+  },
+  "properties": {
+    "molarMass": 98.079,
+    "appearance": {
+      "vi": "Chất lỏng sánh như dầu, không màu đến vàng nhạt (cấp kỹ thuật), không mùi ở nhiệt độ thường, hút ẩm mạnh.",
+      "en": "Clear, colorless to slightly yellow (technical grade), oily, dense, strongly hygroscopic liquid.",
+      "zh": "无色至微黄色（工业级）黏稠油状液体，常温下无臭，具有极强吸水性。"
+    },
+    "density": {
+      "vi": "1,836 g/mL (98% w/w ở 20 °C); 1,395 g/mL (50% w/w ở 20 °C); nặng gấp ~1,84 lần nước.",
+      "en": "1.836 g/mL (98% w/w at 20 °C); 1.395 g/mL (50% w/w at 20 °C); ~1.84 times denser than water.",
+      "zh": "1.836 g/mL（20 °C下98% w/w）；1.395 g/mL（20 °C下50% w/w）；密度约为水的1.84倍。"
+    },
+    "meltingPoint": {
+      "vi": "10,3 °C (100% nguyên chất); ~3 °C (98% w/w); -64 °C (dung dịch ~38% axit ắc quy).",
+      "en": "10.3 °C (100% pure); ~3 °C (98% w/w); -64 °C (~38% battery acid).",
+      "zh": "10.3 °C（100%纯品）；约3 °C（98% w/w）；-64 °C（约38%蓄电池酸）。"
+    },
+    "boilingPoint": {
+      "vi": "~337 °C (98% w/w, kèm phân hủy sinh khói SO₃ trắng dày đặc); ~123 °C (50% w/w).",
+      "en": "~337 °C (98% w/w, decomposes releasing dense white SO₃ fumes); ~123 °C (50% w/w).",
+      "zh": "约337 °C（98% w/w，同时分解产生浓白SO₃烟雾）；约123 °C（50% w/w）。"
+    },
+    "solubilityInWater": {
+      "vi": "Tan vô hạn trong nước theo mọi tỷ lệ kèm tỏa nhiệt rất mạnh (85 kJ/mol).",
+      "en": "Miscible with water in all proportions with strongly exothermic heat release (85 kJ/mol).",
+      "zh": "与水以任意比例互溶，并伴随极剧烈放热（85 kJ/mol）。"
+    },
+    "ph": {
+      "vi": "~0,3 (dung dịch 1 N / 0,5 M); < 1 (dung dịch axit mạnh phân ly nấc 1 hoàn toàn).",
+      "en": "~0.3 (1 N / 0.5 M solution); < 1 (strong diprotic acid, complete first dissociation).",
+      "zh": "约0.3（1 N / 0.5 M溶液）；< 1（强二元酸，一级电离完全）。"
+    },
+    "vaporPressure": {
+      "vi": "Rất thấp ở 20 °C (< 0,001 kPa đối với H₂SO₄ 98%); tuy nhiên khi đun nóng hoặc pha loãng nóng tạo sương axit nguy hiểm.",
+      "en": "Very low at 20 °C (< 0.001 kPa for 98% acid); heating or hot dilution generates hazardous acid mist.",
+      "zh": "20 °C下蒸气压极低（98%酸 < 0.001 kPa）；加热或热稀释时会产生危险的硫酸酸雾。"
+    },
+    "flashPoint": {
+      "vi": "Không cháy (điểm chớp cháy: không áp dụng).",
+      "en": "Non-flammable (flash point: not applicable).",
+      "zh": "不燃（闪点：不适用）。"
+    },
+    "explosiveLimits": {
+      "vi": "Bản thân không nổ, nhưng axit loãng phản ứng với kim loại sinh khí H₂ dễ cháy nổ; axit đặc oxy hóa mạnh gây cháy vật liệu hữu cơ.",
+      "en": "Non-explosive itself, but dilute acid reacts with metals to evolve flammable H₂ gas; concentrated acid can ignite combustibles by dehydration/oxidation.",
+      "zh": "自身不燃爆，但稀酸与金属反应产生易燃易爆H₂气；浓酸具有强脱水性和氧化性，可引燃有机物。"
+    }
+  },
+  "commercialGrades": {
+    "commonConcentrations": [
+      {
+        "label": {
+          "vi": "Axit sunfuric đậm đặc 98%",
+          "en": "98% Concentrated Sulfuric Acid",
+          "zh": "98% 浓硫酸"
+        },
+        "massPercent": 98,
+        "molarityApprox": 18.35,
+        "densityAt20C": 1.8361
+      },
+      {
+        "label": {
+          "vi": "Axit sunfuric thương mại 96%",
+          "en": "96% Commercial Sulfuric Acid",
+          "zh": "96% 商品浓硫酸"
+        },
+        "massPercent": 96,
+        "molarityApprox": 17.97,
+        "densityAt20C": 1.8355
+      },
+      {
+        "label": {
+          "vi": "Axit sunfuric công nghiệp 50%",
+          "en": "50% Industrial Sulfuric Acid",
+          "zh": "50% 工业硫酸"
+        },
+        "massPercent": 50,
+        "molarityApprox": 7.11,
+        "densityAt20C": 1.3951
+      },
+      {
+        "label": {
+          "vi": "Axit châm bình ắc quy (33–37%, đại diện 35%)",
+          "en": "Battery Acid Grade (33–37%, nominal 35%)",
+          "zh": "蓄电池用硫酸（33–37%，代表值35%）"
+        },
+        "massPercent": 35,
+        "molarityApprox": 4.49,
+        "densityAt20C": 1.2583
+      }
+    ],
+    "purityGrades": [
+      {
+        "grade": "Technical / Industrial (98% / 96%)",
+        "description": {
+          "vi": "Dùng cho sản xuất phân bón, xử lý nước, tẩy gỉ thép, dệt nhuộm; giới hạn sắt, tro và độ màu cần kiểm tra theo SDS/COA của nhà cung cấp.",
+          "en": "For fertilizer production, water treatment, steel pickling, and textiles; iron, ash, and color limits vary — verify per supplier SDS/COA.",
+          "zh": "用于化肥生产、水处理、钢铁酸洗及印染；铁含量、灰分及色度请以供应商SDS/COA为准。"
+        }
+      },
+      {
+        "grade": "Battery Grade (33–37% / High-purity)",
+        "description": {
+          "vi": "Hàm lượng tạp chất kim loại (Fe, Cu, Mn, Cl⁻) được kiểm soát nghiêm ngặt để bảo vệ bản cực chì ắc quy; cần kiểm tra theo SDS của nhà cung cấp.",
+          "en": "Strict limits on metallic impurities (Fe, Cu, Mn, Cl⁻) to protect lead-acid battery plates; verify per supplier SDS.",
+          "zh": "严格限制金属及氯离子杂质含量以保护铅酸蓄电池极板；请以供应商SDS为准。"
+        }
+      },
+      {
+        "grade": "AR / ACS Reagent Grade (95–98%)",
+        "description": {
+          "vi": "Dùng trong phòng thí nghiệm phân tích, phá mẫu Kjeldahl và chuẩn độ; hàm lượng kim loại nặng siêu thấp; kiểm tra COA của nhà cung cấp.",
+          "en": "Analytical grade for laboratory titration and Kjeldahl digestion with ultra-low trace metals; verify per supplier COA.",
+          "zh": "分析纯试剂级，用于实验室滴定与凯氏消解，重金属杂质极低；请以供应商COA为准。"
+        }
+      }
+    ],
+    "standards": [
+      "GB/T 534-2014 (Industrial Sulfuric Acid)",
+      "GB 12268-2012",
+      "TCVN 5719 (Axit sunfuric kỹ thuật)",
+      "ACS Reagent Chemicals"
+    ],
+    "conversionTable": [
+      {
+        "massPercent": 5,
+        "densityGPerMl": 1.0317,
+        "gPerL": 51.59,
+        "molPerL": 0.53
+      },
+      {
+        "massPercent": 10,
+        "densityGPerMl": 1.0661,
+        "gPerL": 106.61,
+        "molPerL": 1.09
+      },
+      {
+        "massPercent": 20,
+        "densityGPerMl": 1.1394,
+        "gPerL": 227.88,
+        "molPerL": 2.32
+      },
+      {
+        "massPercent": 35,
+        "densityGPerMl": 1.2583,
+        "gPerL": 440.41,
+        "molPerL": 4.49
+      },
+      {
+        "massPercent": 50,
+        "densityGPerMl": 1.3951,
+        "gPerL": 697.55,
+        "molPerL": 7.11
+      },
+      {
+        "massPercent": 70,
+        "densityGPerMl": 1.6105,
+        "gPerL": 1127.35,
+        "molPerL": 11.49
+      },
+      {
+        "massPercent": 98,
+        "densityGPerMl": 1.8361,
+        "gPerL": 1799.38,
+        "molPerL": 18.35
+      }
+    ]
+  },
+  "dilutionParams": {
+    "maxCommercialMassPercent": 98,
+    "maxCommercialMolarity": 18.35,
+    "molarHeatOfDilutionKjPerMol": 85,
+    "additionOrder": "acid_to_water",
+    "additionOrderRule": {
+      "vi": "QUY TẮC VÀNG: Luôn rót từ từ axit sunfuric dọc theo thành bình hoặc đũa thủy tinh vào nước lạnh đang khuấy đều (trong bể nước đá khi pha từ axit 96–98%). TUYỆT ĐỐI KHÔNG đổ nước vào axit sunfuric đậm đặc vì nước nhẹ hơn nổi trên bề mặt, sôi bùng tức thời và bắn axit nóng gây bỏng nặng.",
+      "en": "GOLDEN RULE: Always pour sulfuric acid slowly down the vessel wall or stirring rod into pre-chilled stirred water (using an ice bath when diluting 96–98% acid). NEVER pour water into concentrated sulfuric acid: water floats on the denser acid, boils violently on contact, and ejects scalding acid.",
+      "zh": "铁律：务必将硫酸沿器壁或玻璃棒缓慢注入不断搅拌的冷水中（稀释96–98%浓硫酸时应配冰浴）。严禁将水倒入浓硫酸中——水密度较小浮在表面，接触瞬间剧烈沸腾并导致滚烫酸液喷溅。"
+    },
+    "recommendedContainers": {
+      "vi": "Thủy tinh borosilicate (phòng thí nghiệm), nhựa PTFE/PFA, HDPE chuyên dụng (nồng độ loãng/nguội theo bảng tương thích), bồn thép cacbon lót gạch chịu axit hoặc lót PTFE/FRP công nghiệp.",
+      "en": "Borosilicate glass (lab), PTFE/PFA, compatible HDPE (dilute/ambient per chemical resistance chart), or industrial acid-brick/PTFE-lined steel.",
+      "zh": "硼硅酸盐玻璃（实验室）、聚四氟乙烯（PTFE/PFA）、适配浓度与温度的HDPE容器，以及耐酸砖或PTFE内衬工业储罐。"
+    },
+    "incompatibleContainers": {
+      "vi": "Nhôm, kẽm, thép mạ kẽm, gang/thép thường với axit loãng (ăn mòn nhanh sinh H₂ dễ nổ), nhựa PVC/nilon kém chịu axit đặc 98% (bị hóa than hoặc giòn nứt).",
+      "en": "Aluminum, zinc, galvanized steel, carbon steel with dilute acid (rapid corrosion evolving explosive H₂ gas), and nylon/standard PVC with 98% acid (charring and embrittlement).",
+      "zh": "铝、锌、镀锌钢及盛装稀酸的普通碳钢（迅速腐蚀并产生易爆H₂气），以及盛装98%浓酸的尼龙或普通PVC容器（碳化与脆裂）。"
+    },
+    "requiresFumeHood": true,
+    "requiresIceBathThresholdDeltaT": 15,
+    "requiredPpeIds": [
+      "goggles",
+      "faceshield",
+      "gloves_butyl",
+      "labcoat",
+      "apron",
+      "fumehood"
+    ]
+  },
+  "industrialProduction": {
+    "processName": {
+      "vi": "Quy trình tiếp xúc sản xuất axit sunfuric (Contact Process)",
+      "en": "Industrial Contact Process",
+      "zh": "工业接触法制硫酸工艺"
+    },
+    "feedstocks": {
+      "vi": "Lưu huỳnh nguyên tố (S) hoặc khí thải chứa SO₂ từ luyện kim màu, không khí khô và nước.",
+      "en": "Elemental sulfur (S) or metallurgical SO₂ off-gas, dry air, and water.",
+      "zh": "单质硫（S）或冶炼烟气中的SO₂、干燥空气及水。"
+    },
+    "overallEquation": "2 S (l) + 3 O₂ (g) + 2 H₂O (l) → 2 H₂SO₄ (l)",
+    "blockDiagramSteps": [
+      {
+        "stepTitle": {
+          "vi": "1. Đốt lưu huỳnh và làm sạch, sấy khô khí SO₂",
+          "en": "1. Sulfur Combustion & Gas Purification/Drying",
+          "zh": "1. 硫磺燃烧及二氧化硫气体净化干燥"
+        },
+        "description": {
+          "vi": "Oxy hóa nguồn lưu huỳnh tạo khí SO₂, sau đó lọc bụi và loại ẩm nhằm bảo vệ hệ thống xúc tác phía sau.",
+          "en": "Oxidizes sulfur feedstock to SO₂ gas, followed by particulate removal and moisture drying to protect downstream catalytic beds.",
+          "zh": "将硫原料氧化生成二氧化硫气体，随后进行除尘除湿净化以保护下游催化系统。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "2. Oxy hóa xúc tác chuyển hóa SO₂ thành SO₃",
+          "en": "2. Catalytic Oxidation of SO₂ to SO₃",
+          "zh": "2. 二氧化硫催化氧化制三氧化硫"
+        },
+        "description": {
+          "vi": "Khí SO₂ tinh sạch đi qua tháp tiếp xúc nhiều tầng có xúc tác dị thể để chuyển hóa thuận nghịch thành khí SO₃, thu hồi nhiệt thừa phát điện.",
+          "en": "Purified SO₂ passes through a multi-stage converter over a heterogeneous catalyst bed to form SO₃ with waste-heat recovery.",
+          "zh": "净化后的SO₂气体通过多段非均相催化转化器生成SO₃，并回收反应余热。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "3. Hấp thụ kép bằng axit sunfuric đậm đặc (qua pha oleum)",
+          "en": "3. Double Absorption via Concentrated H₂SO₄ / Oleum",
+          "zh": "3. 浓硫酸吸收与两转两吸工艺"
+        },
+        "description": {
+          "vi": "SO₃ được hấp thụ vào dòng axit sunfuric đặc tạo oleum thay vì cho tiếp xúc trực tiếp với nước (tránh tạo sương mù axit khó thu hồi).",
+          "en": "SO₃ is absorbed into circulating concentrated H₂SO₄ rather than direct water spraying (avoiding persistent acid mist formation).",
+          "zh": "SO₃被循环浓硫酸吸收形成发烟硫酸，避免直接用水喷淋吸收产生难以捕集的酸雾。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "4. Pha loãng có kiểm soát đạt nồng độ thương phẩm",
+          "en": "4. Controlled Dilution to Commercial Strength",
+          "zh": "4. 受控稀释调配成品浓度"
+        },
+        "description": {
+          "vi": "Dòng oleum được pha loãng an toàn trong hệ thống làm mát tuần hoàn để cho sản phẩm H₂SO₄ 98% và các cấp nồng độ công nghiệp.",
+          "en": "Oleum is safely diluted in cooled circulation loops to yield 98% H₂SO₄ and commercial grades.",
+          "zh": "发烟硫酸在带冷却循环的吸收稀释系统中安全调配成98%等商品级硫酸。"
+        }
+      }
+    ],
+    "economicSignificance": {
+      "vi": "Là một trong những hóa chất công nghiệp có sản lượng lớn nhất toàn cầu, thước đo phát triển của ngành phân bón, hóa dầu, luyện kim và chế tạo ắc quy.",
+      "en": "Among the highest-volume industrial chemicals worldwide, serving as a bellwether for fertilizers, metallurgy, petrochemicals, and battery manufacturing.",
+      "zh": "全球产量最大的基础工业化学品之一，是衡量化肥、冶金、石化及电池制造业发展水平的关键基础原料。"
+    }
+  },
+  "applications": {
+    "byIndustry": [
+      {
+        "industry": {
+          "vi": "Sản xuất phân bón (lân DAP, NPK, supe lân, amoni sunfat)",
+          "en": "Phosphate & Nitrogen Fertilizer Production",
+          "zh": "磷肥与化肥工业（DAP、过磷酸钙、硫酸铵）"
+        },
+        "role": {
+          "vi": "Phân hủy quặng apatit/photphat để sản xuất axit photphoric và phân lân supe.",
+          "en": "Acidulates phosphate rock to produce phosphoric acid and superphosphate fertilizers.",
+          "zh": "酸解磷矿石以生产磷酸和过磷酸钙化肥。"
+        }
+      },
+      {
+        "industry": {
+          "vi": "Xi mạ điện & tẩy gỉ bề mặt kim loại",
+          "en": "Electroplating & Metal Surface Pickling",
+          "zh": "电镀与金属表面酸洗"
+        },
+        "role": {
+          "vi": "Tẩy lớp oxit trên thép cán trước khi mạ kẽm/niken/crom và làm chất điện phân trong bể mạ đồng, mạ kẽm.",
+          "en": "Removes surface mill scale/oxides before plating and serves as electrolyte in copper/zinc electroplating baths.",
+          "zh": "去除镀前金属表面氧化皮，并作为镀铜、镀锌槽液的电解质组分。"
+        }
+      },
+      {
+        "industry": {
+          "vi": "Sản xuất ắc quy chì-axit",
+          "en": "Lead-Acid Battery Manufacturing",
+          "zh": "铅酸蓄电池制造"
+        },
+        "role": {
+          "vi": "Dung dịch H₂SO₄ tinh khiết cao (~33–37%) đóng vai trò chất điện phân trong bình ắc quy khởi động và lưu trữ điện.",
+          "en": "High-purity dilute H₂SO₄ (~33–37%) functions as the electrolyte in automotive and industrial lead-acid batteries.",
+          "zh": "高纯度稀硫酸（约33–37%）用作汽车及工业铅酸蓄电池的电解液。"
+        }
+      },
+      {
+        "industry": {
+          "vi": "Xử lý nước & công nghiệp hóa chất",
+          "en": "Water Treatment & Chemical Synthesis",
+          "zh": "水处理与化工合成"
+        },
+        "role": {
+          "vi": "Điều chỉnh hạ pH nước thải kiềm, tái sinh nhựa trao đổi ion cation và sản xuất phèn nhôm.",
+          "en": "Lowers alkaline wastewater pH, regenerates cation-exchange resins, and manufactures alum coagulants.",
+          "zh": "调节碱性废水pH、再生阳离子交换树脂及生产硫酸铝絮凝剂。"
+        }
+      }
+    ],
+    "vietnamAndDongNaiContext": {
+      "vi": "Tại Đồng Nai (KCN Biên Hòa 1–2, Amata, Nhơn Trạch, Long Thành, KCN Gò Dầu), axit sunfuric được sử dụng rộng rãi trong các nhà máy xi mạ phụ tùng, sản xuất phân bón NPK/DAP, sản xuất ắc quy chì-axit và hệ thống xử lý nước thải công nghiệp; cần kiểm soát chặt chẽ hồ sơ tiền chất khi lưu thông giữa nhà cung cấp và cơ sở sử dụng.",
+      "en": "In Dong Nai Province (Bien Hoa 1–2, Amata, Nhon Trach, Long Thanh, and Go Dau industrial zones), sulfuric acid is heavily consumed in electroplating shops, NPK/phosphate fertilizer plants, lead-acid battery assembly, and industrial effluent treatment, requiring strict precursor transfer records.",
+      "zh": "在同奈省（边和工业区、Amata、仁泽、隆成及Gò Dầu工业区），硫酸广泛用于零部件电镀厂、复合肥生产、铅酸蓄电池制造及工业废水处理；储运和使用环节须严格履行易制毒前体控制档案管理。"
+    }
+  },
+  "degradationAndStorage": {
+    "mechanism": {
+      "vi": "H₂SO₄ đậm đặc rất háo nước, liên tục hút hơi ẩm từ không khí ẩm khiến nồng độ bề mặt bị pha loãng dần (giảm tính năng và tỏa nhiệt nhẹ); ngoài ra axit đặc làm hóa than các hạt bụi hữu cơ rơi vào, khiến dung dịch chuyển màu nâu sẫm hoặc đen.",
+      "en": "Concentrated H₂SO₄ is intensely hygroscopic, absorbing atmospheric moisture and gradually diluting exposed surface layers; it also dehydrates and chars airborne organic dust, darkening the liquid to brown or black.",
+      "zh": "浓硫酸具有极强吸水性，敞口时会持续吸收空气水汽导致表层浓度下降；同时会将落入的有机粉尘脱水碳化，使酸液颜色变深为棕色或黑色。"
+    },
+    "visualSigns": {
+      "vi": "Dung dịch chuyển từ trong suốt sang vàng nâu, nâu sẫm hoặc đen do tạp chất hữu cơ/sắt; mức chất lỏng trong bình hở tăng lên do hút ẩm; có hiện tượng ăn mòn rỉ sét quanh van/bồn kim loại.",
+      "en": "Color shifts from clear to amber, dark brown, or black from organic charring or iron pickup; liquid volume increases in unsealed vessels from moisture absorption; corrosion scaling around metal fittings.",
+      "zh": "因有机物碳化或铁污染，液体由无色变为棕黄、深棕或黑色；未密封容器液位因吸水而升高；金属阀门接口周围出现锈蚀结垢。"
+    },
+    "acceleratingFactors": {
+      "vi": "Độ ẩm không khí cao, nắp đậy không kín, rơi vãi mảnh giấy/gỗ/bụi hữu cơ vào axit, hoặc nhiệt độ cao gần vật liệu dễ cháy.",
+      "en": "High ambient humidity, loose caps, contamination with paper/wood/organic dust, or elevated storage temperatures.",
+      "zh": "高湿环境、容器未密闭、混入纸屑/木屑/有机粉尘，或储存环境温度过高。"
+    },
+    "storageInstructions": {
+      "vi": "Bảo quản trong bao bì chuyên dụng chịu axit kín khí, nơi khô ráo, mát, thông gió tốt và có khay/đê chống tràn lót vật liệu kháng axit; cách ly hoàn toàn khỏi kiềm, bột kim loại, chất oxy hóa mạnh (clorat, pemanganat), xyanua, sunfua và vật liệu dễ cháy.",
+      "en": "Store in tightly sealed acid-resistant containers in a cool, dry, well-ventilated area with acid-resistant secondary containment; strictly segregate from alkalis, metal powders, strong oxidizers, cyanides, sulfides, and combustibles.",
+      "zh": "储存在密闭耐酸专用容器中，置于阴凉、干燥、通风良好处并配备耐酸防泄漏围堰；与碱类、金属粉末、强氧化剂、氰化物、硫化物及可燃物严格隔离。"
+    },
+    "shelfLife": {
+      "vi": "Ổn định lâu dài (thường 24–36 tháng) nếu giữ kín tuyệt đối tránh hút ẩm và nhiễm bẩn; cần kiểm tra hạn dùng và thông số theo SDS/COA của nhà cung cấp.",
+      "en": "Chemically stable for 24–36 months when kept strictly sealed against moisture and organic contamination; verify per supplier SDS/COA.",
+      "zh": "在严格密封防潮防有机污染条件下通常可稳定保存24–36个月；具体请以供应商SDS/COA为准。"
+    }
+  },
+  "operationalRisks": [
+    {
+      "mistake": {
+        "vi": "Đổ nước vào axit sunfuric đậm đặc (96–98%)",
+        "en": "Pouring water into concentrated sulfuric acid (96–98%)",
+        "zh": "将水倒入96–98%浓硫酸中"
+      },
+      "consequence": {
+        "vi": "Nước nhẹ hơn (1,0 g/mL so với 1,84 g/mL) nổi trên bề mặt, giải phóng nhiệt pha loãng cực lớn tại lớp ranh giới gây sôi bùng tức thời và phun bắn axit nóng bỏng khắp xung quanh.",
+        "en": "Lighter water floats atop denser acid (1.0 vs. 1.84 g/mL), releasing intense heat at the interface that triggers violent boiling and explosive ejection of scalding acid.",
+        "zh": "密度较小的水浮于浓酸表面（1.0对比1.84 g/mL），界面剧烈放热引发瞬间爆沸并向四周喷溅高温浓酸。"
+      },
+      "correctWay": {
+        "vi": "Luôn rót từ từ axit vào lượng nước lạnh đã đong sẵn, khuấy đều liên tục và đặt bình trong bể nước đá khi pha lượng lớn hoặc độ chênh nồng độ cao.",
+        "en": "Always add acid slowly to pre-measured cold water with continuous stirring, using an ice-water cooling bath for large batches or high concentration drops.",
+        "zh": "始终将酸缓慢加入预先计量的冷水中并持续搅拌，大批量或高浓度差稀释时置于冰水浴中冷却。"
+      }
+    },
+    {
+      "mistake": {
+        "vi": "Dùng giẻ lau giấy/vải cotton để lau vết đổ axit đặc hoặc lưu trữ gần thùng giấy carton",
+        "en": "Wiping concentrated sulfuric acid spills with paper/cotton rags or storing near cardboard",
+        "zh": "用纸巾或棉布擦拭浓硫酸泄漏，或将其存放在纸箱旁"
+      },
+      "consequence": {
+        "vi": "Axit đặc háo nước mạnh gây hóa than, sinh nhiệt và có thể bốc cháy vật liệu xenlulozo.",
+        "en": "Concentrated acid violently dehydrates and chars cellulose, generating heat that can ignite paper or cotton.",
+        "zh": "浓硫酸强脱水使纤维素瞬间碳化放热，可能引燃纸张或棉布。"
+      },
+      "correctWay": {
+        "vi": "Dùng chất thấm vô cơ trơ (cát khô, vermiculit, diatomit hoặc bộ spill kit kháng axit chuyên dụng) để khoanh vùng và thu gom.",
+        "en": "Contain and absorb spills using dry inert mineral absorbents (sand, vermiculite, diatomite, or acid-rated spill pads).",
+        "zh": "使用干燥惰性无机吸附剂（干砂、蛭石、硅藻土或专用耐酸吸附套件）围堵和吸附。"
+      }
+    },
+    {
+      "mistake": {
+        "vi": "Pha loãng trong bình thủy tinh mỏng thông thường hoặc không có khay chống tràn",
+        "en": "Diluting concentrated H₂SO₄ in thin non-borosilicate glass or without secondary containment",
+        "zh": "在普通薄壁玻璃容器中进行稀释或未设置防泄漏托盘"
+      },
+      "consequence": {
+        "vi": "Sốc nhiệt làm nứt vỡ bình thủy tinh, gây tràn lượng lớn axit nóng ra sàn làm việc.",
+        "en": "Thermal shock cracks standard glass vessels, releasing hot corrosive acid onto the work bench and floor.",
+        "zh": "剧烈放热产生的热冲击导致普通玻璃破裂，引发高温强酸大面积泄漏。"
+      },
+      "correctWay": {
+        "vi": "Sử dụng cốc/bình thành dày bằng thủy tinh borosilicate hoặc PTFE đặt trong bể làm mát/khay hứng chống tràn chịu axit.",
+        "en": "Use heavy-wall borosilicate glass or PTFE vessels placed inside a cooling bath or acid-resistant spill tray.",
+        "zh": "使用厚壁硼硅酸盐玻璃或PTFE容器，并置于冷却槽或耐酸防泄漏托盘内操作。"
+      }
+    }
+  ],
+  "incompatibilitySummary": [
+    {
+      "targetGroup": {
+        "vi": "Nước (khi đổ sai thứ tự: đổ nước vào axit đặc)",
+        "en": "Water (when added improperly into concentrated acid)",
+        "zh": "水（错误操作将水倒入浓酸时）"
+      },
+      "hazardWarning": {
+        "vi": "Tỏa nhiệt cực mạnh gây sôi bùng và bắn axit ăn mòn nguy hiểm.",
+        "en": "Extreme exothermic heat causing violent localized boiling and hazardous acid splashing.",
+        "zh": "剧烈放热导致局部爆沸并引发危险酸液喷溅。"
+      }
+    },
+    {
+      "targetGroup": {
+        "vi": "Kiềm mạnh & bazơ (NaOH, KOH, NH₄OH, CaO)",
+        "en": "Strong alkalis & bases (NaOH, KOH, NH₄OH, CaO)",
+        "zh": "强碱及碱性物质（氢氧化钠、氢氧化钾、氨水、生石灰）"
+      },
+      "hazardWarning": {
+        "vi": "Phản ứng trung hòa tỏa nhiệt dữ dội, gây sôi bắn hỗn hợp ăn mòn và áp suất trong bồn kín.",
+        "en": "Violent exothermic neutralization causing boiling spatter and dangerous pressure buildup in closed vessels.",
+        "zh": "剧烈中和放热引起沸腾喷溅，并在密闭容器中造成危险超压。"
+      }
+    },
+    {
+      "targetGroup": {
+        "vi": "Muối xyanua, sunfua, hypoclorit (NaCN, Na₂S, NaOCl)",
+        "en": "Cyanides, sulfides, and hypochlorites (NaCN, Na₂S, NaOCl)",
+        "zh": "氰化物、硫化物及次氯酸盐（氰化钠、硫化钠、次氯酸钠）"
+      },
+      "hazardWarning": {
+        "vi": "Phản ứng giải phóng các khí độc chết người hoặc khí ăn mòn kích ứng cấp tính (HCN, H₂S, Cl₂); nghiêm cấm lưu trữ chung hoặc để rò rỉ tiếp xúc nhau.",
+        "en": "Contact evolves lethal or acutely toxic/corrosive gases (HCN, H₂S, Cl₂); strict physical segregation is mandatory.",
+        "zh": "接触会释放剧毒或强腐蚀性窒息气体（HCN、H₂S、Cl₂），必须严格隔离储存与防止交叉泄漏。"
+      }
+    },
+    {
+      "targetGroup": {
+        "vi": "Kim loại hoạt động & chất oxy hóa mạnh (Al, Zn, Fe, KMnO₄, KClO₃)",
+        "en": "Reactive metals & strong oxidizers (Al, Zn, Fe, KMnO₄, chlorates)",
+        "zh": "活泼金属及强氧化剂（铝、锌、铁、高锰酸钾、氯酸盐）"
+      },
+      "hazardWarning": {
+        "vi": "Axit loãng ăn mòn kim loại sinh khí H₂ dễ cháy nổ; axit đặc tiếp xúc chất oxy hóa mạnh có thể gây phản ứng nổ hoặc bốc cháy tự phát.",
+        "en": "Dilute acid corrodes metals evolving explosive H₂ gas; concentrated acid with strong oxidizers risks violent explosion or spontaneous fire.",
+        "zh": "稀酸腐蚀金属释放易爆H₂气；浓酸接触强氧化剂可能引发剧烈爆炸或自燃火灾。"
+      }
+    }
+  ],
+  "safety": {
+    "mandatoryPpe": {
+      "vi": "Kính chống hóa chất kín kèm tấm che mặt toàn phần, găng tay cao su butyl hoặc Viton/neoprene chuyên dụng chịu axit đặc, tạp dề chống axit phủ dài và ủng bảo hộ.",
+      "en": "Chemical splash goggles plus full face shield, butyl or Viton/neoprene acid-resistant gloves, full-length acid-resistant apron/coat, and chemical boots.",
+      "zh": "防溅护目镜加全面罩、耐浓酸丁基或氟橡胶/氯丁橡胶手套、长款防酸围裙及防酸靴。"
+    },
+    "ventilationAndEmergencyEquipment": {
+      "vi": "Thao tác pha loãng axit đậm đặc trong tủ hút (fume hood) hoặc hệ thống hút cục bộ chống ăn mòn; bố trí vòi rửa mắt và tắm khẩn cấp trong vòng 10 giây di chuyển.",
+      "en": "Perform concentrated acid dilution inside a corrosion-resistant fume hood or local exhaust; keep emergency eyewash and safety shower within 10 seconds reach.",
+      "zh": "浓酸稀释应在耐腐蚀通风橱或局部排风下操作；10秒可达范围内配备洗眼器与紧急冲淋装置。"
+    },
+    "firstAid": {
+      "eye": {
+        "vi": "Rửa ngay dưới dòng nước sạch chảy liên tục ít nhất 30 phút, mở rộng mí mắt, tháo kính áp tròng nếu dễ lấy; chuyển cấp cứu chuyên khoa mắt lập tức.",
+        "en": "Immediately irrigate eyes with clean running water for at least 30 minutes holding eyelids apart; remove contact lenses if easily done; obtain immediate ophthalmological care.",
+        "zh": "立即撑开眼睑用大量流动清水冲洗至少30分钟；若方便取下隐形眼镜则取下；立即送眼科急救。"
+      },
+      "skin": {
+        "vi": "Nếu dính axit đặc 98% với lượng nhỏ có thể thấm nhanh bề mặt trước hoặc xả ngay bằng vòi tắm khẩn cấp LƯỢNG NƯỚC CỰC LỚN liên tục tối thiểu 20–30 phút để vừa rửa trôi vừa tản nhiệt pha loãng; cởi bỏ quần áo nhiễm bẩn và gọi cấp cứu; không bôi kiềm lên vết bỏng.",
+        "en": "Under an emergency safety shower, flush immediately with MASSIVE continuous running water for at least 20–30 minutes to rapidly wash away acid and dissipate heat of dilution; remove contaminated clothing; do NOT apply alkalis to burns.",
+        "zh": "立即在紧急冲淋下用大量流动清水持续冲洗至少20–30分钟（大水量冲洗可同时冲走酸液并带走稀释热量）；脱去污染衣物并就医；严禁涂抹碱液中和。"
+      },
+      "inhalation": {
+        "vi": "Đưa nạn nhân ra không khí trong lành, giữ tư thế nửa ngồi yên tĩnh; nếu khó thở hoặc hít phải sương axit nhiều, cho thở oxy và chuyển bệnh viện theo dõi phù phổi muộn.",
+        "en": "Move to fresh air and keep at rest in a half-upright position; administer oxygen if breathing is labored and seek medical observation for delayed pulmonary edema.",
+        "zh": "迅速转移至空气新鲜处保持半卧休息；呼吸困难时给予吸氧并送医观察以防迟发性肺水肿。"
+      },
+      "ingestion": {
+        "vi": "Súc miệng ngay; cho uống từng ngụm nước nhỏ nếu còn tỉnh táo; TUYỆT ĐỐI KHÔNG gây nôn (tránh bỏng thực quản lần 2); chuyển cấp cứu ngay.",
+        "en": "Rinse mouth immediately; give small sips of water if conscious; do NOT induce vomiting; transport to emergency medical care immediately.",
+        "zh": "立即漱口；意识清醒者可少量饮水；严禁催吐以免二次灼伤食道；立即送医急救。"
+      }
+    },
+    "spillResponse": {
+      "vi": "Cách ly khu vực, tắt nguồn nhiệt/tia lửa, trang bị PPE đầy đủ. Khoanh vùng bằng vật liệu vô cơ trơ khô (cát khô, vermiculit), KHÔNG phun nước trực tiếp vào vũng axit đặc. Thu gom vào thùng nhựa chịu axit hoặc trung hòa thận trọng từng bước bằng natri cacbonat/natri bicacbonat loãng sau khi đã hấp phụ; tránh chảy vào cống.",
+      "en": "Isolate area and wear full PPE. Dike with dry inert mineral absorbent (dry sand, vermiculite) — NEVER spray water directly onto concentrated acid pools. Recover into acid-resistant drums or cautiously neutralize absorbed residue with soda ash/bicarbonate; keep out of drains.",
+      "zh": "隔离现场并穿戴全套PPE。用干燥惰性无机吸附材料（干砂、蛭石）筑堤围堵吸附，严禁直接向浓酸积液喷水。收集至耐酸废液桶或对吸附残渣用纯碱/小苏打谨慎中和；防止流入下水道。"
+    },
+    "wasteAndQcvn": {
+      "vi": "Nước thải axit sau trung hòa phải đạt pH 6–9 theo QCVN 40:2021/BTNMT; chất thải nguy hại axit sunfuric và cặn hấp phụ phải lưu giữ và chuyển giao đơn vị có giấy phép xử lý CTNH.",
+      "en": "Neutralized acidic wastewater must satisfy pH 6–9 under QCVN 40:2021/BTNMT; spent acid and contaminated absorbents must be manifested and treated as hazardous waste.",
+      "zh": "中和处理后的废水pH须符合 QCVN 40:2021/BTNMT（6–9）要求；废硫酸及吸附残渣须交由有资质的危险废物处置单位处理。"
+    },
+    "fireProtection": {
+      "vi": "Bản thân H₂SO₄ không cháy nhưng dễ gây cháy vật liệu hữu cơ và giải phóng khí H₂ khi gặp kim loại. Với cháy xung quanh, dùng bột khô hoặc CO₂; chỉ dùng sương nước từ xa để làm mát bồn chứa nguyên vẹn, tránh nước rơi vào axit đặc hở.",
+      "en": "H₂SO₄ is non-flammable but can ignite organics and evolve H₂ with metals. Fight surrounding fires with dry chemical or CO₂; use water spray only from a safe distance to cool intact tanks, keeping water out of open concentrated acid.",
+      "zh": "硫酸自身不燃但可引燃有机物并在遇金属时产氢。周围火灾可使用干粉或CO₂灭火；仅可在安全距离用雾状水冷却完整储罐，严防水进入敞口浓硫酸。"
+    },
+    "occupationalExposureLimits": {
+      "twa": {
+        "vi": "1,0 mg/m³ (QCVN 03:2019/BYT, đơn vị sương axit; lưu ý sương axit vô cơ mạnh chứa H₂SO₄ xếp nhóm IARC 1).",
+        "en": "1.0 mg/m³ (Vietnam QCVN 03:2019/BYT TWA as acid mist; strong inorganic acid mists containing H₂SO₄ are classified IARC Group 1).",
+        "zh": "1.0 mg/m³（越南 QCVN 03:2019/BYT 8小时TWA，以酸雾计；含硫酸的强无机酸雾被IARC列为1类致癌物）。"
+      },
+      "stel": {
+        "vi": "2,0 mg/m³ (QCVN 03:2019/BYT, giới hạn tiếp xúc ngắn hạn 15 phút).",
+        "en": "2.0 mg/m³ (Vietnam QCVN 03:2019/BYT 15-min STEL).",
+        "zh": "2.0 mg/m³（越南 QCVN 03:2019/BYT 15分钟短时间接触容许浓度STEL）。"
+      },
+      "referenceStandard": "QCVN 03:2019/BYT (Thông tư 10/2019/TT-BYT) & NIOSH REL (1 mg/m³)"
+    }
+  },
+  "vietnamLegal": {
+    "classification": {
+      "vi": "Hóa chất cơ bản thuộc lĩnh vực công nghiệp hóa chất trọng điểm (Phụ lục I) và Hóa chất cần kiểm soát đặc biệt (Phụ lục III — bao gồm tiền chất công nghiệp nhóm 2) theo Nghị định 24/2026/NĐ-CP và Luật Hóa chất 69/2025/QH15.",
+      "en": "Basic chemical in key chemical industries (Appendix I) and Chemical subject to Special Control (Appendix III — including industrial drug precursor Group 2) under Decree 24/2026/ND-CP and Chemical Law 69/2025/QH15.",
+      "zh": "依据第69/2025/QH15号化学品法及第24/2026/NĐ-CP号议定，属于重点化工行业基础化学品（附录I）及特殊管控化学品（附录III，含第二类工业易制毒前体）。"
+    },
+    "legalBasis": [
+      "Luật Hóa chất số 69/2025/QH15 (hiệu lực 01/01/2026)",
+      "Nghị định 24/2026/NĐ-CP (Phụ lục I & Phụ lục III — Hóa chất cần kiểm soát đặc biệt / tiền chất công nghiệp)",
+      "Nghị định 25/2026/NĐ-CP (Điều kiện an toàn, an ninh hóa chất & quản lý hóa chất kiểm soát đặc biệt)",
+      "Nghị định 26/2026/NĐ-CP (Khai báo hóa chất & quản lý hóa chất trong sản phẩm)"
+    ],
+    "importDeclaration": {
+      "vi": "Bắt buộc khai báo hóa chất nhập khẩu trên Cổng thông tin một cửa quốc gia (HS 2807.00.00, CAS 7664-93-9) và đáp ứng giấy phép xuất nhập khẩu hóa chất cần kiểm soát đặc biệt/tiền chất công nghiệp theo Nghị định 25/2026/NĐ-CP và 26/2026/NĐ-CP.",
+      "en": "Mandatory National Single Window import declaration (HS 2807.00.00, CAS 7664-93-9) plus import/export licensing for special-control chemicals and industrial precursors under Decrees 25/2026/ND-CP and 26/2026/ND-CP.",
+      "zh": "须通过国家单一窗口办理进口化学品申报（HS 2807.00.00，CAS 7664-93-9），并依据第25/2026/NĐ-CP与第26/2026/NĐ-CP号议定办理特殊管控化学品/工业前体进出口许可。"
+    },
+    "licensingAndControl": {
+      "vi": "Cơ sở sản xuất, kinh doanh phải có Giấy phép đối với hóa chất cần kiểm soát đặc biệt; mọi giao dịch mua bán bắt buộc lập và lưu giữ Phiếu kiểm soát mua bán, sổ theo dõi xuất-nhập-tồn nghiêm ngặt để phòng ngừa thất thoát tiền chất.",
+      "en": "Producers and distributors must hold a Special-Control Chemical License; every transaction requires mandatory Purchase/Sale Control Slips and strict inventory reconciliation to prevent precursor diversion.",
+      "zh": "生产和经销单位须取得特殊管控化学品许可证；每笔交易必须开具并留存购销控制单及严格台账，防止前体流弊。"
+    },
+    "mixtureThreshold": {
+      "vi": "Hỗn hợp có chứa H₂SO₄ thuộc diện kiểm soát đặc biệt nếu đạt ngưỡng hàm lượng quy định tại phụ lục Nghị định 24/2026/NĐ-CP; cần đối chiếu quy định hiện hành và kiểm tra theo SDS của nhà cung cấp.",
+      "en": "Mixtures containing H₂SO₄ trigger special-control and precursor rules above threshold concentrations set in Decree 24/2026/ND-CP appendices; verify per current regulation and supplier SDS.",
+      "zh": "含硫酸的混合物达到第24/2026/NĐ-CP号议定附录规定浓度阈值时亦受特殊管控，应核对现行法规并以供应商SDS为准。"
+    },
+    "legalVerifiedAt": "2026-12-26"
+  },
+  "updatedAt": "2026-12-26",
+  "nguon": [
+    {
+      "name": "PubChem Compound Summary: Sulfuric Acid",
+      "refId": "CID 1118",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Sulfuric-Acid",
+      "note": "Molecular formula, SMILES, CAS 7664-93-9, GHS classification"
+    },
+    {
+      "name": "GESTIS Substance Database: Sulfuric acid",
+      "refId": "ZVG 1170",
+      "url": "https://gestis-database.dguv.de/data?name=001170",
+      "note": "Density/concentration data at 20°C, incompatibilities, PPE & spill control"
+    },
+    {
+      "name": "NIOSH Pocket Guide: Sulfuric Acid",
+      "refId": "CAS 7664-93-9",
+      "url": "https://www.cdc.gov/niosh/npg/npgd0577.html",
+      "note": "Exposure limits and emergency first aid"
+    },
+    {
+      "name": "QCVN 03:2019/BYT & Luật Hóa chất 69/2025/QH15 / NĐ 24-25-26/2026/NĐ-CP",
+      "refId": "69/2025/QH15",
+      "url": "https://vbpl.vn",
+      "note": "Vietnam OEL (TWA 1.0 mg/m3, STEL 2.0 mg/m3) & special-control precursor framework"
+    }
+  ]
+}

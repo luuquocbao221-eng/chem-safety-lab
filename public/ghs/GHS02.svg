@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="GHS02 - Flame">
+  <title>GHS02 - Flame</title>
+  <polygon points="64,7 121,64 64,121 7,64" fill="#ffffff" stroke="#dc2626" stroke-width="8" stroke-linejoin="miter"/>
+  <g fill="#0f172a">
+    <path d="M64,31 C68,42 61,48 64,56 C67,50 74,46 75,39 C81,47 83,56 79,64 C83,61 86,57 86,52 C91,62 88,79 75,85 C70,87 58,87 53,85 C39,79 38,61 46,50 C46,55 49,59 52,61 C49,50 54,39 64,31 Z"/>
+    <path d="M64,58 C61,65 65,70 63,75 C67,72 70,69 70,64 C73,69 72,78 65,81 C59,81 55,75 57,68 C58,64 61,61 64,58 Z" fill="#ffffff"/>
+    <rect x="44" y="88.5" width="40" height="3.8" rx="1.5"/>
+  </g>
+</svg>

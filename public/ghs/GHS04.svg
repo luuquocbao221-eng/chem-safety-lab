@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="GHS04 - Gas Cylinder">
+  <title>GHS04 - Gas Cylinder</title>
+  <polygon points="64,7 121,64 64,121 7,64" fill="#ffffff" stroke="#dc2626" stroke-width="8" stroke-linejoin="miter"/>
+  <g fill="#0f172a" transform="rotate(45 64 64)">
+    <rect x="54" y="45" width="20" height="44" rx="9"/>
+    <rect x="54" y="76" width="20" height="13" rx="3"/>
+    <rect x="60.5" y="37" width="7" height="10" rx="1.5"/>
+    <rect x="56" y="33" width="16" height="4.5" rx="1.5"/>
+    <rect x="62" y="30" width="4" height="4"/>
+  </g>
+</svg>

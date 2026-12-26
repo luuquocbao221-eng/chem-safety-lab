@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="GHS03 - Flame Over Circle (Oxidizer)">
+  <title>GHS03 - Flame Over Circle (Oxidizer)</title>
+  <polygon points="64,7 121,64 64,121 7,64" fill="#ffffff" stroke="#dc2626" stroke-width="8" stroke-linejoin="miter"/>
+  <g fill="#0f172a">
+    <path d="M64,30 C68,39 62,44 65,51 C68,46 73,42 74,36 C80,43 81,52 77,58 C81,56 83,53 84,48 C87,55 85,63 79,67 L74,64 C75,58 72,53 69,51 C69,55 66,58 64,59 C61,58 58,54 58,50 C55,54 53,59 54,64 L49,67 C43,62 42,53 48,44 C48,49 51,52 53,54 C51,44 56,36 64,30 Z"/>
+    <circle cx="64" cy="74" r="10.5" fill="none" stroke="#0f172a" stroke-width="4.5"/>
+    <rect x="45" y="88.5" width="38" height="3.8" rx="1.5"/>
+  </g>
+</svg>

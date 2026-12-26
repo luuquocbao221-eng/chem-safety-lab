@@ -1,0 +1,513 @@
+{
+  "id": "nh4oh",
+  "group": "A",
+  "dataCompleteness": "scaffold",
+  "category": "alkali",
+  "aqueousDilutionSupported": true,
+  "identity": {
+    "name": {
+      "vi": "Dung dịch Amoniac (Amoni hydroxit)",
+      "en": "Ammonium Hydroxide (Ammonia Solution)",
+      "zh": "氨溶液（氨水）"
+    },
+    "chineseGb": {
+      "hanzi": "氨溶液",
+      "pinyin": "ānróngyè",
+      "gbStandardRef": "GB/T 631-2007 / GB 12268-2012"
+    },
+    "iupacName": "Ammonia aqueous solution",
+    "tradeNames": {
+      "vi": ["Nước amoniac", "Amoni hydroxit", "Dung dịch NH₃ 25–28%"],
+      "en": ["Ammonia water", "Aqua ammonia", "Ammonium hydroxide solution"],
+      "zh": ["氨水", "氢氧化铵溶液", "阿摩尼亚水"]
+    },
+    "formula": "NH3·H2O",
+    "formulaDisplay": "NH₃·H₂O",
+    "smiles": "N.O",
+    "pubchemCid": 14923,
+    "cas": "1336-21-6",
+    "hsCode": "2814.20.00",
+    "unNumber": "UN2672",
+    "ghs": {
+      "signalWord": "danger",
+      "pictograms": ["GHS05", "GHS09"],
+      "hStatements": [
+        {
+          "code": "H314",
+          "text": {
+            "vi": "Gây bỏng da nghiêm trọng và hỏng mắt",
+            "en": "Causes severe skin burns and eye damage",
+            "zh": "造成严重皮肤灼伤和眼损伤"
+          }
+        },
+        {
+          "code": "H335",
+          "text": {
+            "vi": "Có thể gây kích ứng đường hô hấp (khí NH₃ bay hơi)",
+            "en": "May cause respiratory irritation (ammonia vapor)",
+            "zh": "可能引起呼吸道刺激（氨气挥发）"
+          }
+        },
+        {
+          "code": "H400",
+          "text": {
+            "vi": "Rất độc đối với sinh vật thủy sinh",
+            "en": "Very toxic to aquatic life",
+            "zh": "对水生生物毒性极大"
+          }
+        }
+      ],
+      "pStatements": [
+        {
+          "code": "P261",
+          "text": {
+            "vi": "Tránh hít hơi/sương amoniac",
+            "en": "Avoid breathing ammonia mist/vapors",
+            "zh": "避免吸入氨水蒸气/喷雾"
+          }
+        },
+        {
+          "code": "P273",
+          "text": {
+            "vi": "Tránh thải ra môi trường",
+            "en": "Avoid release to the environment",
+            "zh": "避免释放到环境中"
+          }
+        },
+        {
+          "code": "P280",
+          "text": {
+            "vi": "Đeo găng tay bảo hộ, quần áo bảo hộ, kính bảo hộ và mặt nạ che mặt",
+            "en": "Wear protective gloves, protective clothing, eye protection, and face protection",
+            "zh": "戴防护手套、穿防护服、戴防护眼镜和面罩"
+          }
+        },
+        {
+          "code": "P305+P351+P338",
+          "text": {
+            "vi": "NẾU DÍNH MẮT: Rửa cẩn thận bằng nước trong vài phút. Tháo kính áp tròng nếu dễ thực hiện và tiếp tục rửa",
+            "en": "IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses if present and easy to do",
+            "zh": "如进入眼睛：用水小心冲洗几分钟。如戴隐形眼镜且可方便取出，取出并继续冲洗"
+          }
+        }
+      ]
+    }
+  },
+  "structure": {
+    "svg2dPath": "structures/2d/nh4oh.svg",
+    "sdf3dPath": "structures/3d/nh4oh.sdf",
+    "bondType": {
+      "vi": "Phân tử NH₃ liên kết hydro mạnh với H₂O và cân bằng phân ly một phần tạo ion NH₄⁺ và OH⁻",
+      "en": "NH₃ strongly hydrogen-bonded to H₂O with partial equilibrium ionization into NH₄⁺ and OH⁻",
+      "zh": "NH₃ 与 H₂O 之间存在强氢键，并部分电离平衡生成 NH₄⁺ 和 OH⁻"
+    },
+    "molecularGeometry": {
+      "vi": "Chóp tam giác tại nguyên tử Nitơ (NH₃) tương tác với phân tử nước góc gập",
+      "en": "Trigonal pyramidal around nitrogen (NH₃) hydrogen-bonded with bent water molecule",
+      "zh": "氨分子呈三角锥形，与折线形水分子形成氢键缔合"
+    },
+    "polarity": {
+      "vi": "Phân cực mạnh, bazơ yếu bay hơi (pKb ≈ 4,75 ở 25 °C)",
+      "en": "Strongly polar, volatile weak base (pKb ≈ 4.75 at 25 °C)",
+      "zh": "强极性、易挥发的弱碱（25 °C 时 pKb ≈ 4.75）"
+    }
+  },
+  "properties": {
+    "molarMass": 35.046,
+    "appearance": {
+      "vi": "Chất lỏng trong suốt không màu, mùi khai hắc rất đặc trưng của khí amoniac",
+      "en": "Clear colorless liquid with a sharp, pungent characteristic ammonia odor",
+      "zh": "无色透明液体，具有强烈刺激性氨臭味"
+    },
+    "density": {
+      "vi": "0,907 g/mL (25% NH₃) đến 0,898 g/mL (28% NH₃) ở 20 °C — nhẹ hơn nước",
+      "en": "0.907 g/mL (25% NH₃) to 0.898 g/mL (28% NH₃) at 20 °C — lighter than water",
+      "zh": "0.907 g/mL（25% NH₃）至 0.898 g/mL（28% NH₃，20 °C）——密度小于水"
+    },
+    "meltingPoint": {
+      "vi": "-57 °C (dung dịch ~25% NH₃); -72 °C (dung dịch ~28% NH₃)",
+      "en": "-57 °C (~25% NH₃ solution); -72 °C (~28% NH₃ solution)",
+      "zh": "-57 °C（约 25% NH₃ 溶液）；-72 °C（约 28% NH₃ 溶液）"
+    },
+    "boilingPoint": {
+      "vi": "37,7 °C (25% NH₃) đến ~27 °C (28–30% NH₃, giải phóng khí NH₃ mạnh khi ấm)",
+      "en": "37.7 °C (25% NH₃) to ~27 °C (28–30% NH₃; vigorous NH₃ outgassing upon warming)",
+      "zh": "37.7 °C（25% NH₃）至约 27 °C（28–30% NH₃，升温时剧烈逸出氨气）"
+    },
+    "solubilityInWater": {
+      "vi": "Tan hoàn toàn trong nước ở mọi tỷ lệ pha loãng",
+      "en": "Completely miscible with water in all dilution proportions",
+      "zh": "可与水以任意比例混溶"
+    },
+    "ph": {
+      "vi": "Khoảng 11,6 (dung dịch 1 M); > 12 (dung dịch đậm đặc 25–28%)",
+      "en": "Approx. 11.6 (1 M solution); > 12 (concentrated 25–28% solution)",
+      "zh": "约 11.6（1 M 溶液）；> 12（25–28% 浓氨水）"
+    },
+    "vaporPressure": {
+      "vi": "Áp suất hơi riêng phần NH₃ cao (~48 kPa ở 20 °C đối với dung dịch 25%, ~67 kPa đối với 28%, tăng vọt theo nhiệt độ)",
+      "en": "High NH₃ partial vapor pressure (~48 kPa at 20 °C for 25%, ~67 kPa for 28%, rising sharply with temperature)",
+      "zh": "氨蒸气压高（20 °C 时 25% 溶液约 48 kPa，28% 溶液约 67 kPa，随温度升高急剧增大）"
+    },
+    "flashPoint": {
+      "vi": "Không có điểm chớp cháy chuẩn (dung dịch nước không cháy, nhưng khí NH₃ thoát ra có thể cháy trong giới hạn hẹp khi có nguồn lửa mạnh)",
+      "en": "No closed-cup flash point (aqueous solution non-flammable, though released NH₃ gas is weakly flammable in high concentrations)",
+      "zh": "无标准闪点（水溶液不燃，但逸出的氨气在高浓度及强点火源下具弱可燃性）"
+    },
+    "explosiveLimits": {
+      "vi": "Khí NH₃ khan thoát ra: 15–28% thể tích trong không khí",
+      "en": "For evolved anhydrous NH₃ gas: 15–28% vol in air",
+      "zh": "逸出无水氨气在空气中的爆炸极限：15–28%（体积分数）"
+    }
+  },
+  "commercialGrades": {
+    "commonConcentrations": [
+      {
+        "label": {
+          "vi": "Dung dịch Amoniac công nghiệp 25% NH₃ (~13,3 M)",
+          "en": "Industrial Ammonia Solution 25% NH₃ (~13.3 M)",
+          "zh": "工业氨水 25% NH₃（约 13.3 M）"
+        },
+        "massPercent": 25,
+        "molarityApprox": 13.31,
+        "densityAt20C": 0.907
+      },
+      {
+        "label": {
+          "vi": "Dung dịch Amoniac chuẩn PTN 28% NH₃ (~14,8 M)",
+          "en": "Reagent Grade Ammonia Solution 28% NH₃ (~14.8 M)",
+          "zh": "分析纯氨水 28% NH₃（约 14.8 M）"
+        },
+        "massPercent": 28,
+        "molarityApprox": 14.76,
+        "densityAt20C": 0.898
+      }
+    ],
+    "purityGrades": [
+      {
+        "grade": "AR / GR (25–28% NH₃)",
+        "description": {
+          "vi": "Cần kiểm tra theo SDS của nhà cung cấp (tinh khiết phân tích, cặn bay hơi thấp)",
+          "en": "Verify per supplier SDS (analytical reagent grade, low non-volatile residue)",
+          "zh": "请以供应商SDS为准（分析纯级，蒸发残渣低）"
+        }
+      },
+      {
+        "grade": "Technical / Electronic Grade (25–28% NH₃)",
+        "description": {
+          "vi": "Cần kiểm tra theo SDS của nhà cung cấp (dùng cho dệt nhuộm, xử lý nước, điện tử)",
+          "en": "Verify per supplier SDS (used in textile dyeing, water treatment, and electronics)",
+          "zh": "请以供应商SDS为准（用于印染、水处理及电子工业）"
+        }
+      }
+    ],
+    "standards": ["GB/T 631-2007", "ACS Reagent Grade", "SEMI C21 (Electronic Grade)"],
+    "conversionTable": [
+      { "massPercent": 5, "densityGPerMl": 0.977, "gPerL": 48.9, "molPerL": 2.868 },
+      { "massPercent": 10, "densityGPerMl": 0.957, "gPerL": 95.7, "molPerL": 5.619 },
+      { "massPercent": 20, "densityGPerMl": 0.923, "gPerL": 184.6, "molPerL": 10.839 },
+      { "massPercent": 25, "densityGPerMl": 0.907, "gPerL": 226.8, "molPerL": 13.314 },
+      { "massPercent": 28, "densityGPerMl": 0.898, "gPerL": 251.4, "molPerL": 14.764 }
+    ]
+  },
+  "dilutionParams": {
+    "maxCommercialMassPercent": 30,
+    "maxCommercialMolarity": 15.9,
+    "molarHeatOfDilutionKjPerMol": 8,
+    "additionOrder": "alkali_to_water",
+    "additionOrderRule": {
+      "vi": "Rót TỪ TỪ dung dịch amoniac vào nước lạnh trong tủ hút khí độc để hạn chế thoát khí NH₃ gây bỏng hô hấp và kích ứng mắt.",
+      "en": "Slowly add ammonia solution into cool water inside a fume hood to minimize NH₃ vapor release and inhalation hazard.",
+      "zh": "在通风橱内将氨水缓慢加入冷水中，以减少氨气逸出引起的呼吸道和眼部刺激。"
+    },
+    "recommendedContainers": {
+      "vi": "Thủy tinh borosilicate, HDPE hoặc thép không gỉ 304/316 có nắp chịu áp nhẹ",
+      "en": "Borosilicate glass, HDPE, or 304/316 stainless steel with pressure-relieving closure",
+      "zh": "硼硅玻璃、高密度聚乙烯（HDPE）或 304/316 不锈钢耐压容器"
+    },
+    "incompatibleContainers": {
+      "vi": "Đồng, đồng thau, đồng thanh, kẽm, hợp kim nhôm và thiếc (bị ăn mòn tạo phức amin xanh lam)",
+      "en": "Copper, brass, bronze, zinc, aluminum alloys, and tin (corroded via soluble amine complexes)",
+      "zh": "铜、黄铜、青铜、锌、铝合金及锡（易被腐蚀生成可溶性氨配合物）"
+    },
+    "requiresFumeHood": true,
+    "requiresIceBathThresholdDeltaT": 30,
+    "requiredPpeIds": ["goggles", "faceshield", "gloves_butyl", "labcoat", "fumehood"]
+  },
+  "industrialProduction": {
+    "processName": {
+      "vi": "Tổng hợp Haber-Bosch kết hợp hấp thụ khí NH₃ vào nước",
+      "en": "Haber-Bosch Synthesis Followed by Aqueous Ammonia Absorption",
+      "zh": "哈伯-博施法合成氨及水吸收制氨水工艺"
+    },
+    "feedstocks": {
+      "vi": "Khí nitơ (N₂) từ không khí, khí hydro (H₂) và nước khử khoáng (H₂O)",
+      "en": "Nitrogen gas (N₂) from air, hydrogen gas (H₂), and demineralized water (H₂O)",
+      "zh": "空气制得的氮气（N₂）、氢气（H₂）及除盐水（H₂O）"
+    },
+    "overallEquation": "N₂ + 3H₂ ⇌ 2NH₃;  NH₃(g) + H₂O(l) ⇌ NH₃·H₂O(aq)",
+    "blockDiagramSteps": [
+      {
+        "stepTitle": {
+          "vi": "1. Tổng hợp và tinh sạch khí amoniac",
+          "en": "1. Ammonia Synthesis and Purification",
+          "zh": "1. 氨的合成与精制"
+        },
+        "description": {
+          "vi": "Tổng hợp khí NH₃ từ N₂ và H₂ theo quy trình Haber-Bosch, tách ngưng tụ thu amoniac tinh sạch.",
+          "en": "Synthesizes gaseous NH₃ from N₂ and H₂ via the Haber-Bosch loop and separates purified ammonia.",
+          "zh": "通过哈伯-博施循环由氮气和氢气合成氨气，并冷凝分离得到精制氨。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "2. Hấp thụ vào nước khử khoáng",
+          "en": "2. Absorption into Demineralized Water",
+          "zh": "2. 除盐水吸收"
+        },
+        "description": {
+          "vi": "Cho khí NH₃ hòa tan có kiểm soát nhiệt vào nước tinh khiết trong thiết bị hấp thụ làm mát để đạt nồng độ 25–28%.",
+          "en": "Dissolves NH₃ gas into purified water inside a cooled absorber to reach commercial 25–28% strength.",
+          "zh": "在冷却吸收塔中将氨气溶解于高纯除盐水中，制得 25–28% 工业或试剂级氨水。"
+        }
+      }
+    ],
+    "economicSignificance": {
+      "vi": "Cung cấp nguồn kiềm dễ bay hơi không để lại cặn muối kim loại khi sấy khô, đóng vai trò thiết yếu trong dệt nhuộm, làm sạch bán dẫn/PCB và kiểm soát pH xử lý nước.",
+      "en": "Provides a volatile alkali leaving no metal-salt residue upon evaporation, essential in textile dyeing, semiconductor/PCB cleaning, and water pH control.",
+      "zh": "提供挥发性碱源，干燥后不留金属盐残渣，在印染、半导体/PCB 清洗及水处理 pH 调节中具有重要作用。"
+    }
+  },
+  "applications": {
+    "byIndustry": [
+      {
+        "industry": {
+          "vi": "Điện tử & bán dẫn (làm sạch RCA SC-1)",
+          "en": "Electronics & Semiconductor (RCA SC-1 Cleaning)",
+          "zh": "电子与半导体（RCA SC-1 清洗）"
+        },
+        "role": {
+          "vi": "Tẩy hạt bẩn và tạp chất hữu cơ trên bề mặt wafer silicon và bo mạch",
+          "en": "Removes particles and organic residues from silicon wafers and circuit boards",
+          "zh": "去除硅片及电路板表面的微粒与有机残留物"
+        }
+      },
+      {
+        "industry": {
+          "vi": "Dệt nhuộm, cao su & xử lý nước",
+          "en": "Textiles, Latex Stabilization & Water Treatment",
+          "zh": "印染、天然胶乳稳定及水处理"
+        },
+        "role": {
+          "vi": "Ổn định mủ cao su tự nhiên chống đông tụ, điều chỉnh pH bể nhuộm và tạo cloramin trong khử trùng nước",
+          "en": "Stabilizes natural rubber latex against coagulation, adjusts dye-bath pH, and supports water chloramination",
+          "zh": "用作天然胶乳防凝固稳定剂、染浴 pH 调节剂及水处理氯胺消毒配药"
+        }
+      }
+    ],
+    "vietnamAndDongNaiContext": {
+      "vi": "Tại Đồng Nai (thủ phủ chế biến mủ cao su Long Khánh, Xuân Lộc, Thống Nhất và các KCN dệt nhuộm/điện tử Nhơn Trạch, Biên Hòa), NH₄OH được sử dụng rộng rãi để ổn định mủ cao su thiên nhiên và điều chỉnh pH quy trình sản xuất.",
+      "en": "In Dong Nai (natural rubber processing hubs in Long Khanh, Xuan Loc, Thong Nhat and textile/electronics plants in Nhon Trach, Bien Hoa), NH₄OH is widely used as a natural latex stabilizer and process pH adjuster.",
+      "zh": "在同奈省（隆庆、春禄、统一等天然橡胶加工区以及仁泽、边和的印染与电子园区），氨水广泛用于天然胶乳稳定和生产工艺 pH 调节。"
+    }
+  },
+  "degradationAndStorage": {
+    "mechanism": {
+      "vi": "Thất thoát khí NH₃ nhanh chóng khi mở nắp hoặc tăng nhiệt độ, làm giảm nồng độ kiềm thực tế và gây tăng áp suất hơi đột ngột trong chai/phuy đóng kín ở kho nóng.",
+      "en": "Rapid loss of volatile NH₃ gas upon opening or warming, reducing actual concentration while building high internal pressure in sealed containers stored in warm areas.",
+      "zh": "开盖或受热时氨气迅速挥发导致有效浓度下降，同时在高温密闭储存时引发容器内压急剧升高。"
+    },
+    "visualSigns": {
+      "vi": "Chai nhựa bị phồng căng do áp suất khí NH₃; có thể có kết tủa trắng cacbonat ở cổ chai nếu tiếp xúc CO₂ không khí; dung dịch mất mùi khai dần khi hở.",
+      "en": "Swollen plastic bottles from internal NH₃ pressure; white ammonium carbonate crust around cap threads; weakened odor if left unsealed.",
+      "zh": "塑料瓶因内部氨气压而鼓胀；瓶口螺纹处可能出现白色碳酸铵结晶；敞口放置后氨味变淡。"
+    },
+    "acceleratingFactors": {
+      "vi": "Nhiệt độ môi trường cao (> 25–30 °C), ánh nắng trực tiếp, nắp đậy lỏng hoặc lắc mạnh trước khi mở.",
+      "en": "High ambient temperature (> 25–30 °C), direct sunlight, loose closures, or shaking prior to opening.",
+      "zh": "环境温度过高（> 25–30 °C）、阳光直射、瓶盖未拧紧或开盖前剧烈摇晃。"
+    },
+    "storageInstructions": {
+      "vi": "Bảo quản nơi thoáng mát (< 25 °C), tránh nắng; mở nắp chai đậm đặc từ từ trong tủ hút khi chai đã nguội để xả áp an toàn. Tách xa axit, chất oxy hóa (đặc biệt NaOCl!) và kim loại đồng/kẽm.",
+      "en": "Store in a cool (< 25 °C), well-ventilated area away from sunlight; open cool bottles slowly inside a fume hood to vent pressure safely. Segregate from acids, oxidizers (especially NaOCl!), and copper/zinc.",
+      "zh": "于阴凉通风处（< 25 °C）避光储存；低温状态下在通风橱内缓慢开盖泄压。严禁与酸类、氧化剂（尤其是次氯酸钠！）及铜/锌金属混存。"
+    },
+    "shelfLife": {
+      "vi": "Cần kiểm tra theo SDS của nhà cung cấp (nồng độ giảm nhanh sau khi mở nắp nhiều lần)",
+      "en": "Verify per supplier SDS (assay drops rapidly after repeated opening)",
+      "zh": "请以供应商SDS为准（多次开盖后有效含量会快速下降）"
+    }
+  },
+  "operationalRisks": [
+    {
+      "mistake": {
+        "vi": "Mở bật nắp chai NH₄OH 28% vừa để trong kho nóng hoặc hướng cổ chai về phía mặt",
+        "en": "Snapping open a warm 28% NH₄OH bottle or pointing the neck toward one's face",
+        "zh": "直接拧开处于高温环境下的 28% 氨水瓶盖或瓶口朝向面部"
+      },
+      "consequence": {
+        "vi": "Áp suất khí NH₃ tích tụ phun sương kiềm đậm đặc thẳng vào mắt và đường hô hấp, gây bỏng giác mạc vĩnh viễn và co thắt thanh quản.",
+        "en": "Accumulated NH₃ pressure sprays concentrated alkali mist directly into eyes and airways, risking permanent corneal damage and laryngospasm.",
+        "zh": "积聚的氨气压力可将高浓度碱液喷溅至眼部及呼吸道，造成永久性角膜损伤和喉痉挛。"
+      },
+      "correctWay": {
+        "vi": "Làm mát chai trước nếu nóng, đặt trong tủ hút, phủ khăn thấm lên nắp khi nới nhẹ vòng đầu tiên để xả áp từ từ.",
+        "en": "Cool bottle first if warm, place inside a fume hood, and drape an absorbent towel over the cap while cracking it slowly to vent pressure.",
+        "zh": "若瓶体发热应先冷却，置于通风橱内，用吸水巾盖住瓶盖缓慢微松第一圈以安全泄压。"
+      }
+    },
+    {
+      "mistake": {
+        "vi": "Pha chung hoặc dùng chung dụng cụ dung dịch amoniac với nước Javen (NaOCl)",
+        "en": "Mixing ammonia solution with bleach (NaOCl) or sharing unwashed transfer tools",
+        "zh": "将氨水与次氯酸钠漂白水混合或混用未清洗的工具"
+      },
+      "consequence": {
+        "vi": "Sinh khí cloramin độc hại gây tổn thương phổi nặng; tuyệt đối bị chặn bởi hàng rào an toàn.",
+        "en": "Generates toxic chloramine gases causing severe lung injury; strictly prohibited by safety policy.",
+        "zh": "产生有毒氯胺气体导致严重肺损伤；安全规范严格禁止。"
+      },
+      "correctWay": {
+        "vi": "Tách biệt hoàn toàn khu vực pha chế và dụng cụ giữa NH₄OH và nhóm chất oxy hóa clo.",
+        "en": "Completely segregate preparation zones and utensils between NH₄OH and chlorine oxidizers.",
+        "zh": "将氨水与含氯氧化剂的操作区域及器具彻底隔离。"
+      }
+    }
+  ],
+  "incompatibilitySummary": [
+    {
+      "targetGroup": {
+        "vi": "Chất oxy hóa mạnh, nước Javen (NaOCl), clo, iốt",
+        "en": "Strong oxidizers, bleach (NaOCl), chlorine, iodine",
+        "zh": "强氧化剂、次氯酸钠（NaOCl）、氯气、碘"
+      },
+      "hazardWarning": {
+        "vi": "Phản ứng sinh khí cloramin độc hại hoặc hợp chất nitơ halogen không bền dễ gây nổ.",
+        "en": "Forms toxic chloramine vapors or shock-sensitive nitrogen halide compounds with explosion hazard.",
+        "zh": "生成有毒氯胺气体或极不稳定的卤化氮类爆炸性物质。"
+      }
+    },
+    {
+      "targetGroup": {
+        "vi": "Axit mạnh và kim loại đồng, kẽm, bạc, thủy ngân",
+        "en": "Strong acids and copper, zinc, silver, mercury metals",
+        "zh": "强酸及铜、锌、银、汞金属"
+      },
+      "hazardWarning": {
+        "vi": "Trung hòa axit tỏa nhiệt bắn hóa chất; ăn mòn đồng/kẽm và có thể tạo hợp chất dễ nổ với bạc/thủy ngân.",
+        "en": "Exothermic acid neutralization splashing; corrodes copper/zinc and can form explosive compounds with silver/mercury.",
+        "zh": "与酸中和放热飞溅；腐蚀铜/锌，并与银/汞可能形成爆炸性化合物。"
+      }
+    }
+  ],
+  "safety": {
+    "mandatoryPpe": {
+      "vi": "Kính chống hóa chất kết hợp mặt nạ che mặt, găng tay cao su butyl hoặc nitrile dày, áo choàng phòng thí nghiệm, thao tác trong tủ hút.",
+      "en": "Chemical goggles plus face shield, butyl or heavy nitrile gloves, lab coat, handled inside a fume hood.",
+      "zh": "防化学护目镜加面罩、丁基或加厚丁腈手套、实验服，在通风橱内操作。"
+    },
+    "ventilationAndEmergencyEquipment": {
+      "vi": "Tủ hút khí độc công suất đủ lớn (hơi NH₃ nhẹ hơn không khí nên hút phía trên hiệu quả); vòi rửa mắt khẩn cấp đặt sát khu vực pha.",
+      "en": "Adequate fume hood (NH₃ gas is lighter than air and rises quickly); emergency eyewash station immediately adjacent.",
+      "zh": "充足排风的通风橱（氨气比空气轻，易于顶部抽排）；操作区旁配备紧急洗眼器。"
+    },
+    "firstAid": {
+      "eye": {
+        "vi": "Rửa mắt ngay lập tức bằng nước sạch ít nhất 20–30 phút (bỏng kiềm xuyên sâu rất nhanh), đưa đi cấp cứu nhãn khoa ngay.",
+        "en": "Flush eyes immediately with water for at least 20–30 minutes (alkali penetrates ocular tissue rapidly); get urgent eye care.",
+        "zh": "立即用清水冲洗眼睛至少 20–30 分钟（碱液穿透眼组织极快），并立即送眼科急救。"
+      },
+      "skin": {
+        "vi": "Rửa dưới vòi nước chảy ít nhất 15–20 phút, cởi bỏ quần áo dính kiềm.",
+        "en": "Flush skin under running water for at least 15–20 minutes while removing contaminated clothing.",
+        "zh": "在流动清水下冲洗皮肤至少 15–20 分钟，并脱去受污染衣物。"
+      },
+      "inhalation": {
+        "vi": "Đưa ngay ra không khí trong lành; nếu khó thở, thở khò khè phải gọi cấp cứu y tế ngay.",
+        "en": "Move immediately to fresh air; seek urgent medical attention if breathing difficulty or wheezing occurs.",
+        "zh": "立即转移至空气新鲜处；若出现呼吸困难或喘鸣应立即就医。"
+      },
+      "ingestion": {
+        "vi": "Không gây nôn; súc miệng và uống từng ngụm nước nhỏ nếu tỉnh táo, chuyển bệnh viện khẩn cấp.",
+        "en": "Do NOT induce vomiting; rinse mouth and give small sips of water if alert; seek emergency medical care.",
+        "zh": "切勿催吐；若清醒则漱口并少量饮水，立即送医急救。"
+      }
+    },
+    "spillResponse": {
+      "vi": "Sơ tán nhân sự không liên quan, mở thông gió tối đa; người ứng cứu đeo mặt nạ lọc khí amoniac (lõi lọc xanh lá K) và PPE kín. Phun sương nước để dập hơi NH₃, thu gom hoặc trung hòa nhẹ bằng axit citric/axit yếu loãng, kiểm tra pH trước xử lý.",
+      "en": "Evacuate non-essential personnel and maximize ventilation; responders wear ammonia-rated respirator (Type K) and full PPE. Use water spray to knock down vapor; absorb or carefully neutralize with dilute citric acid.",
+      "zh": "疏散无关人员并加强通风；应急人员佩戴氨气专用滤毒罐（K型）呼吸器及全套防护。可用雾状水抑氨，吸收或用稀柠檬酸谨慎中和。"
+    },
+    "wasteAndQcvn": {
+      "vi": "Nước thải chứa amoniac phải trung hòa pH (5,5–9,0) và xử lý đạt ngưỡng Amoni (NH₄⁺-N) và Tổng Nitơ theo QCVN 40:2021/BTNMT trước khi xả thải.",
+      "en": "Ammonia-containing wastewater must be pH-neutralized (5.5–9.0) and treated for NH₄⁺-N and Total Nitrogen limits under QCVN 40:2021/BTNMT.",
+      "zh": "含氨废水须中和至 pH 5.5–9.0 并经脱氮处理，使氨氮和总氮符合 QCVN 40:2021/BTNMT 后方可排放。"
+    },
+    "fireProtection": {
+      "vi": "Dung dịch không cháy nhưng bình chứa bị nung nóng dễ nổ vỡ do áp suất NH₃; làm mát phuy chứa bằng vòi phun nước từ xa.",
+      "en": "Aqueous solution does not burn, but heated drums can rupture violently from NH₃ pressure; cool containers with water spray from a distance.",
+      "zh": "水溶液本身不燃，但密闭桶受热时易因氨气压骤增而物理爆炸；应远距离喷水冷却容器。"
+    },
+    "occupationalExposureLimits": {
+      "twa": {
+        "vi": "14 mg/m³ (~20 ppm, QCVN 03:2019/BYT cho NH₃: TWA 14 mg/m³)",
+        "en": "14 mg/m³ (~20 ppm, QCVN 03:2019/BYT for NH₃; ACGIH TLV-TWA 25 ppm)",
+        "zh": "14 mg/m³（约 20 ppm，QCVN 03:2019/BYT 氨限值；ACGIH TLV-TWA 25 ppm）"
+      },
+      "stel": {
+        "vi": "25 mg/m³ (~35 ppm, QCVN 03:2019/BYT: STEL 25 mg/m³)",
+        "en": "25 mg/m³ (~35 ppm, QCVN 03:2019/BYT; ACGIH TLV-STEL 35 ppm)",
+        "zh": "25 mg/m³（约 35 ppm，QCVN 03:2019/BYT 及 ACGIH TLV-STEL）"
+      },
+      "referenceStandard": "QCVN 03:2019/BYT & ACGIH TLV"
+    }
+  },
+  "vietnamLegal": {
+    "classification": {
+      "vi": "Hóa chất sản xuất, kinh doanh có điều kiện; ăn mòn kiềm và gây nguy hại cấp tính cho môi trường thủy sinh.",
+      "en": "Conditional industrial chemical in Vietnam; corrosive alkali and acute aquatic environmental hazard.",
+      "zh": "越南附条件生产经营化学品；腐蚀性碱类且对水生环境具有急性危害。"
+    },
+    "legalBasis": [
+      "Luật Hóa chất số 69/2025/QH15",
+      "Nghị định 24/2026/NĐ-CP",
+      "Nghị định 25/2026/NĐ-CP",
+      "Nghị định 26/2026/NĐ-CP",
+      "QCVN 03:2019/BYT"
+    ],
+    "importDeclaration": {
+      "vi": "Khai báo hóa chất nhập khẩu theo quy định tại Nghị định 24/2026/NĐ-CP và 26/2026/NĐ-CP (mã HS 2814.20.00).",
+      "en": "Chemical import declaration required under Decrees 24/2026/ND-CP and 26/2026/ND-CP (HS 2814.20.00).",
+      "zh": "须依据第 24/2026/NĐ-CP 及 26/2026/NĐ-CP 号议定进行进口化学品申报（HS 2814.20.00）。"
+    },
+    "licensingAndControl": {
+      "vi": "Cơ sở kinh doanh, tồn trữ phải đáp ứng điều kiện an toàn hóa chất, kho thông gió mát và biện pháp phòng ngừa ứng phó sự cố hóa chất.",
+      "en": "Facilities storing or trading must satisfy chemical safety conditions, cool ventilated storage, and incident response plans.",
+      "zh": "储存与经营单位须符合危化品安全条件、阴凉通风库房要求并制定应急预案。"
+    },
+    "mixtureThreshold": {
+      "vi": "Hỗn hợp chứa NH₃ ≥ 5% thường phân loại ăn mòn da mức 1B, ≥ 1% gây kích ứng/tổn thương mắt; kiểm tra chi tiết theo SDS và Nghị định 24/2026/NĐ-CP.",
+      "en": "Mixtures ≥5% NH₃ are typically classified Skin Corr. 1B and ≥1% Eye Dam./Irrit.; verify per SDS and Decree 24/2026/ND-CP.",
+      "zh": "含 NH₃ ≥ 5% 混合物通常划为皮肤腐蚀 1B 类，≥ 1% 具眼损伤/刺激性；请对照 SDS 及第 24/2026/NĐ-CP 号议定。"
+    },
+    "legalVerifiedAt": "2026-12-26"
+  },
+  "updatedAt": "2026-12-26",
+  "nguon": [
+    {
+      "name": "PubChem Compound Summary for CID 14923 (Ammonium Hydroxide)",
+      "refId": "CID 14923",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/14923"
+    },
+    {
+      "name": "IFA GESTIS Substance Database (Ammonia, aqueous solution, CAS 1336-21-6)",
+      "refId": "GESTIS 490134",
+      "url": "https://gestis-database.dguv.de/data?name=490134"
+    },
+    {
+      "name": "ILO / WHO ICSC 0215 - Ammonia solution",
+      "refId": "ICSC 0215",
+      "url": "https://www.ilo.org/dyn/icsc/showcard.display?p_card_id=0215"
+    }
+  ]
+}

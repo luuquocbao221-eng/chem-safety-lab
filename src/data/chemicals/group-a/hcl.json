@@ -1,0 +1,680 @@
+{
+  "id": "hcl",
+  "group": "A",
+  "dataCompleteness": "full",
+  "category": "acid",
+  "aqueousDilutionSupported": true,
+  "aqueousDilutionNote": {
+    "vi": "Hỗ trợ pha loãng dung dịch axit clohiđric thương mại (32% hoặc 36–38% w/w) ở 20 °C. Lưu ý axit đậm đặc 32–37% bốc khói khí HCl ăn mòn mạnh — BẮT BUỘC thao tác trong tủ hút (fume hood) và rót từ từ axit vào nước.",
+    "en": "Supports aqueous dilution from commercial hydrochloric acid (32% or 36–38% w/w) at 20 °C. Concentrated 32–37% HCl fumes corrosive hydrogen chloride gas — MUST be handled inside a fume hood and added slowly into water.",
+    "zh": "支持基于20 °C下商品盐酸（32%或36–38% w/w）的稀释计算。32–37%浓盐酸会挥发强腐蚀性氯化氢酸雾——必须在通风橱内操作并遵守“酸入水”原则。"
+  },
+  "identity": {
+    "name": {
+      "vi": "Axit clohiđric",
+      "en": "Hydrochloric acid",
+      "zh": "盐酸"
+    },
+    "chineseGb": {
+      "hanzi": "盐酸",
+      "pinyin": "yánsuān",
+      "gbStandardRef": "GB/T 320-2006 / GB 12268-2012"
+    },
+    "iupacName": "Hydrogen chloride (aqueous solution)",
+    "tradeNames": {
+      "vi": ["Axit clohiđric", "Axit muriatic", "Axit HCl công nghiệp 32%"],
+      "en": ["Muriatic acid", "Hydrogen chloride solution", "Spirits of salt"],
+      "zh": ["工业合成盐酸", "氢氯酸", "31%–37% 浓盐酸"]
+    },
+    "formula": "HCl",
+    "formulaDisplay": "HCl (aq)",
+    "smiles": "Cl",
+    "pubchemCid": 313,
+    "cas": "7647-01-0",
+    "hsCode": "2806.10.00 (Chapter 28)",
+    "unNumber": "UN 1789",
+    "ghs": {
+      "signalWord": "danger",
+      "pictograms": ["GHS05", "GHS07"],
+      "hStatements": [
+        {
+          "code": "H290",
+          "text": {
+            "vi": "Có thể ăn mòn kim loại.",
+            "en": "May be corrosive to metals.",
+            "zh": "可能腐蚀金属。"
+          }
+        },
+        {
+          "code": "H314",
+          "text": {
+            "vi": "Gây bỏng da nghiêm trọng và hỏng mắt.",
+            "en": "Causes severe skin burns and eye damage.",
+            "zh": "造成严重皮肤灼伤和眼损伤。"
+          }
+        },
+        {
+          "code": "H335",
+          "text": {
+            "vi": "Có thể gây kích ứng đường hô hấp.",
+            "en": "May cause respiratory irritation.",
+            "zh": "可能引起呼吸道刺激。"
+          }
+        }
+      ],
+      "pStatements": [
+        {
+          "code": "P234",
+          "text": {
+            "vi": "Chỉ bảo quản trong bao bì gốc.",
+            "en": "Keep only in original packaging.",
+            "zh": "只能在原容器中存放。"
+          }
+        },
+        {
+          "code": "P260",
+          "text": {
+            "vi": "Không hít sương mù hoặc hơi khí HCl bốc ra.",
+            "en": "Do not breathe mist/vapors.",
+            "zh": "不要吸入酸雾或蒸气。"
+          }
+        },
+        {
+          "code": "P271",
+          "text": {
+            "vi": "Chỉ sử dụng ngoài trời hoặc nơi thông gió tốt (tủ hút).",
+            "en": "Use only outdoors or in a well-ventilated area (fume hood).",
+            "zh": "只能在室外或通风良好处（通风橱）使用。"
+          }
+        },
+        {
+          "code": "P280",
+          "text": {
+            "vi": "Đeo găng tay bảo hộ, quần áo chống axit, kính bảo hộ kín và tấm che mặt.",
+            "en": "Wear protective gloves, protective clothing, eye protection, and face protection.",
+            "zh": "戴防护手套/穿防护服/戴护目镜/戴防护面具。"
+          }
+        },
+        {
+          "code": "P301+P330+P331",
+          "text": {
+            "vi": "NẾU NUỐT PHẢI: Súc miệng. KHÔNG gây nôn.",
+            "en": "IF SWALLOWED: Rinse mouth. Do NOT induce vomiting.",
+            "zh": "如误吞咽：漱口。不要诱导呕吐。"
+          }
+        },
+        {
+          "code": "P303+P361+P353",
+          "text": {
+            "vi": "NẾU DÍNH VÀO DA: Cởi bỏ ngay quần áo nhiễm bẩn. Rửa sạch da bằng nước.",
+            "en": "IF ON SKIN: Take off immediately all contaminated clothing. Rinse skin with water.",
+            "zh": "如皮肤沾染：立即脱掉所有沾染的衣服。用水清洗皮肤。"
+          }
+        },
+        {
+          "code": "P304+P340",
+          "text": {
+            "vi": "NẾU HÍT PHẢI: Đưa ra nơi thoáng khí và giữ tư thế dễ thở.",
+            "en": "IF INHALED: Remove person to fresh air and keep comfortable for breathing.",
+            "zh": "如误吸入：将人转移到空气新鲜处，保持呼吸舒适的休息姿势。"
+          }
+        },
+        {
+          "code": "P305+P351+P338",
+          "text": {
+            "vi": "NẾU VÀO MẮT: Rửa cẩn thận bằng nước trong vài phút. Tháo kính áp tròng nếu dễ tháo. Tiếp tục rửa.",
+            "en": "IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses, if present and easy to do. Continue rinsing.",
+            "zh": "如进入眼睛：用水小心冲洗几分钟。如戴隐形眼镜并可方便地取出，取出隐形眼镜。继续冲洗。"
+          }
+        },
+        {
+          "code": "P310",
+          "text": {
+            "vi": "Gọi ngay cho TRUNG TÂM CHỐNG ĐỘC hoặc bác sĩ.",
+            "en": "Immediately call a POISON CENTER or doctor.",
+            "zh": "立即呼叫解毒中心或医生。"
+          }
+        }
+      ]
+    }
+  },
+  "structure": {
+    "svg2dPath": "structures/2d/hcl.svg",
+    "sdf3dPath": "structures/3d/hcl.sdf",
+    "bondType": {
+      "vi": "Liên kết cộng hóa trị phân cực H–Cl trong phân tử khí; phân ly hoàn toàn thành ion H₃O⁺ và Cl⁻ trong dung dịch nước.",
+      "en": "Polar covalent H–Cl bond in molecular hydrogen chloride; completely ionized into H₃O⁺ and Cl⁻ in aqueous solution.",
+      "zh": "氯化氢分子内为极性共价键；在水溶液中完全电离为H₃O⁺与Cl⁻离子。"
+    },
+    "molecularGeometry": {
+      "vi": "Thẳng (phân tử hai nguyên tử H–Cl).",
+      "en": "Linear (diatomic H–Cl molecule).",
+      "zh": "直线型（双原子分子）。"
+    },
+    "polarity": {
+      "vi": "Phân cực mạnh (chênh lệch độ âm điện lớn giữa Cl và H), tan rất tốt trong nước tạo axit vô cơ mạnh.",
+      "en": "Strongly polar molecule with high water solubility, forming a strong mineral acid.",
+      "zh": "强极性分子，极易溶于水形成强无机酸。"
+    }
+  },
+  "properties": {
+    "molarMass": 36.46,
+    "appearance": {
+      "vi": "Chất lỏng trong suốt không màu (cấp tinh khiết) hoặc hơi vàng nhạt (cấp công nghiệp chứa vết Fe³⁺); loại đậm đặc >30% bốc khói trắng mùi hắc xộc mũi.",
+      "en": "Clear colorless liquid (reagent grade) or pale yellow (technical grade with trace Fe³⁺); concentrated solutions (>30%) emit pungent white acidic fumes.",
+      "zh": "无色透明（试剂级）或微黄色（含微量Fe³⁺工业级）液体；浓溶液（>30%）发白烟，具有强烈刺鼻酸味。"
+    },
+    "density": {
+      "vi": "1,159 g/mL (32% w/w ở 20 °C); 1,184 g/mL (37% w/w ở 20 °C).",
+      "en": "1.159 g/mL (32% w/w at 20 °C); 1.184 g/mL (37% w/w at 20 °C).",
+      "zh": "1.159 g/mL（20 °C下32% w/w）；1.184 g/mL（20 °C下37% w/w）。"
+    },
+    "meltingPoint": {
+      "vi": "-30 °C (dung dịch 37%); -46 °C (dung dịch 32%); -74 °C (hỗn hợp eutectic ~25%).",
+      "en": "-30 °C (37% solution); -46 °C (32% solution); -74 °C (~25% eutectic).",
+      "zh": "-30 °C（37%溶液）；-46 °C（32%溶液）；-74 °C（约25%低共熔点）。"
+    },
+    "boilingPoint": {
+      "vi": "~48 °C (37% bốc khí HCl mạnh); ~84 °C (32%); hỗn hợp đẳng phí 20,2% sôi ở 108,6 °C.",
+      "en": "~48 °C (37%, rapid HCl gas evolution); ~84 °C (32%); 20.2% constant-boiling azeotrope at 108.6 °C.",
+      "zh": "约48 °C（37%，大量逸出HCl气体）；约84 °C（32%）；20.2%共沸点为108.6 °C。"
+    },
+    "solubilityInWater": {
+      "vi": "Tan hoàn toàn trong nước (axit là dung dịch khí HCl bão hòa hoặc pha loãng trong nước; độ tan khí HCl ~72 g/100 mL nước ở 20 °C).",
+      "en": "Completely miscible as an aqueous solution (gaseous HCl solubility ~72 g/100 mL water at 20 °C).",
+      "zh": "水溶液可与水完全互溶（20 °C时HCl气体在水中溶解度约为72 g/100 mL）。"
+    },
+    "ph": {
+      "vi": "~0,0 (dung dịch 1 M); ~1,0 (dung dịch 0,1 M); axit mạnh đơn chức.",
+      "en": "~0.0 (1 M solution); ~1.0 (0.1 M solution); strong monoprotic acid.",
+      "zh": "约0.0（1 M溶液）；约1.0（0.1 M溶液）；强一元酸。"
+    },
+    "vaporPressure": {
+      "vi": "Cao đối với dung dịch đậm đặc: ~19 kPa ở 20 °C (37% w/w) và ~3,2 kPa (32% w/w), giải phóng hơi khí HCl dễ gây ăn mòn thiết bị lân cận.",
+      "en": "High for concentrated grades: ~19 kPa at 20 °C (37% w/w) and ~3.2 kPa (32% w/w), releasing corrosive HCl vapor.",
+      "zh": "浓溶液蒸气压较高：20 °C下37%溶液约为19 kPa，32%溶液约为3.2 kPa，易逸出腐蚀性氯化氢气体。"
+    },
+    "flashPoint": {
+      "vi": "Không cháy (điểm chớp cháy: không áp dụng).",
+      "en": "Non-flammable (flash point: not applicable).",
+      "zh": "不燃（闪点：不适用）。"
+    },
+    "explosiveLimits": {
+      "vi": "Không cháy nổ bản thân chất, nhưng phản ứng ăn mòn kim loại tạo khí H₂ có nguy cơ cháy nổ trong bồn kín.",
+      "en": "Non-explosive itself, but corrosion of metals generates flammable H₂ gas that poses an explosion hazard in closed tanks.",
+      "zh": "自身不燃爆，但腐蚀金属产生的H₂气体在密闭储罐内存在爆炸风险。"
+    }
+  },
+  "commercialGrades": {
+    "commonConcentrations": [
+      {
+        "label": {
+          "vi": "Axit HCl công nghiệp 32%",
+          "en": "32% Commercial Hydrochloric Acid",
+          "zh": "32% 工业盐酸"
+        },
+        "massPercent": 32,
+        "molarityApprox": 10.17,
+        "densityAt20C": 1.1593
+      },
+      {
+        "label": {
+          "vi": "Axit HCl đậm đặc 36–38% (đại diện 37%)",
+          "en": "36–38% Fuming Concentrated HCl (nominal 37%)",
+          "zh": "36–38% 浓盐酸（代表值37%）"
+        },
+        "massPercent": 37,
+        "molarityApprox": 12.01,
+        "densityAt20C": 1.1837
+      }
+    ],
+    "purityGrades": [
+      {
+        "grade": "Technical / Synthetic Grade (31–32%)",
+        "description": {
+          "vi": "Dùng cho tẩy gỉ thép, xử lý nước, tái sinh nhựa trao đổi ion, sản xuất PAC; tạp chất Fe³⁺ và clo dư cần kiểm tra theo SDS/COA của nhà cung cấp.",
+          "en": "For steel pickling, water treatment, ion-exchange regeneration, and PAC production; iron and free chlorine limits vary — verify per supplier SDS/COA.",
+          "zh": "用于钢铁酸洗、水处理、离子交换树脂再生及聚合氯化铝（PAC）生产；铁及游离氯含量请以供应商SDS/COA为准。"
+        }
+      },
+      {
+        "grade": "AR / ACS Reagent Grade (36–38%)",
+        "description": {
+          "vi": "Dùng cho phân tích chuẩn độ, hòa tan mẫu vô cơ và phòng thí nghiệm; không màu trong suốt, hàm lượng kim loại nặng rất thấp; kiểm tra COA nhà cung cấp.",
+          "en": "Analytical reagent grade for titration and sample digestion; crystal clear with ultra-low trace metals; verify per supplier COA.",
+          "zh": "分析纯试剂级，用于实验室滴定和样品消解，无色透明且重金属含量极低；请以供应商COA为准。"
+        }
+      }
+    ],
+    "standards": [
+      "GB/T 320-2006 (Industrial Synthetic Hydrochloric Acid)",
+      "GB 12268-2012",
+      "TCVN 6155 / TCVN 5955",
+      "ACS Reagent Chemicals"
+    ],
+    "conversionTable": [
+      {
+        "massPercent": 5,
+        "densityGPerMl": 1.0238,
+        "gPerL": 51.19,
+        "molPerL": 1.4
+      },
+      {
+        "massPercent": 10,
+        "densityGPerMl": 1.0474,
+        "gPerL": 104.74,
+        "molPerL": 2.87
+      },
+      {
+        "massPercent": 20,
+        "densityGPerMl": 1.098,
+        "gPerL": 219.6,
+        "molPerL": 6.02
+      },
+      {
+        "massPercent": 32,
+        "densityGPerMl": 1.1593,
+        "gPerL": 370.98,
+        "molPerL": 10.17
+      },
+      {
+        "massPercent": 37,
+        "densityGPerMl": 1.1837,
+        "gPerL": 437.97,
+        "molPerL": 12.01
+      }
+    ]
+  },
+  "dilutionParams": {
+    "maxCommercialMassPercent": 38,
+    "maxCommercialMolarity": 12.39,
+    "molarHeatOfDilutionKjPerMol": 17.5,
+    "additionOrder": "acid_to_water",
+    "additionOrderRule": {
+      "vi": "Thao tác TRONG TỦ HÚT (fume hood): Rót từ từ axit HCl vào nước lạnh đang khuấy đều; KHÔNG đổ nước vào axit đậm đặc (tỏa nhiệt tại chỗ kèm thoát bùng hơi khí HCl cay xộc làm bỏng đường hô hấp và bắn axit).",
+      "en": "Perform INSIDE A FUME HOOD: Slowly pour HCl into cold stirred water; NEVER add water into concentrated acid (localized heat drives sudden HCl gas outgassing, respiratory injury, and splashing).",
+      "zh": "必须在通风橱内操作：将盐酸缓慢加入不断搅拌的冷水中；严禁将水倒入浓盐酸中（局部放热会导致大量HCl气体骤然逸出造成呼吸道灼伤并引发喷溅）。"
+    },
+    "recommendedContainers": {
+      "vi": "Thủy tinh borosilicate, nhựa HDPE, PP, PVC/CPVC, bồn composite FRP hoặc thép lót cao su chuyên dụng kháng HCl.",
+      "en": "Borosilicate glass, HDPE, PP, PVC/CPVC, FRP composite tanks, or rubber-lined carbon steel rated for HCl.",
+      "zh": "硼硅酸盐玻璃、HDPE、PP、PVC/CPVC、玻璃钢（FRP）或衬胶耐酸储罐。"
+    },
+    "incompatibleContainers": {
+      "vi": "TẤT CẢ các kim loại thông dụng (thép thường, thép không gỉ 304/316 bị rỗ ăn mòn nhanh do ion Cl⁻, nhôm, kẽm, đồng thau) vì vừa hư hỏng bồn chứa vừa sinh khí H₂ dễ nổ.",
+      "en": "All common metals (carbon steel, 304/316 stainless steels suffer rapid chloride pitting corrosion, aluminum, zinc, brass), causing vessel failure and flammable H₂ evolution.",
+      "zh": "所有常见金属容器（碳钢、铝、锌、黄铜，以及因氯离子点蚀而迅速损坏的304/316不锈钢），易导致穿孔泄漏并产氢爆炸。"
+    },
+    "requiresFumeHood": true,
+    "requiresIceBathThresholdDeltaT": 20,
+    "requiredPpeIds": [
+      "goggles",
+      "faceshield",
+      "gloves_nitrile",
+      "labcoat",
+      "apron",
+      "fumehood"
+    ]
+  },
+  "industrialProduction": {
+    "processName": {
+      "vi": "Quy trình tổng hợp trực tiếp H₂ + Cl₂ và hấp thụ thành axit clohiđric (Chlor-Alkali Synthesis)",
+      "en": "Direct H₂ + Cl₂ Combustion Synthesis & Water Absorption Process",
+      "zh": "氯碱联产合成法（氢气与氯气燃烧及水吸收工艺）"
+    },
+    "feedstocks": {
+      "vi": "Khí clo (Cl₂) và khí hiđro (H₂) đồng sản phẩm từ nhà máy điện phân kiềm-clo, cùng nước khử khoáng.",
+      "en": "Co-product chlorine (Cl₂) and hydrogen (H₂) gases from chlor-alkali electrolysis, plus demineralized water.",
+      "zh": "来自氯碱电解装置的副产氯气（Cl₂）与氢气（H₂），以及脱盐纯水。"
+    },
+    "overallEquation": "H₂ (g) + Cl₂ (g) → 2 HCl (g)  ;  HCl (g) + H₂O (l) → HCl (aq)",
+    "blockDiagramSteps": [
+      {
+        "stepTitle": {
+          "vi": "1. Cấp khí đồng sản phẩm từ điện phân kiềm-clo",
+          "en": "1. Chlor-Alkali Feed Gas Conditioning",
+          "zh": "1. 氯碱副产氢氯气源调理"
+        },
+        "description": {
+          "vi": "Dòng khí Cl₂ và H₂ thu từ công đoạn điện phân muối NaCl được tách ẩm và kiểm soát lưu lượng riêng biệt trước khi đưa vào lò tổng hợp.",
+          "en": "Cl₂ and H₂ streams from NaCl brine electrolysis are dried and separately metered before entering the synthesis burner.",
+          "zh": "来自食盐水电解的氯气和氢气分别经干燥和计量控制后送入合成炉。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "2. Đốt tổng hợp khí HCl trong lò tổng hợp tích hợp làm mát",
+          "en": "2. Synthesis Burner Reaction & Cooling",
+          "zh": "2. 合成炉燃烧反应与冷却"
+        },
+        "description": {
+          "vi": "Khí H₂ và Cl₂ phản ứng với nhau trong buồng tổng hợp chuyên dụng bằng vật liệu chịu ăn mòn (than chì/thạch anh) để tạo khí HCl sạch.",
+          "en": "Hydrogen and chlorine combine inside a corrosion-resistant synthesis furnace (graphite/silica) to generate pure HCl gas.",
+          "zh": "氢气与氯气在耐腐蚀合成炉（石墨或石英材质）中反应生成高纯氯化氢气体。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "3. Hấp thụ ngược dòng bằng nước tinh khiết",
+          "en": "3. Counter-Current Adiabatic/Falling-Film Absorption",
+          "zh": "3. 逆流降膜水吸收"
+        },
+        "description": {
+          "vi": "Khí HCl được làm nguội và hấp thụ vào nước khử khoáng trong tháp hấp thụ màng rơi giải nhiệt, tạo axit clohiđric 32–37%.",
+          "en": "Cooled HCl gas is absorbed into demineralized water inside a cooled falling-film absorber to yield 32–37% hydrochloric acid.",
+          "zh": "冷却后的氯化氢气体进入带冷却的降膜吸收塔，被脱盐水逆流吸收形成32–37%商品盐酸。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "4. Rửa khí đuôi (tail-gas scrubbing) bảo vệ môi trường",
+          "en": "4. Tail-Gas Scrubbing & Storage",
+          "zh": "4. 尾气洗涤与耐酸储存"
+        },
+        "description": {
+          "vi": "Lượng khí HCl dư rất nhỏ qua tháp rửa bằng nước/kiềm loãng để triệt tiêu hơi axit trước khi thải khí sạch và đóng bồn lót cao su/FRP.",
+          "en": "Residual vent gas passes through a water/dilute-alkali scrubber to prevent acid mist emissions before storage in rubber/FRP tanks.",
+          "zh": "微弱尾气经水或稀碱液洗涤塔吸收达标后排放，成品酸液储存于衬胶或玻璃钢储罐。"
+        }
+      }
+    ],
+    "economicSignificance": {
+      "vi": "Là sản phẩm gắn liền với cân bằng clo trong tổ hợp điện phân xút-clo, cung cấp axit không chứa sunfat cho luyện kim, thực phẩm, hóa chất xử lý nước (PAC/FeCl₃) và tái sinh trao đổi ion.",
+      "en": "Essential chlorine-balancing outlet for chlor-alkali complexes, supplying sulfate-free acid for metallurgy, water-treatment coagulants (PAC/FeCl₃), and ion-exchange regeneration.",
+      "zh": "是氯碱工业平衡氯气的关键下游产品，为冶金酸洗、水处理絮凝剂（PAC/三氯化铁）及离子交换再生提供重要无机酸原料。"
+    }
+  },
+  "applications": {
+    "byIndustry": [
+      {
+        "industry": {
+          "vi": "Tẩy gỉ thép & xử lý bề mặt kim loại",
+          "en": "Steel Pickling & Metal Surface Treatment",
+          "zh": "钢铁酸洗与金属表面处理"
+        },
+        "role": {
+          "vi": "Hòa tan nhanh lớp oxit sắt (Fe₂O₃/Fe₃O₄) trên thép tấm, thép ống trước khi cán nguội hoặc mạ kẽm nhúng nóng.",
+          "en": "Rapidly dissolves iron oxide scale from steel sheets and pipes prior to cold rolling or hot-dip galvanizing.",
+          "zh": "在冷轧或热镀锌前快速清除钢板和钢管表面的氧化铁皮。"
+        }
+      },
+      {
+        "industry": {
+          "vi": "Sản xuất chất keo tụ xử lý nước (PAC, FeCl₃) & tái sinh nhựa trao đổi ion",
+          "en": "Water Coagulants (PAC/FeCl₃) & Ion-Exchange Regeneration",
+          "zh": "水处理絮凝剂（PAC、FeCl₃）及离子交换再生"
+        },
+        "role": {
+          "vi": "Nguyên liệu tổng hợp Poly Aluminium Chloride (PAC) và dùng để tái sinh cột nhựa trao đổi ion trong hệ thống nước khử khoáng nồi hơi.",
+          "en": "Reagent for synthesizing PAC coagulants and regenerating cation resins in industrial demineralized water plants.",
+          "zh": "用于制备聚合氯化铝（PAC）絮凝剂，并再生锅炉纯水系统的阳离子交换树脂。"
+        }
+      },
+      {
+        "industry": {
+          "vi": "Điều chỉnh pH & trung hòa nước thải kiềm",
+          "en": "pH Adjustment & Alkaline Effluent Neutralization",
+          "zh": "pH调节与碱性废水酸化中和"
+        },
+        "role": {
+          "vi": "Hạ pH nước thải kiềm từ dệt nhuộm, giấy hoặc bê tông trước khi vào bể xử lý sinh học.",
+          "en": "Lowers high-pH effluent from textile dyeing, paper mills, or concrete plants ahead of biological treatment.",
+          "zh": "降低印染、造纸或混凝土行业高pH废水进入生化池前的碱度。"
+        }
+      }
+    ],
+    "vietnamAndDongNaiContext": {
+      "vi": "Tại Đồng Nai (KCN Biên Hòa, Nhơn Trạch, Long Thành), axit HCl 32% được sử dụng lớn tại các nhà máy cán thép/tôn mạ kẽm, cơ sở sản xuất PAC, nhà máy dệt nhuộm và trạm xử lý nước thải; nguồn cung tại chỗ ổn định từ các tổ hợp xút-clo khu vực Biên Hòa – Long Thành.",
+      "en": "In Dong Nai (Bien Hoa, Nhon Trach, and Long Thanh industrial zones), 32% HCl is widely used by steel pickling/galvanizing lines, PAC coagulant plants, textile mills, and effluent treatment facilities, backed by local chlor-alkali supply in Bien Hoa and Long Thanh.",
+      "zh": "在同奈省（边和、仁泽、隆成工业区），32%盐酸大量用于镀锌钢板酸洗、PAC絮凝剂生产、纺织印染及工业废水站；本地边和—隆成氯碱基地可提供稳定货源。"
+    }
+  },
+  "degradationAndStorage": {
+    "mechanism": {
+      "vi": "Dung dịch HCl đậm đặc (32–37%) không bị phân hủy hóa học nhưng bay hơi mất khí HCl liên tục nếu nắp hở hoặc nhiệt độ kho cao, làm giảm nhanh nồng độ axit và gây ăn mòn nặng mọi cấu kiện kim loại trong nhà kho; ngoài ra tiếp xúc với thép hoặc tạp chất sắt làm nhiễm ion Fe³⁺ khiến axit ngả màu vàng.",
+      "en": "Concentrated HCl (32–37%) does not chemically decompose, but unsealed containers or warm storage continuously lose dissolved HCl vapor—dropping assay strength and corroding nearby metal structures—while iron/steel contact introduces Fe³⁺ contamination that turns the acid yellow.",
+      "zh": "浓盐酸（32–37%）不易发生化学分解，但在未密封或高温库房中会持续挥发HCl气体导致有效浓度下降并严重腐蚀库内金属设施；接触钢铁或铁杂质会引入Fe³⁺使酸液变黄。"
+    },
+    "visualSigns": {
+      "vi": "Khói trắng mờ cay mắt bốc ra khi mở nắp (mất hơi HCl); axit chuyển từ trong suốt sang màu vàng chanh/vàng hổ phách (dấu hiệu nhiễm Fe³⁺ hoặc chất hữu cơ); cặn rỉ sét trắng/nâu xuất hiện trên bản lề, giá kệ thép xung quanh.",
+      "en": "Pungent white acid fumes upon opening (vapor loss); color shift from clear to lemon/amber yellow (Fe³⁺ iron contamination or organic impurities); rusting and white chloride crust on nearby metal shelving.",
+      "zh": "开盖时冒刺鼻白烟（HCl气体逸散）；液体由无色变为柠檬黄或琥珀黄（铁离子Fe³⁺或有机物污染征兆）；周边金属货架和门锁出现严重锈蚀与白霜。"
+    },
+    "acceleratingFactors": {
+      "vi": "Nắp đậy lỏng hoặc hỏng gioăng, lưu trữ dưới ánh nắng/nhiệt độ cao (làm tăng áp suất hơi HCl gây phồng can nhựa), hoặc chiết rót bằng phễu/bơm kim loại.",
+      "en": "Loose caps or degraded gaskets, sun/heat exposure (elevates HCl vapor pressure and swells plastic jerrycans), or transfer using metallic pumps/funnels.",
+      "zh": "盖子未拧紧或密封圈老化、阳光直射或高温存放（升高蒸气压导致塑料桶鼓胀），以及使用金属泵或漏斗分装。"
+    },
+    "storageInstructions": {
+      "vi": "Bảo quản trong can/bồn HDPE, PVC hoặc bồn lót cao su đậy kín (dùng nắp có van thở phù hợp cho bồn lớn), đặt tại khu vực thoáng gió, mát, tránh ánh nắng trực tiếp và có khay chống tràn; tách biệt hoàn toàn khỏi kiềm, chất oxy hóa (NaOCl, KMnO₄, H₂O₂), xyanua, sunfua và tất cả kim loại.",
+      "en": "Store in tightly sealed HDPE/PVC drums or rubber-lined tanks in a cool, shaded, well-ventilated area with secondary containment; strictly segregate from alkalis, oxidizers (NaOCl, KMnO₄, H₂O₂), cyanides, sulfides, and metals.",
+      "zh": "储存于密闭HDPE/PVC桶或衬胶储罐中，置于阴凉、避光、通风良好并带防漏围堰的库区；严禁与碱类、氧化剂（次氯酸钠、高锰酸钾、双氧水）、氰化物、硫化物及金属混存。"
+    },
+    "shelfLife": {
+      "vi": "Thường 12–24 tháng trong bao bì kín ở nơi mát (có thể suy giảm nồng độ dần nếu mở nắp nhiều lần); cần kiểm tra hạn dùng và tỷ trọng thực tế theo SDS/COA của nhà cung cấp.",
+      "en": "Typically 12–24 months in sealed containers stored cool (assay drifts downward with repeated opening); verify per supplier SDS/COA.",
+      "zh": "阴凉密封条件下通常为12–24个月（反复开启会因挥发导致浓度偏低）；具体请以供应商SDS/COA为准。"
+    }
+  },
+  "operationalRisks": [
+    {
+      "mistake": {
+        "vi": "Pha loãng HCl 32–37% ngoài bàn thí nghiệm thông thường thay vì trong tủ hút",
+        "en": "Diluting 32–37% HCl on an open bench instead of inside a fume hood",
+        "zh": "在开放实验台而非通风橱内稀释32–37%浓盐酸"
+      },
+      "consequence": {
+        "vi": "Khí HCl bốc hơi mạnh gây kích ứng dữ dội niêm mạc mũi, họng, ho sặc, co thắt thanh quản và ăn mòn thiết bị điện tử/kim loại trong phòng.",
+        "en": "Rapid HCl off-gassing causes acute respiratory tract irritation, coughing, laryngeal spasm, and severe corrosion of nearby electronics and metal instruments.",
+        "zh": "大量氯化氢酸雾逸出，剧烈刺激鼻咽黏膜、引起剧咳与喉痉挛，并严重腐蚀室内金属仪器和电子设备。"
+      },
+      "correctWay": {
+        "vi": "Luôn bật tủ hút đạt chuẩn (vận tốc mặt tủ ~0,5 m/s), hạ kính chắn tủ hút xuống vị trí an toàn và rót từ từ HCl vào nước.",
+        "en": "Work strictly inside an active fume hood (~0.5 m/s face velocity) with the sash lowered as a splash shield, adding HCl slowly into water.",
+        "zh": "务必在运行正常的通风橱内（面风速约0.5 m/s）拉低防护视窗操作，将盐酸缓慢倒入水中。"
+      }
+    },
+    {
+      "mistake": {
+        "vi": "Trộn lẫn hoặc xả chung dòng thải HCl với nước Javen (NaOCl)",
+        "en": "Mixing HCl with sodium hypochlorite (NaOCl / bleach) or combining their waste lines",
+        "zh": "将盐酸与次氯酸钠（漂白水）混用或排入同一废液管道"
+      },
+      "consequence": {
+        "vi": "Giải phóng tức thời khí clo (Cl₂) vàng lục rất độc gây ngạt thở, tổn thương phổi cấp tính cho toàn bộ khu vực làm việc.",
+        "en": "Immediate evolution of highly toxic chlorine (Cl₂) gas causing acute respiratory distress and pulmonary injury across the workspace.",
+        "zh": "瞬间产生剧毒黄绿色氯气（Cl₂），导致作业区人员窒息及急性肺损伤。"
+      },
+      "correctWay": {
+        "vi": "Tách riêng hoàn toàn quy trình lưu trữ, dụng cụ đong và đường ống thải của axit HCl và chất oxy hóa chứa clo (NaOCl).",
+        "en": "Strictly segregate storage, dispensing tools, and drainage lines for HCl and hypochlorite oxidizers.",
+        "zh": "将盐酸与次氯酸盐氧化剂的储存区、取用工具及废液收集管道完全独立分隔。"
+      }
+    },
+    {
+      "mistake": {
+        "vi": "Dùng bơm hoặc bình chứa bằng thép không gỉ (inox 304/316) để bơm chứa HCl",
+        "en": "Using 304/316 stainless steel pumps or tanks for hydrochloric acid",
+        "zh": "使用304/316不锈钢泵或储罐盛装输送盐酸"
+      },
+      "consequence": {
+        "vi": "Ion Cl⁻ phá hủy màng thụ động của inox, gây ăn mòn rỗ thủng bồn rất nhanh, làm nhiễm bẩn axit màu vàng và giải phóng khí H₂ gây nổ.",
+        "en": "Chloride ions destroy stainless steel passivation, causing rapid pitting failure, yellow iron contamination, and explosive H₂ gas buildup.",
+        "zh": "氯离子破坏不锈钢钝化膜，导致极快点蚀穿孔泄漏、酸液染黄及氢气积聚爆炸风险。"
+      },
+      "correctWay": {
+        "vi": "Chỉ dùng vật liệu phi kim kháng HCl như PP, PVDF, PTFE, PVC hoặc bồn lót cao su/FRP.",
+        "en": "Use only HCl-rated non-metallic materials such as PP, PVDF, PTFE, PVC, or rubber-lined/FRP equipment.",
+        "zh": "仅选用PP、PVDF、PTFE、PVC或衬胶/玻璃钢等耐盐酸非金属材质。"
+      }
+    }
+  ],
+  "incompatibilitySummary": [
+    {
+      "targetGroup": {
+        "vi": "Chất tẩy chứa clo & chất oxy hóa mạnh (NaOCl, Ca(ClO)₂, KMnO₄, H₂O₂ đậm đặc)",
+        "en": "Hypochlorite bleaches & strong oxidizers (NaOCl, Ca(ClO)₂, KMnO₄)",
+        "zh": "含氯漂白剂及强氧化剂（次氯酸钠、次氯酸钙、高锰酸钾）"
+      },
+      "hazardWarning": {
+        "vi": "Phản ứng giải phóng khí clo (Cl₂) cực độc gây ngộ độc hô hấp cấp tính và nguy cơ tăng áp nổ bồn kín.",
+        "en": "Evolves highly toxic chlorine (Cl₂) gas causing acute inhalation poisoning and pressure rupture risk in closed containers.",
+        "zh": "反应释放剧毒氯气（Cl₂），导致急性吸入中毒并在密闭容器中引发超压破裂风险。"
+      }
+    },
+    {
+      "targetGroup": {
+        "vi": "Kiềm mạnh & bazơ (NaOH, KOH, NH₄OH)",
+        "en": "Strong alkalis & bases (NaOH, KOH, NH₄OH)",
+        "zh": "强碱与碱性溶液（氢氧化钠、氢氧化钾、氨水）"
+      },
+      "hazardWarning": {
+        "vi": "Trung hòa tỏa nhiệt mạnh gây sôi bắn; hơi HCl gặp hơi NH₃ tạo khói trắng NH₄Cl dày đặc che khuất tầm nhìn và kích ứng phổi.",
+        "en": "Exothermic neutralization splashing; HCl vapor reacting with ammonia forms dense irritating white NH₄Cl aerosol smoke.",
+        "zh": "强放热中和喷溅；HCl酸雾与氨气相遇会生成浓密刺激性白色氯化铵烟雾。"
+      }
+    },
+    {
+      "targetGroup": {
+        "vi": "Kim loại thông dụng (Fe, thép, inox, Al, Zn, Mg)",
+        "en": "Common metals (iron, carbon/stainless steel, Al, Zn, Mg)",
+        "zh": "常见金属（铁、碳钢、不锈钢、铝、锌、镁）"
+      },
+      "hazardWarning": {
+        "vi": "Ăn mòn phá hủy thiết bị nhanh chóng và sinh khí hiđro (H₂) dễ cháy nổ.",
+        "en": "Rapid corrosive failure of equipment and evolution of flammable/explosive hydrogen (H₂) gas.",
+        "zh": "迅速腐蚀破坏设备并释放易燃易爆氢气（H₂）。"
+      }
+    },
+    {
+      "targetGroup": {
+        "vi": "Muối xyanua, sunfua, cacbonat (NaCN, Na₂S, CaCO₃)",
+        "en": "Cyanides, sulfides, and carbonates (NaCN, Na₂S, CaCO₃)",
+        "zh": "氰化物、硫化物及碳酸盐（氰化钠、硫化钠、碳酸钙）"
+      },
+      "hazardWarning": {
+        "vi": "Xyanua và sunfua giải phóng khí HCN/H₂S cực độc gây tử vong; cacbonat sủi bọt CO₂ mạnh gây tràn bồn và tăng áp.",
+        "en": "Cyanides and sulfides liberate lethal HCN/H₂S gases; carbonates cause violent CO₂ foaming and overpressure.",
+        "zh": "与氰化物或硫化物接触释放致命HCN/H₂S剧毒气体；与碳酸盐反应剧烈起泡产生CO₂超压溢出。"
+      }
+    }
+  ],
+  "safety": {
+    "mandatoryPpe": {
+      "vi": "Kính chống hóa chất kín kèm tấm che mặt, găng tay nitrile dày hoặc neoprene/butyl chịu axit, áo choàng/tạp dề chống axit; đeo mặt nạ lọc khí axit (cartridge màu vàng/trắng chuẩn ABEK/Acid Gas) nếu thao tác ngoài tủ hút hoặc xử lý sự cố.",
+      "en": "Chemical goggles plus face shield, heavy nitrile/neoprene/butyl acid-resistant gloves, chemical apron/lab coat, and acid-gas respirator (if working outside a hood during spill response).",
+      "zh": "防溅护目镜加全面罩、厚丁腈或氯丁/丁基耐酸手套、防酸围裙或实验服；通风橱外应急处置需佩戴防酸性气体呼吸器。"
+    },
+    "ventilationAndEmergencyEquipment": {
+      "vi": "BẮT BUỘC thao tác axit đặc trong tủ hút hóa chất (fume hood) hoặc có chụp hút cục bộ chống ăn mòn; bố trí vòi rửa mắt và tắm khẩn cấp trong vòng 10 giây tiếp cận.",
+      "en": "Fume hood or corrosion-resistant local exhaust ventilation is MANDATORY for concentrated HCl; ANSI Z358.1 emergency eyewash and safety shower within 10 seconds reach.",
+      "zh": "浓盐酸操作必须使用耐腐蚀通风橱或局部排风设施；10秒可达范围内配备紧急洗眼器与安全冲淋装置。"
+    },
+    "firstAid": {
+      "eye": {
+        "vi": "Rửa ngay dưới vòi nước sạch liên tục tối thiểu 15–30 phút, giữ mở mí mắt, tháo kính áp tròng nếu dễ lấy; đi khám chuyên khoa mắt ngay.",
+        "en": "Flush eyes immediately with continuous clean water for at least 15–30 minutes while holding eyelids open; remove contact lenses if easily done; seek immediate medical care.",
+        "zh": "立即撑开眼睑用流动清水持续冲洗至少15–30分钟；若方便取下隐形眼镜则取下；立即就医。"
+      },
+      "skin": {
+        "vi": "Cởi bỏ ngay quần áo nhiễm bẩn dưới vòi tắm khẩn cấp; xả nước liên tục ít nhất 15–20 phút; không tự ý bôi dung dịch kiềm để trung hòa.",
+        "en": "Remove contaminated clothing under an emergency shower and flush skin continuously for at least 15–20 minutes; do NOT apply alkalis to neutralize.",
+        "zh": "立即在冲淋下脱去污染衣物并持续冲水至少15–20分钟；严禁涂抹碱液中和。"
+      },
+      "inhalation": {
+        "vi": "Di chuyển ngay nạn nhân ra khu vực không khí sạch, giữ ấm và nghỉ ngơi tư thế nửa ngồi; nếu khó thở, ho kéo dài hoặc tức ngực cần cấp cứu y tế ngay (theo dõi phù phổi).",
+        "en": "Move immediately to fresh air and keep warm at rest in a semi-upright position; seek urgent medical care for coughing, shortness of breath, or delayed pulmonary edema.",
+        "zh": "立即移至空气新鲜处保持保暖与半卧休息；若出现剧咳、呼吸困难或胸闷须立即就医防范肺水肿。"
+      },
+      "ingestion": {
+        "vi": "Súc miệng bằng nước sạch; nếu tỉnh táo cho uống từng ngụm nước nhỏ; TUYỆT ĐỐI KHÔNG gây nôn; gọi cấp cứu ngay.",
+        "en": "Rinse mouth with water; give small sips of water if conscious; do NOT induce vomiting; seek emergency medical care immediately.",
+        "zh": "用水漱口；清醒者可少量饮水；严禁催吐；立即急救送医。"
+      }
+    },
+    "spillResponse": {
+      "vi": "Sơ tán nhân sự không liên quan khỏi vùng có hơi HCl, thông gió tối đa, mang PPE đầy đủ kèm mặt nạ phòng hơi axit. Khoanh vùng bằng chất thấm trơ hoặc vật liệu trung hòa axit chuyên dụng (natri bicacbonat/tro soda); thu gom vào thùng nhựa HDPE đậy kín, tránh chảy vào cống.",
+      "en": "Evacuate unprotected personnel from acidic vapor plume, maximize ventilation, and wear full PPE plus acid-gas respirator. Dike with inert absorbent and cautiously neutralize with sodium bicarbonate/soda ash; recover into sealed HDPE drums and keep out of drains.",
+      "zh": "疏散无关人员远离酸雾扩散区，加强通风并佩戴全面防护与防酸毒气面具。用惰性吸附材料围堵，并用碳酸氢钠谨慎中和；收集至密封HDPE桶，严禁排入下水道。"
+    },
+    "wasteAndQcvn": {
+      "vi": "Nước thải sau trung hòa phải đạt pH 6–9 theo QCVN 40:2021/BTNMT (và kiểm soát thông số Cl⁻ theo yêu cầu nguồn tiếp nhận); dung dịch thải HCl và bùn hấp phụ quản lý theo quy định chất thải nguy hại.",
+      "en": "Neutralized effluent must meet pH 6–9 under QCVN 40:2021/BTNMT prior to discharge; spent acid and contaminated absorbents must be disposed of as hazardous waste.",
+      "zh": "中和后废水须满足 QCVN 40:2021/BTNMT（pH 6–9）方可排放；废盐酸及吸附废渣须按危险废物规范处置。"
+    },
+    "fireProtection": {
+      "vi": "HCl không cháy nhưng ăn mòn kim loại khi có cháy tạo khí H₂ dễ nổ và bốc hơi HCl độc hại. Dùng sương nước để làm mát bồn chứa nguyên vẹn và dập lắng hơi khí HCl phát tán trong không khí; thu gom nước chảy nhiễm axit.",
+      "en": "Non-combustible, though container corrosion in fire risks H₂ evolution and toxic HCl vapor release. Use water spray to cool intact containers and knock down HCl vapor clouds; dike acidic runoff.",
+      "zh": "本品不燃，但在火灾高温下易腐蚀容器产氢并释放有毒HCl气体。可用雾状水冷却完好储罐并喷淋稀释空气中的氯化氢酸雾；须拦截收集含酸消防废水。"
+    },
+    "occupationalExposureLimits": {
+      "twa": {
+        "vi": "5,0 mg/m³ (QCVN 03:2019/BYT, trung bình ca 8 giờ).",
+        "en": "5.0 mg/m³ (Vietnam QCVN 03:2019/BYT 8-hr TWA).",
+        "zh": "5.0 mg/m³（越南 QCVN 03:2019/BYT 8小时时间加权平均容许浓度TWA）。"
+      },
+      "stel": {
+        "vi": "7,5 mg/m³ (QCVN 03:2019/BYT, giới hạn tiếp xúc ngắn hạn 15 phút; tham khảo ACGIH TLV-C = 2 ppm / ~3 mg/m³).",
+        "en": "7.5 mg/m³ (Vietnam QCVN 03:2019/BYT 15-min STEL; cf. ACGIH TLV-C = 2 ppm).",
+        "zh": "7.5 mg/m³（越南 QCVN 03:2019/BYT 15分钟短时间接触容许浓度STEL；另可参考ACGIH TLV-C 2 ppm）。"
+      },
+      "referenceStandard": "QCVN 03:2019/BYT (Thông tư 10/2019/TT-BYT) & NIOSH REL-C (5 ppm / 7 mg/m³)"
+    }
+  },
+  "vietnamLegal": {
+    "classification": {
+      "vi": "Hóa chất cơ bản thuộc lĩnh vực công nghiệp hóa chất trọng điểm (Phụ lục I) và Hóa chất cần kiểm soát đặc biệt (Phụ lục III — bao gồm tiền chất công nghiệp nhóm 2) theo Nghị định 24/2026/NĐ-CP và Luật Hóa chất 69/2025/QH15.",
+      "en": "Basic chemical in key chemical industries (Appendix I) and Chemical subject to Special Control (Appendix III — including industrial drug precursor Group 2) under Decree 24/2026/ND-CP and Chemical Law 69/2025/QH15.",
+      "zh": "依据第69/2025/QH15号化学品法及第24/2026/NĐ-CP号议定，属于重点化工行业基础化学品（附录I）及特殊管控化学品（附录III，含第二类工业易制毒前体）。"
+    },
+    "legalBasis": [
+      "Luật Hóa chất số 69/2025/QH15 (hiệu lực 01/01/2026)",
+      "Nghị định 24/2026/NĐ-CP (Phụ lục I & Phụ lục III — Hóa chất cần kiểm soát đặc biệt / tiền chất công nghiệp)",
+      "Nghị định 25/2026/NĐ-CP (Điều kiện an toàn, an ninh hóa chất & quản lý tiền chất)",
+      "Nghị định 26/2026/NĐ-CP (Khai báo hóa chất nhập khẩu Chương 28 & quản lý hóa chất)"
+    ],
+    "importDeclaration": {
+      "vi": "Bắt buộc khai báo hóa chất nhập khẩu thuộc Chương 28 Biểu thuế xuất nhập khẩu (mã HS 2806.10.00, CAS 7647-01-0) trên Cổng thông tin một cửa quốc gia trước khi thông quan, kèm giấy phép xuất nhập khẩu hóa chất cần kiểm soát đặc biệt/tiền chất theo Nghị định 25/2026/NĐ-CP và 26/2026/NĐ-CP.",
+      "en": "Mandatory Chapter 28 import chemical declaration via the National Single Window Portal prior to customs clearance (HS 2806.10.00, CAS 7647-01-0), together with special-control/precursor import-export licensing under Decrees 25/2026/ND-CP and 26/2026/ND-CP.",
+      "zh": "清关前须通过国家单一窗口办理税则第28章进口化学品申报（HS 2806.10.00，CAS 7647-01-0），并按第25/2026/NĐ-CP与第26/2026/NĐ-CP号议定申领特殊管控化学品/前体进出口许可。"
+    },
+    "licensingAndControl": {
+      "vi": "Cơ sở sản xuất, kinh doanh phải có Giấy phép hóa chất cần kiểm soát đặc biệt; lập đầy đủ Phiếu kiểm soát mua bán và nhật ký xuất-nhập-tồn, đồng thời xây dựng Biện pháp hoặc Kế hoạch phòng ngừa, ứng phó sự cố hóa chất tương ứng ngưỡng tồn trữ.",
+      "en": "Producers and traders require a Special-Control Chemical License, mandatory Purchase/Sale Control Slips, strict stock ledger tracking, and an Incident Prevention & Response Plan/Measure based on storage thresholds.",
+      "zh": "生产与经销单位须持有特殊管控化学品许可证，开具购销控制单、严格登记进销存台账，并按储存量制定事故应急预案或措施。"
+    },
+    "mixtureThreshold": {
+      "vi": "Hỗn hợp chứa HCl thuộc diện kiểm soát đặc biệt/tiền chất nếu vượt ngưỡng hàm lượng quy định tại phụ lục Nghị định 24/2026/NĐ-CP; cần đối chiếu phụ lục pháp luật hiện hành và kiểm tra theo SDS của nhà cung cấp.",
+      "en": "Mixtures containing HCl are subject to special-control/precursor rules above concentration thresholds in Decree 24/2026/ND-CP appendices; verify against current appendices and supplier SDS.",
+      "zh": "含盐酸混合物超过第24/2026/NĐ-CP号议定附录规定浓度阈值时须纳入特殊管控；请核对现行附录并以供应商SDS为准。"
+    },
+    "legalVerifiedAt": "2026-12-26"
+  },
+  "updatedAt": "2026-12-26",
+  "nguon": [
+    {
+      "name": "PubChem Compound Summary: Hydrochloric Acid",
+      "refId": "CID 313",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Hydrochloric-Acid",
+      "note": "Molecular weight, SMILES, CAS 7647-01-0, GHS classification"
+    },
+    {
+      "name": "GESTIS Substance Database: Hydrochloric acid",
+      "refId": "ZVG 1150",
+      "url": "https://gestis-database.dguv.de/data?name=001150",
+      "note": "Aqueous density/concentration table at 20°C, vapor pressure, storage & incompatibilities"
+    },
+    {
+      "name": "NIOSH Pocket Guide: Hydrogen Chloride",
+      "refId": "CAS 7647-01-0",
+      "url": "https://www.cdc.gov/niosh/npg/npgd0332.html",
+      "note": "Exposure ceiling, respiratory PPE and first aid"
+    },
+    {
+      "name": "QCVN 03:2019/BYT & Luật Hóa chất 69/2025/QH15 / NĐ 24-25-26/2026/NĐ-CP",
+      "refId": "69/2025/QH15",
+      "url": "https://vbpl.vn",
+      "note": "Vietnam OEL (TWA 5.0 mg/m3, STEL 7.5 mg/m3) & Chapter 28 precursor import control"
+    }
+  ]
+}

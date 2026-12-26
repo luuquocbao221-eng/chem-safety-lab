@@ -1,0 +1,538 @@
+{
+  "id": "na2co3",
+  "group": "A",
+  "dataCompleteness": "scaffold",
+  "category": "inorganic_salt",
+  "aqueousDilutionSupported": true,
+  "aqueousDilutionNote": {
+    "vi": "Natri cacbonat khan tan trong nước tối đa ~21,5 g/100 mL (~17,7% kl/kl) ở 20°C kèm tỏa nhiệt hydrat hóa nhẹ. Dung dịch gốc trong nước thường pha ở 10–18% kl/kl và có thể pha loãng tự do bằng nước.",
+    "en": "Anhydrous sodium carbonate dissolves in water up to ~21.5 g/100 mL (~17.7% w/w) at 20°C with mild hydration heat. Standard aqueous stocks up to 15–18% w/w can be freely diluted with water.",
+    "zh": "无水碳酸钠在20°C时水中溶解度约为21.5 g/100 mL（约17.7% w/w），溶解伴随轻微水合放热。通常配制至15–18% w/w水溶液储备液并可自由稀释。"
+  },
+  "identity": {
+    "name": {
+      "vi": "Natri cacbonat (Soda Ash / Sođa)",
+      "en": "Sodium Carbonate (Soda Ash)",
+      "zh": "碳酸钠 (纯碱)"
+    },
+    "chineseGb": {
+      "hanzi": "碳酸钠 (纯碱)",
+      "pinyin": "tànsuānnà (chúnjiǎn)",
+      "gbStandardRef": "GB/T 210-2022"
+    },
+    "iupacName": "disodium carbonate",
+    "tradeNames": {
+      "vi": ["Soda ash light", "Soda ash dense", "Sođa công nghiệp", "Natri cacbonat"],
+      "en": ["Soda ash light", "Soda ash dense", "Calcined soda", "Washing soda (hydrate)"],
+      "zh": ["纯碱", "工业碳酸钠", "轻质纯碱", "重质纯碱", "苏打"]
+    },
+    "formula": "Na2CO3",
+    "formulaDisplay": "Na₂CO₃",
+    "smiles": "[Na+].[Na+].[O-]C([O-])=O",
+    "pubchemCid": 10340,
+    "cas": "497-19-8",
+    "hsCode": "2836.20.00",
+    "unNumber": "Not regulated (Non-DG)",
+    "ghs": {
+      "signalWord": "warning",
+      "pictograms": ["GHS07"],
+      "hStatements": [
+        {
+          "code": "H319",
+          "text": {
+            "vi": "Gây kích ứng mắt nghiêm trọng.",
+            "en": "Causes serious eye irritation.",
+            "zh": "造成严重眼刺激。"
+          }
+        }
+      ],
+      "pStatements": [
+        {
+          "code": "P264",
+          "text": {
+            "vi": "Rửa kỹ tay và vùng da tiếp xúc sau khi thao tác.",
+            "en": "Wash hands thoroughly after handling.",
+            "zh": "作业后彻底清洗双手。"
+          }
+        },
+        {
+          "code": "P280",
+          "text": {
+            "vi": "Đeo kính bảo vệ mắt/mặt và găng tay bảo hộ.",
+            "en": "Wear protective gloves/eye protection/face protection.",
+            "zh": "戴防护手套/防护眼镜/防护面罩。"
+          }
+        },
+        {
+          "code": "P305+P351+P338",
+          "text": {
+            "vi": "NẾU VÀO MẮT: Rửa cẩn thận bằng nước trong vài phút. Tháo kính áp tròng nếu có và tiếp tục rửa.",
+            "en": "IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses, if present and easy to do. Continue rinsing.",
+            "zh": "如进入眼睛：用水小心冲洗几分钟。如戴隐形眼镜且可方便地取出，取出隐形眼镜。继续冲洗。"
+          }
+        },
+        {
+          "code": "P337+P313",
+          "text": {
+            "vi": "Nếu tình trạng kích ứng mắt kéo dài: Tìm tư vấn/chăm sóc y tế.",
+            "en": "If eye irritation persists: Get medical advice/attention.",
+            "zh": "如眼刺激持续：求医/就诊。"
+          }
+        }
+      ]
+    }
+  },
+  "structure": {
+    "svg2dPath": "structures/2d/na2co3.svg",
+    "sdf3dPath": "structures/3d/na2co3.sdf",
+    "bondType": {
+      "vi": "Mạng tinh thể ion giữa hai cation Na⁺ và anion cacbonat CO₃²⁻ (liên kết cộng hóa trị cộng hưởng bên trong CO₃²⁻)",
+      "en": "Ionic lattice of two Na⁺ cations and one resonance-stabilized CO₃²⁻ carbonate anion",
+      "zh": "两个钠离子（Na⁺）与共振稳定的碳酸根阴离子（CO₃²⁻）构成的离子晶体"
+    },
+    "molecularGeometry": {
+      "vi": "Anion CO₃²⁻ có cấu trúc phẳng tam giác đều (góc liên kết O–C–O = 120°)",
+      "en": "Trigonal planar carbonate ion (CO₃²⁻, 120° O–C–O bond angles)",
+      "zh": "碳酸根阴离子（CO₃²⁻）呈平面正三角形（键角120°）"
+    },
+    "polarity": {
+      "vi": "Muối ion vô cơ (phân ly hoàn toàn trong nước tạo Na⁺ và CO₃²⁻ thủy phân kiềm)",
+      "en": "Inorganic ionic salt (dissociates completely into Na⁺ and alkaline-hydrolyzing CO₃²⁻ in water)",
+      "zh": "无机离子盐（在水中完全电离并发生碳酸根水解呈碱性）"
+    }
+  },
+  "properties": {
+    "molarMass": 105.99,
+    "appearance": {
+      "vi": "Bột mịn hoặc hạt tinh thể màu trắng, không mùi (dạng nhẹ light hoặc dạng nặng dense)",
+      "en": "White, odorless crystalline powder or granules (light or dense soda ash)",
+      "zh": "白色无臭结晶粉末或颗粒（轻质纯碱或重质纯碱）"
+    },
+    "density": {
+      "vi": "2,54 g/mL (rắn khan ở 20°C); ~1,158 g/mL (dung dịch nước 15% kl/kl)",
+      "en": "2.54 g/mL (anhydrous solid at 20°C); ~1.158 g/mL (15% w/w aqueous solution)",
+      "zh": "2.54 g/mL（20°C无水固体）；约1.158 g/mL（15%水溶液）"
+    },
+    "meltingPoint": {
+      "vi": "851 °C",
+      "en": "851 °C",
+      "zh": "851 °C"
+    },
+    "boilingPoint": {
+      "vi": "Phân hủy trên 851 °C (giải phóng CO₂ ở nhiệt độ rất cao)",
+      "en": "Decomposes above 851 °C (evolves CO₂ at extreme temperatures)",
+      "zh": "851 °C以上高温分解（释放二氧化碳）"
+    },
+    "solubilityInWater": {
+      "vi": "21,5 g/100 mL ở 20°C (~17,7% kl/kl); ~45,5 g/100 mL ở 100°C",
+      "en": "21.5 g/100 mL at 20°C (~17.7% w/w); ~45.5 g/100 mL at 100°C",
+      "zh": "20°C时21.5 g/100 mL（约17.7% w/w）；100°C时约45.5 g/100 mL"
+    },
+    "ph": {
+      "vi": "~11,3 – 11,6 (dung dịch 1%–5% trong nước; tính kiềm trung bình)",
+      "en": "~11.3 – 11.6 (1%–5% aqueous solution; moderately alkaline)",
+      "zh": "约11.3 – 11.6（1%–5%水溶液，呈中等碱性）"
+    },
+    "vaporPressure": {
+      "vi": "Không đáng kể (chất rắn không bay hơi)",
+      "en": "Negligible (non-volatile solid)",
+      "zh": "可忽略不计（非挥发性固体）"
+    },
+    "flashPoint": {
+      "vi": "Không cháy",
+      "en": "Non-flammable",
+      "zh": "不可燃"
+    },
+    "explosiveLimits": {
+      "vi": "Không cháy, không nổ",
+      "en": "Non-flammable / non-explosive",
+      "zh": "不可燃、无爆炸极限"
+    }
+  },
+  "commercialGrades": {
+    "commonConcentrations": [
+      {
+        "label": {
+          "vi": "Dung dịch gốc nước 18% kl/kl",
+          "en": "18% w/w Aqueous Stock Solution",
+          "zh": "18% 水溶液储备液"
+        },
+        "massPercent": 18,
+        "molarityApprox": 2.03,
+        "densityAt20C": 1.193
+      },
+      {
+        "label": {
+          "vi": "Dung dịch gốc nước 15% kl/kl",
+          "en": "15% w/w Aqueous Stock Solution",
+          "zh": "15% 水溶液储备液"
+        },
+        "massPercent": 15,
+        "molarityApprox": 1.64,
+        "densityAt20C": 1.158
+      },
+      {
+        "label": {
+          "vi": "Dung dịch 10% kl/kl",
+          "en": "10% w/w Aqueous Solution",
+          "zh": "10% 水溶液"
+        },
+        "massPercent": 10,
+        "molarityApprox": 1.04,
+        "densityAt20C": 1.103
+      }
+    ],
+    "purityGrades": [
+      {
+        "grade": "Industrial Soda Ash (Light / Dense) ≥99.2%",
+        "description": {
+          "vi": "Bột công nghiệp ≥99% (dạng light cho hóa chất/tẩy rửa, dạng dense hạt nặng cho nấu thủy tinh, GB/T 210).",
+          "en": "≥99% powder/granules (light grade for detergents/chemicals; dense grade for glass manufacturing, GB/T 210).",
+          "zh": "≥99.2%工业纯碱（轻质纯碱用于洗涤剂及化工，重质纯碱用于玻璃熔制，GB/T 210）。"
+        }
+      },
+      {
+        "grade": "Analytical Reagent (AR) ≥99.8%",
+        "description": {
+          "vi": "Dùng làm chất gốc chuẩn độ axit-bazơ trong phòng thí nghiệm phân tích.",
+          "en": "Primary standard grade for acid-base standardization in analytical laboratories.",
+          "zh": "分析纯试剂级，可用作酸碱滴定基准物质。"
+        }
+      }
+    ],
+    "standards": ["GB/T 210", "ASTM E359", "ISO 740"],
+    "conversionTable": [
+      { "massPercent": 2, "densityGPerMl": 1.019, "gPerL": 20.38, "molPerL": 0.19 },
+      { "massPercent": 5, "densityGPerMl": 1.05, "gPerL": 52.5, "molPerL": 0.5 },
+      { "massPercent": 10, "densityGPerMl": 1.103, "gPerL": 110.3, "molPerL": 1.04 },
+      { "massPercent": 15, "densityGPerMl": 1.158, "gPerL": 173.7, "molPerL": 1.64 },
+      { "massPercent": 18, "densityGPerMl": 1.193, "gPerL": 214.74, "molPerL": 2.03 }
+    ]
+  },
+  "dilutionParams": {
+    "maxCommercialMassPercent": 18,
+    "maxCommercialMolarity": 2.03,
+    "molarHeatOfDilutionKjPerMol": 26.7,
+    "additionOrder": "solute_to_water",
+    "additionOrderRule": {
+      "vi": "Cho từ từ bột Na₂CO₃ (hoặc dung dịch gốc) vào nước đang khuấy để tránh vón cục đóng bánh ở đáy và giảm bụi kiềm bay lên.",
+      "en": "Add Na₂CO₃ powder (or stock solution) slowly into stirred water to prevent bottom caking and minimize alkaline dust.",
+      "zh": "将纯碱粉末或储备液缓慢加入搅拌中的水中，避免底部结块并减少碱性粉尘飞扬。"
+    },
+    "recommendedContainers": {
+      "vi": "Thép cacbon, thép không gỉ, nhựa HDPE, PP hoặc thủy tinh borosilicat.",
+      "en": "Carbon steel, stainless steel, HDPE, PP, or borosilicate glass.",
+      "zh": "碳钢、不锈钢、HDPE、PP塑料或硼硅酸盐玻璃容器。"
+    },
+    "incompatibleContainers": {
+      "vi": "Nhôm, kẽm, thiếc và hợp kim nhẹ (bị ăn mòn trong dung dịch kiềm Na₂CO₃ và giải phóng khí hydro).",
+      "en": "Aluminum, zinc, tin, and light alloys (corrode in alkaline Na₂CO₃ solution releasing hydrogen gas).",
+      "zh": "铝、锌、锡及其轻合金（在碱性碳酸钠溶液中腐蚀并放出氢气）。"
+    },
+    "requiresFumeHood": false,
+    "requiresIceBathThresholdDeltaT": 15,
+    "requiredPpeIds": ["goggles", "gloves_nitrile", "labcoat"]
+  },
+  "industrialProduction": {
+    "processName": {
+      "vi": "Quy trình Solvay (Quy trình Amoniac–Sođa)",
+      "en": "Solvay Process (Ammonia–Soda Process)",
+      "zh": "氨碱法（索尔维法）"
+    },
+    "feedstocks": {
+      "vi": "Muối ăn (NaCl), đá vôi (CaCO₃) và khí amoniac (NH₃ tuần hoàn)",
+      "en": "Brine (NaCl), limestone (CaCO₃), and recycled ammonia (NH₃)",
+      "zh": "饱和食盐水（NaCl）、石灰石（CaCO₃）及循环氨（NH₃）"
+    },
+    "overallEquation": "CaCO₃ + 2 NaCl → Na₂CO₃ + CaCl₂",
+    "blockDiagramSteps": [
+      {
+        "stepTitle": {
+          "vi": "1. Tinh chế nước muối và hấp thụ amoniac",
+          "en": "1. Brine Purification & Ammoniation",
+          "zh": "1. 盐水精制与吸氨"
+        },
+        "description": {
+          "vi": "Loại bỏ tạp chất Ca²⁺/Mg²⁺ trong nước muối bão hòa rồi bão hòa khí amoniac.",
+          "en": "Removing Ca²⁺/Mg²⁺ impurities from brine followed by ammonia absorption.",
+          "zh": "脱除饱和盐水中的钙镁杂质后吸收氨气制得氨盐水。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "2. Tháp cacbonat hóa kết tủa NaHCO₃",
+          "en": "2. Carbonation Tower (NaHCO₃ Precipitation)",
+          "zh": "2. 碳化塔生成碳酸氢钠沉淀"
+        },
+        "description": {
+          "vi": "Cho nước muối amoniac tiếp xúc khí CO₂ (từ nung đá vôi) để kết tủa natri bicacbonat.",
+          "en": "Reacting ammoniated brine with limestone-derived CO₂ to precipitate sodium bicarbonate.",
+          "zh": "氨盐水在碳化塔内与二氧化碳反应析出碳酸氢钠结晶。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "3. Lọc và nung NaHCO₃ thành Na₂CO₃",
+          "en": "3. Filtration & Calcination to Soda Ash",
+          "zh": "3. 过滤与煅烧制纯碱"
+        },
+        "description": {
+          "vi": "Tách tinh thể NaHCO₃ và nung chuyển hóa thành Na₂CO₃ khan đồng thời thu hồi CO₂.",
+          "en": "Filtering NaHCO₃ crystals and calcining them to anhydrous Na₂CO₃ while recovering CO₂.",
+          "zh": "过滤分离碳酸氢钠并煅烧分解为无水碳酸钠，同时回收二氧化碳。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "4. Chưng thu hồi tuần hoàn amoniac",
+          "en": "4. Ammonia Recovery Step",
+          "zh": "4. 蒸馏回收循环氨"
+        },
+        "description": {
+          "vi": "Dùng vôi tôi Ca(OH)₂ thu hồi khí NH₃ từ dung dịch NH₄Cl để quay vòng lại đầu quy trình.",
+          "en": "Regenerating NH₃ gas from NH₄Cl mother liquor using slaked lime for closed-loop reuse.",
+          "zh": "利用石灰乳从氯化铵母液中蒸出氨气返回工段循环使用。"
+        }
+      }
+    ],
+    "economicSignificance": {
+      "vi": "Hóa chất kiềm cơ bản chi phí thấp đứng hàng đầu trong công nghiệp thủy tinh, xà phòng chất tẩy rửa, dệt nhuộm và giấy.",
+      "en": "Foundational, cost-effective industrial alkali driving glassmaking, detergents, textile dyeing, and pulp & paper.",
+      "zh": "基础性低成本大宗纯碱工业原料，支撑玻璃、洗涤剂、纺织印染及造纸行业。"
+    }
+  },
+  "applications": {
+    "byIndustry": [
+      {
+        "industry": {
+          "vi": "Sản xuất thủy tinh, gốm sứ & chất tẩy rửa",
+          "en": "Glass, Ceramics & Detergent Manufacturing",
+          "zh": "玻璃、陶瓷与洗涤剂制造"
+        },
+        "role": {
+          "vi": "Chất trợ chảy hạ nhiệt độ nóng chảy cát silic khi nấu thủy tinh; chất tạo kiềm và làm mềm nước trong bột giặt.",
+          "en": "Fluxing agent lowering silica melting point in glassmaking; alkalinity builder and water softener in detergents.",
+          "zh": "玻璃熔融助熔剂（降低石英砂熔点）；洗涤剂碱性助剂及软水剂。"
+        }
+      },
+      {
+        "industry": {
+          "vi": "Dệt nhuộm & xử lý nước công nghiệp",
+          "en": "Textile Dyeing & Water Treatment",
+          "zh": "纺织印染与水处理"
+        },
+        "role": {
+          "vi": "Chất cố định thuốc nhuộm hoạt tính trên sợi bông (cotton) và điều chỉnh nâng pH/kiềm tính nước cấp và nước thải.",
+          "en": "Fixation alkali for reactive dyes on cotton textiles and pH/alkalinity adjuster in water treatment.",
+          "zh": "棉织物活性染料固色碱剂及给水/废水pH和碱度调节剂。"
+        }
+      }
+    ],
+    "vietnamAndDongNaiContext": {
+      "vi": "Sử dụng rộng rãi tại các nhà máy dệt nhuộm, gốm sứ, thủy tinh, luyện kim và trạm xử lý nước thải ở các khu công nghiệp Đồng Nai (Biên Hòa, Nhơn Trạch, Trảng Bom, Hố Nai).",
+      "en": "Widely consumed by textile dyeing, ceramic, glass, and industrial wastewater treatment plants in Dong Nai (Bien Hoa, Nhon Trach, Trang Bom, Ho Nai).",
+      "zh": "在同奈省（边和、仁泽、壮奔、胡奈）的纺织印染、陶瓷、玻璃及工业污水处理站中广泛使用。"
+    }
+  },
+  "degradationAndStorage": {
+    "mechanism": {
+      "vi": "Hút ẩm từ không khí ẩm tạo hydrat kết tinh đóng tảng cứng (caking) và hấp thụ CO₂ chuyển dần một phần thành natri bicacbonat (NaHCO₃), làm giảm nhẹ độ kiềm hoạt tính.",
+      "en": "Absorbs atmospheric moisture to form caked hydrates and slowly takes up CO₂ to partially convert into sodium bicarbonate (NaHCO₃), slightly lowering active alkalinity.",
+      "zh": "吸收空气中水分形成结晶水合物导致结块硬化，并缓慢吸收二氧化碳部分转化为碳酸氢钠（NaHCO₃），使有效碱度略有下降。"
+    },
+    "visualSigns": {
+      "vi": "Bột mịn bị vón cục hoặc đóng tảng cứng trong bao mở dở.",
+      "en": "Free-flowing powder forms hard lumps or solid cake inside partially opened bags.",
+      "zh": "松散粉末结块或硬化成块。"
+    },
+    "acceleratingFactors": {
+      "vi": "Độ ẩm không khí cao, bao bì rách hoặc không buộc kín sau khi sử dụng.",
+      "en": "High ambient humidity, torn bags, or unsealed packaging after partial use.",
+      "zh": "高湿环境、包装破损或开袋后未密封。"
+    },
+    "storageInstructions": {
+      "vi": "Đặt trên pallet cách sàn, trong kho khô ráo thoáng khí, bao bì có lớp lót chống ẩm PE kín và tách biệt với axit.",
+      "en": "Store on pallets in a dry, ventilated warehouse inside moisture-barrier lined bags, segregated from acids.",
+      "zh": "垫托盘离地存放在干燥通风库房，采用防潮内衬袋密封，并与酸类隔离。"
+    },
+    "shelfLife": {
+      "vi": "24 tháng trong bao bì nguyên đai kín ẩm (kiểm tra độ ẩm và hàm lượng Na₂CO₃ tổng theo SDS nhà cung cấp).",
+      "en": "24 months in intact moisture-sealed bags (verify moisture and total alkali assay per supplier SDS).",
+      "zh": "原装防潮密封袋保质期24个月（请以供应商SDS及总碱度检测为准）。"
+    }
+  },
+  "operationalRisks": [
+    {
+      "mistake": {
+        "vi": "Đổ nhanh một lượng lớn bột Na₂CO₃ vào nước đứng yên không khuấy.",
+        "en": "Dumping a large batch of dry Na₂CO₃ powder rapidly into unstirred water.",
+        "zh": "向静止水中一次性快速倒入大量无水碳酸钠粉末。"
+      },
+      "consequence": {
+        "vi": "Bột gặp nước hydrat hóa nhanh kết hợp tỏa nhiệt cục bộ, đóng thành tảng cứng như xi măng ở đáy bồn rất khó tan.",
+        "en": "Rapid hydration and local exotherm bind the powder into a rock-hard cake at the tank bottom.",
+        "zh": "粉末迅速水合并局部放热，在槽底板结成极难溶解的硬块。"
+      },
+      "correctWay": {
+        "vi": "Bật cánh khuấy mạnh trước, rồi rắc từ từ từng lượng nhỏ bột Na₂CO₃ vào vùng xoáy nước.",
+        "en": "Start vigorous agitation first, then sift Na₂CO₃ slowly into the liquid vortex.",
+        "zh": "先开启强力搅拌，再将纯碱粉末缓慢均匀撒入液体漩涡中。"
+      }
+    },
+    {
+      "mistake": {
+        "vi": "Dùng Na₂CO₃ trung hòa axit mạnh trong bình kín hoặc hố ga không thông hơi.",
+        "en": "Using Na₂CO₃ to neutralize strong acids inside closed vessels or unvented sumps.",
+        "zh": "在密闭容器或无通风地沟中用纯碱中和强酸。"
+      },
+      "consequence": {
+        "vi": "Giải phóng khí CO₂ rất nhanh gây sủi bọt trào hóa chất và tăng áp nổ bình/ngạt khí trong không gian kín.",
+        "en": "Rapid CO₂ evolution causes violent foaming overflow, vessel overpressure, and asphyxiation risk in confined spaces.",
+        "zh": "迅速释放大量二氧化碳导致剧烈起泡溢出、容器超压及受限空间缺氧窒息风险。"
+      },
+      "correctWay": {
+        "vi": "Thực hiện trung hòa ở hệ thống hở có thông gió tốt và châm từ từ từng lượng nhỏ có kiểm soát pH.",
+        "en": "Perform acid neutralization in well-vented open tanks with slow, controlled dosing.",
+        "zh": "在通风良好的敞开槽内分批缓慢投加并监控pH。"
+      }
+    }
+  ],
+  "incompatibilitySummary": [
+    {
+      "targetGroup": {
+        "vi": "Axit vô cơ và hữu cơ (H₂SO₄, HCl, HNO₃, CH₃COOH)",
+        "en": "Mineral and organic acids (H₂SO₄, HCl, HNO₃, acetic acid)",
+        "zh": "无机酸及有机酸（硫酸、盐酸、硝酸、乙酸）"
+      },
+      "hazardWarning": {
+        "vi": "Phản ứng tỏa nhiệt kèm giải phóng khí CO₂ mạnh gây sủi bọt bắn tung tóe và tăng áp suất.",
+        "en": "Exothermic reaction with vigorous CO₂ gas evolution causing foaming splashes and pressure buildup.",
+        "zh": "发生放热反应并剧烈放出二氧化碳气体，造成飞溅喷溅及压力升高。"
+      }
+    },
+    {
+      "targetGroup": {
+        "vi": "Nhôm, kẽm, kim loại lưỡng tính (trong dung dịch nước)",
+        "en": "Aluminum, zinc, amphoteric metals (in aqueous solution)",
+        "zh": "铝、锌等两性金属（水溶液中）"
+      },
+      "hazardWarning": {
+        "vi": "Dung dịch kiềm Na₂CO₃ ăn mòn kim loại và có thể giải phóng khí hydro dễ cháy.",
+        "en": "Alkaline solution corrodes amphoteric metals and may evolve flammable hydrogen gas.",
+        "zh": "碱性溶液腐蚀两性金属并可能释放易燃氢气。"
+      }
+    }
+  ],
+  "safety": {
+    "mandatoryPpe": {
+      "vi": "Kính bảo hộ chống bụi/văng bắn, găng tay nitrile, áo choàng bảo hộ và khẩu trang chống bụi (khi xúc bột khô).",
+      "en": "Safety goggles, nitrile gloves, lab coat, and dust mask when scooping dry powder.",
+      "zh": "防尘/防溅护目镜、丁腈手套、实验服，铲取干粉时佩戴防尘口罩。"
+    },
+    "ventilationAndEmergencyEquipment": {
+      "vi": "Thông gió cục bộ chống bụi tại khu vực cân trộn, bồn rửa mắt khẩn cấp.",
+      "en": "Local dust exhaust at weighing/mixing stations and emergency eyewash.",
+      "zh": "称量混合区局部防尘排风及紧急洗眼装置。"
+    },
+    "firstAid": {
+      "eye": {
+        "vi": "Rửa mắt ngay dưới dòng nước sạch liên tục tối thiểu 15 phút, tháo kính áp tròng và đưa đi khám nếu còn kích ứng.",
+        "en": "Flush eyes immediately with running water for at least 15 minutes; remove contact lenses and seek medical care if irritation persists.",
+        "zh": "立即用流动清水冲洗至少15分钟，取下隐形眼镜，如刺激持续请就医。"
+      },
+      "skin": {
+        "vi": "Phủi sạch bột khô rồi rửa kỹ vùng da bằng nhiều nước sạch.",
+        "en": "Brush off dry powder and wash skin thoroughly with plenty of water.",
+        "zh": "先拍落干粉再用大量清水彻底冲洗皮肤。"
+      },
+      "inhalation": {
+        "vi": "Chuyển nạn nhân ra nơi thoáng khí, súc mũi họng bằng nước sạch nếu hít nhiều bụi kiềm.",
+        "en": "Move to fresh air and rinse nose/throat with water if excessive alkaline dust was inhaled.",
+        "zh": "转移至空气新鲜处，如吸入大量碱性粉尘可用清水漱口洗鼻。"
+      },
+      "ingestion": {
+        "vi": "Không gây nôn. Súc miệng và uống một lượng nhỏ nước sạch nếu tỉnh táo, theo dõi y tế nếu nuốt lượng lớn.",
+        "en": "Do NOT induce vomiting. Rinse mouth and drink small amount of water if conscious; seek medical attention if large amount ingested.",
+        "zh": "切勿催吐。若神志清醒可清水漱口并少量饮水，误服大量时请就医。"
+      }
+    },
+    "spillResponse": {
+      "vi": "Quét thu gom bột khô nhẹ nhàng tránh tung bụi để tái sử dụng hoặc thải bỏ; phần dung dịch trung hòa nhẹ bằng axit rất loãng theo SOP hoặc thấm hút rửa sạch nhiều nước sau khi thu gom.",
+      "en": "Sweep dry powder gently to avoid dusting; collect spilled solution with inert absorbent or carefully neutralize per SOP before disposal.",
+      "zh": "干粉泄漏应轻扫收集防止扬尘；溶液泄漏可用惰性材料吸附或按SOP温和中和后处置。"
+    },
+    "wasteAndQcvn": {
+      "vi": "Không xả trực tiếp dung dịch kiềm pH cao vào hệ thống thoát nước; kiểm soát pH nước thải đạt ngưỡng 5,5–9,0 (Cột B) hoặc 6,0–9,0 (Cột A) theo QCVN 40:2021/BTNMT.",
+      "en": "Do not discharge high-pH alkaline solutions directly into drains; adjust effluent pH to comply with QCVN 40:2021/BTNMT.",
+      "zh": "严禁将高pH碱液直接排入下水道，须调节pH达到QCVN 40:2021/BTNMT排放标准。"
+    },
+    "fireProtection": {
+      "vi": "Hóa chất không cháy và không hỗ trợ cháy. Dùng phương tiện chữa cháy phù hợp với vật liệu cháy xung quanh.",
+      "en": "Non-flammable material. Use extinguishing media appropriate for surrounding fire.",
+      "zh": "不可燃物质。发生火灾时根据周围燃烧物选择相应灭火剂。"
+    },
+    "occupationalExposureLimits": {
+      "twa": {
+        "vi": "Chưa quy định ngưỡng TLV riêng; áp dụng giới hạn bụi vô cơ/bụi thông thường (10 mg/m³ bụi hít vào / 3 mg/m³ bụi hô hấp ACGIH) và đối chiếu QCVN 02:2019/BYT",
+        "en": "No specific TLV established; apply particulates not otherwise regulated (10 mg/m³ inhalable / 3 mg/m³ respirable ACGIH; 15 mg/m³ total OSHA)",
+        "zh": "无单独限值，参照总粉尘/呼吸性粉尘限值（10 mg/m³可吸入 / 3 mg/m³呼吸性）并对照QCVN 02:2019/BYT"
+      },
+      "stel": {
+        "vi": "Kiểm tra theo SDS của nhà cung cấp và QCVN 02:2019/BYT",
+        "en": "Verify per supplier SDS and QCVN 02:2019/BYT",
+        "zh": "请以供应商SDS及QCVN 02:2019/BYT为准"
+      },
+      "referenceStandard": "ACGIH PNOR / OSHA PEL / QCVN 02:2019/BYT"
+    }
+  },
+  "vietnamLegal": {
+    "classification": {
+      "vi": "Hóa chất công nghiệp thông dụng có tính kiềm nhẹ (kích ứng mắt GHS07), quản lý nhãn GHS và an toàn hóa chất theo Luật Hóa chất 69/2025/QH15.",
+      "en": "Common industrial alkaline salt (eye irritant GHS07) subject to GHS labeling and chemical safety provisions under Vietnam Chemical Law 69/2025/QH15.",
+      "zh": "常见工业碱性盐类化学品（GHS07眼刺激），按越南《化学品法》69/2025/QH15实施GHS标签及安全管理。"
+    },
+    "legalBasis": [
+      "Luật Hóa chất 69/2025/QH15",
+      "Nghị định 24/2026/NĐ-CP",
+      "Nghị định 25/2026/NĐ-CP",
+      "Nghị định 26/2026/NĐ-CP"
+    ],
+    "importDeclaration": {
+      "vi": "Thực hiện khai báo hải quan và kiểm tra nghĩa vụ khai báo hóa chất nhập khẩu theo danh mục hóa chất phải khai báo tại Nghị định 26/2026/NĐ-CP.",
+      "en": "Complete customs clearance and verify chemical import declaration applicability under Decree 26/2026/ND-CP.",
+      "zh": "按26/2026/NĐ-CP号议定核查进口化学品申报清单要求并办理清关。"
+    },
+    "licensingAndControl": {
+      "vi": "Không thuộc nhóm tiền chất ma túy hay hóa chất hạn chế sản xuất kinh doanh; vẫn phải có SDS đầy đủ và lưu trữ an toàn theo Nghị định 25/2026/NĐ-CP và 26/2026/NĐ-CP.",
+      "en": "Not a drug precursor or restricted Group B chemical; standard SDS availability and safe storage rules under Decrees 25/2026/ND-CP and 26/2026/ND-CP still apply.",
+      "zh": "不属于易制毒前体或严格限制类化学品，但仍须配备完整SDS并遵守常规储存安全规定。"
+    },
+    "mixtureThreshold": {
+      "vi": "Hỗn hợp chứa ≥10% Na₂CO₃ thường kích hoạt phân loại kích ứng mắt H319 theo GHS (cần kiểm tra cụ thể theo SDS của nhà cung cấp và Nghị định 24/2026/NĐ-CP).",
+      "en": "Mixtures containing ≥10% Na₂CO₃ typically trigger GHS Category 2 eye irritation (H319); verify per supplier SDS and Decree 24/2026/ND-CP.",
+      "zh": "混合物中碳酸钠含量≥10%通常触发GHS眼刺激（H319）分类（请以供应商SDS及24/2026/NĐ-CP为准）。"
+    },
+    "legalVerifiedAt": "2026-12-26"
+  },
+  "updatedAt": "2026-12-26",
+  "nguon": [
+    {
+      "name": "PubChem Compound Summary — Sodium carbonate (CID 10340)",
+      "refId": "CID 10340",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/10340"
+    },
+    {
+      "name": "ICSC 1135 — Sodium Carbonate, Anhydrous (ILO/WHO)",
+      "refId": "ICSC 1135",
+      "url": "https://www.ilo.org/dyn/icsc/showcard.display?p_card_id=1135"
+    },
+    {
+      "name": "PRC National Standard GB/T 210-2022",
+      "refId": "GB/T 210-2022"
+    },
+    {
+      "name": "Luật Hóa chất 69/2025/QH15 & QCVN 40:2021/BTNMT",
+      "refId": "69/2025/QH15"
+    }
+  ]
+}

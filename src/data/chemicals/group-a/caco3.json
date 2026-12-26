@@ -1,0 +1,460 @@
+{
+  "id": "caco3",
+  "group": "A",
+  "dataCompleteness": "scaffold",
+  "category": "inorganic_salt",
+  "aqueousDilutionSupported": false,
+  "aqueousDilutionNote": {
+    "vi": "Canxi cacbonat thực tế không tan trong nước tinh khiết (~0,013 g/L ở 25°C). Trong công nghiệp và phòng thí nghiệm, CaCO₃ được sử dụng ở dạng bột khô hoặc huyền phù/bùn phân tán trong nước chứ không pha loãng thành dung dịch đồng nhất.",
+    "en": "Calcium carbonate is practically insoluble in pure water (~0.013 g/L at 25°C). It is handled industrially as a dry powder or aqueous slurry/suspension rather than as a true homogeneous solution dilution.",
+    "zh": "碳酸钙在纯水中几乎不溶（25°C时仅约0.013 g/L）。实际应用中通常以干粉或水相浆液/悬浮液形式使用，而非配制均相溶液进行稀释。"
+  },
+  "identity": {
+    "name": {
+      "vi": "Canxi cacbonat (Bột đá / CaCO₃)",
+      "en": "Calcium Carbonate (CaCO₃)",
+      "zh": "碳酸钙"
+    },
+    "chineseGb": {
+      "hanzi": "碳酸钙",
+      "pinyin": "tànsuāngài",
+      "gbStandardRef": "GB/T 19281-2014"
+    },
+    "iupacName": "calcium carbonate",
+    "tradeNames": {
+      "vi": ["Bột đá CaCO3", "Canxi cacbonat nặng (GCC)", "Canxi cacbonat nhẹ (PCC)"],
+      "en": ["Ground calcium carbonate (GCC)", "Precipitated calcium carbonate (PCC)", "Limestone powder", "Chalk"],
+      "zh": ["碳酸钙", "重质碳酸钙", "轻质碳酸钙", "石粉"]
+    },
+    "formula": "CaCO3",
+    "formulaDisplay": "CaCO₃",
+    "smiles": "[Ca+2].[O-]C([O-])=O",
+    "pubchemCid": 10112,
+    "cas": "471-34-1",
+    "hsCode": "2836.50.00",
+    "unNumber": "Not regulated (Non-DG)",
+    "ghs": {
+      "signalWord": "none",
+      "pictograms": [],
+      "hStatements": [],
+      "pStatements": []
+    }
+  },
+  "structure": {
+    "svg2dPath": "structures/2d/caco3.svg",
+    "sdf3dPath": "structures/3d/caco3.sdf",
+    "bondType": {
+      "vi": "Mạng tinh thể ion giữa cation Ca²⁺ và anion cacbonat CO₃²⁻ (tinh thể calcit hoặc aragonit)",
+      "en": "Ionic crystal lattice between Ca²⁺ cation and CO₃²⁻ carbonate anion (calcite or aragonite polymorphs)",
+      "zh": "钙离子（Ca²⁺）与碳酸根阴离子（CO₃²⁻）组成的离子晶体（方解石或文石晶型）"
+    },
+    "molecularGeometry": {
+      "vi": "Anion CO₃²⁻ có cấu trúc phẳng tam giác đều (120°) sắp xếp trong mạng tinh thể ba phương (calcit)",
+      "en": "Trigonal planar carbonate anion (120°) arranged in a trigonal/rhombohedral ionic lattice",
+      "zh": "平面三角形碳酸根离子（120°）排列于三方晶系离子晶格中"
+    },
+    "polarity": {
+      "vi": "Chất rắn ion phân ly cực thấp trong nước tinh khiết (tích số tan Ksp ≈ 3,36 × 10⁻⁹ ở 25°C)",
+      "en": "Ionic solid with extremely low dissociation in pure water (Ksp ≈ 3.36 × 10⁻⁹ at 25°C)",
+      "zh": "极难溶离子固体（25°C时溶度积 Ksp ≈ 3.36 × 10⁻⁹）"
+    }
+  },
+  "properties": {
+    "molarMass": 100.09,
+    "appearance": {
+      "vi": "Bột mịn màu trắng, không mùi, không vị",
+      "en": "Fine white, odorless, tasteless powder",
+      "zh": "白色细腻无臭无味粉末"
+    },
+    "density": {
+      "vi": "2,71 g/mL (tinh thể calcit ở 20°C)",
+      "en": "2.71 g/mL (calcite at 20°C)",
+      "zh": "2.71 g/mL（方解石型，20°C）"
+    },
+    "meltingPoint": {
+      "vi": "Phân hủy ở ~825 °C (nung vôi tạo CaO và khí CO₂)",
+      "en": "Decomposes at ~825 °C (calcination to CaO + CO₂)",
+      "zh": "约825 °C热分解（煅烧生成氧化钙和二氧化碳）"
+    },
+    "boilingPoint": {
+      "vi": "Không áp dụng (phân hủy trước khi nóng chảy hoặc sôi)",
+      "en": "Not applicable (decomposes before melting or boiling)",
+      "zh": "不适用（熔融/沸腾前分解）"
+    },
+    "solubilityInWater": {
+      "vi": "Thực tế không tan trong nước tinh khiết (~0,013 g/L ở 25°C); tan trong nước chứa nhiều CO₂ hoặc axit loãng kèm sủi bọt",
+      "en": "Practically insoluble in pure water (~0.013 g/L at 25°C); dissolves in CO₂-rich water or dilute acids with effervescence",
+      "zh": "几乎不溶于纯水（25°C约0.013 g/L）；可溶于含二氧化碳水或稀酸并产生气泡"
+    },
+    "ph": {
+      "vi": "~8,5 – 9,5 (huyền phù nước CaCO₃ bão hòa)",
+      "en": "~8.5 – 9.5 (aqueous slurry/suspension)",
+      "zh": "约8.5 – 9.5（水相悬浮液）"
+    },
+    "vaporPressure": {
+      "vi": "Không đáng kể (chất rắn không bay hơi)",
+      "en": "Negligible (non-volatile solid)",
+      "zh": "可忽略不计（非挥发性固体）"
+    },
+    "flashPoint": {
+      "vi": "Không cháy",
+      "en": "Non-flammable",
+      "zh": "不可燃"
+    },
+    "explosiveLimits": {
+      "vi": "Không cháy, không nổ",
+      "en": "Non-flammable / non-explosive",
+      "zh": "不可燃、无爆炸极限"
+    }
+  },
+  "commercialGrades": {
+    "commonConcentrations": [
+      {
+        "label": {
+          "vi": "Bột CaCO₃ công nghiệp 98–99%",
+          "en": "Commercial CaCO₃ Powder 98–99%",
+          "zh": "工业级碳酸钙粉末 98–99%"
+        },
+        "massPercent": 99,
+        "molarityApprox": 27.08,
+        "densityAt20C": 2.71
+      }
+    ],
+    "purityGrades": [
+      {
+        "grade": "Ground Calcium Carbonate (GCC) ≥98.0%",
+        "description": {
+          "vi": "Canxi cacbonat nghiền mịn từ đá vôi tự nhiên dùng làm chất độn nhựa, sơn, giấy (GB/T 19281).",
+          "en": "Finely ground natural limestone powder used as filler in plastics, paints, and paper (GB/T 19281).",
+          "zh": "重质碳酸钙（天然石灰石研磨），用作塑料、涂料、造纸填料（GB/T 19281）。"
+        }
+      },
+      {
+        "grade": "Precipitated Calcium Carbonate (PCC) ≥98.5%",
+        "description": {
+          "vi": "Canxi cacbonat kết tủa hạt siêu mịn kiểm soát kích thước cho giấy cao cấp, cao su, kem đánh răng và dược phẩm.",
+          "en": "Controlled-particle precipitated grade for high-grade paper, rubber, toothpaste, and pharmaceuticals.",
+          "zh": "轻质/沉淀碳酸钙，粒径均匀可控，用于高档纸张、橡胶、牙膏及医药领域。"
+        }
+      }
+    ],
+    "standards": ["GB/T 19281", "TCVN 8894", "ASTM C119"],
+    "conversionTable": [
+      { "massPercent": 99, "densityGPerMl": 2.71, "gPerL": 2710, "molPerL": 27.08 }
+    ]
+  },
+  "dilutionParams": {
+    "maxCommercialMassPercent": 99,
+    "maxCommercialMolarity": 27.08,
+    "molarHeatOfDilutionKjPerMol": 0,
+    "additionOrder": "not_applicable",
+    "additionOrderRule": {
+      "vi": "Không áp dụng quy trình pha loãng thành dung dịch nước đồng nhất do CaCO₃ không tan; khi pha huyền phù bùn (slurry), rắc bột từ từ vào nước đang khuấy liên tục.",
+      "en": "Aqueous solution dilution is not applicable because CaCO₃ is practically insoluble; when preparing an aqueous slurry, sift powder gradually into agitated water.",
+      "zh": "碳酸钙几乎不溶于水，不适用均相水溶液稀释；配制浆液时应将粉末缓缓加入持续搅拌的水中。"
+    },
+    "recommendedContainers": {
+      "vi": "Bao PP dệt lót PE chống ẩm, silo thép, bồn nhựa HDPE hoặc bình thủy tinh đối với mẫu phòng thí nghiệm.",
+      "en": "Moisture-resistant PP woven bags with PE liner, steel silos, HDPE tanks, or glass bottles.",
+      "zh": "带PE内衬的PP编织袋、钢制料仓、HDPE储槽或实验室玻璃瓶。"
+    },
+    "incompatibleContainers": {
+      "vi": "Không tương thích khi lưu trữ chung với thùng chứa axit hoặc môi trường axit ẩm làm phân hủy bột đá và sinh khí CO₂.",
+      "en": "Avoid acidic storage vessels or wet acidic environments that dissolve CaCO₃ and evolve CO₂ gas.",
+      "zh": "避免盛装于酸性容器或潮湿酸性环境中，否则会反应分解并释放二氧化碳。"
+    },
+    "requiresFumeHood": false,
+    "requiresIceBathThresholdDeltaT": 15,
+    "requiredPpeIds": ["goggles", "gloves_nitrile", "labcoat"]
+  },
+  "industrialProduction": {
+    "processName": {
+      "vi": "Nghiền phân loại đá vôi (GCC) hoặc cacbonat hóa vôi sữa (PCC)",
+      "en": "Limestone Milling & Classification (GCC) or Milk-of-Lime Carbonation (PCC)",
+      "zh": "石灰石超细研磨（重钙）或石灰乳碳化（轻钙）工艺"
+    },
+    "feedstocks": {
+      "vi": "Đá vôi tự nhiên giàu CaCO₃; đối với PCC dùng vôi tôi Ca(OH)₂ và khí CO₂ thu hồi từ lò nung vôi",
+      "en": "High-purity natural limestone; for PCC, slaked lime Ca(OH)₂ and kiln CO₂ gas",
+      "zh": "高纯天然石灰石；轻质碳酸钙采用氢氧化钙乳液与窑气二氧化碳"
+    },
+    "overallEquation": "Ca(OH)₂ + CO₂ → CaCO₃↓ + H₂O",
+    "blockDiagramSteps": [
+      {
+        "stepTitle": {
+          "vi": "1. Nung đá vôi và tôi vôi (tuyến PCC)",
+          "en": "1. Limestone Calcination & Slaking (PCC Route)",
+          "zh": "1. 石灰石煅烧与消化（轻钙路线）"
+        },
+        "description": {
+          "vi": "Nung đá vôi tạo CaO và khí CO₂, sau đó tôi vôi với nước để tạo huyền phù sữa vôi Ca(OH)₂.",
+          "en": "Calcining limestone into quicklime and CO₂, followed by slaking quicklime into milk of lime.",
+          "zh": "石灰石煅烧生成氧化钙和二氧化碳，氧化钙加水消化制得氢氧化钙石灰乳。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "2. Cacbonat hóa kết tủa hạt mịn",
+          "en": "2. Carbonation Precipitation",
+          "zh": "2. 碳化沉淀"
+        },
+        "description": {
+          "vi": "Sục khí CO₂ vào huyền phù Ca(OH)₂ để kết tinh tạo hạt CaCO₃ có hình thái và kích thước đồng đều.",
+          "en": "Sparging CO₂ into Ca(OH)₂ slurry to precipitate uniform fine CaCO₃ particles.",
+          "zh": "向石灰乳中通入二氧化碳碳化生成粒径均匀的碳酸钙沉淀。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "3. Lọc tách nước, sấy và phân cấp hạt",
+          "en": "3. Dewatering, Drying & Classification",
+          "zh": "3. 脱水、干燥与分级包装"
+        },
+        "description": {
+          "vi": "Lọc ép tách nước, sấy khô và nghiền/phân cấp cỡ hạt trước khi đóng bao thương phẩm.",
+          "en": "Filter-pressing, drying, and classifying particle size prior to bagging.",
+          "zh": "经压滤脱水、干燥及气流分级后包装为成品粉末。"
+        }
+      }
+    ],
+    "economicSignificance": {
+      "vi": "Chất độn khoáng công nghiệp sản lượng lớn nhất giúp giảm giá thành nhựa, sơn, giấy và cải thiện độ cứng/độ trắng sản phẩm.",
+      "en": "Highest-volume mineral filler reducing resin cost and improving opacity, whiteness, and stiffness across plastics, coatings, and paper.",
+      "zh": "用量最大的工业矿物填料，显著降低树脂成本并提升塑料、涂料和纸张的白度、遮盖力与刚性。"
+    }
+  },
+  "applications": {
+    "byIndustry": [
+      {
+        "industry": {
+          "vi": "Nhựa (PVC, PP, PE) & hạt màu/masterbatch",
+          "en": "Plastics Compounding (PVC, PP, PE) & Masterbatch",
+          "zh": "塑料改性（PVC/PP/PE）及填充母粒"
+        },
+        "role": {
+          "vi": "Chất độn khoáng tăng độ cứng, ổn định kích thước cho ống nhựa PVC, màng thổi và bao bì.",
+          "en": "Mineral filler enhancing stiffness, dimensional stability, and cost efficiency in PVC pipes and films.",
+          "zh": "用作矿物填料提升PVC管材、薄膜及包装制品的刚性和尺寸稳定性。"
+        }
+      },
+      {
+        "industry": {
+          "vi": "Sơn nước, giấy & xử lý môi trường",
+          "en": "Paints, Paper Coating & Environmental Buffering",
+          "zh": "涂料、造纸及环保中和"
+        },
+        "role": {
+          "vi": "Chất độn tăng độ phủ cho sơn và giấy; chất đệm pH an toàn để trung hòa axit và khử lưu huỳnh khí thải (FGD).",
+          "en": "Extender pigment in paints/paper; safe pH buffer for acid neutralization and flue-gas desulfurization.",
+          "zh": "涂料与造纸填料颜料；安全的酸性废水缓冲中和剂及烟气脱硫剂。"
+        }
+      }
+    ],
+    "vietnamAndDongNaiContext": {
+      "vi": "Tiêu thụ khối lượng rất lớn tại các nhà máy ống nhựa, hạt nhựa filler masterbatch, sơn nước, cao su và bao bì giấy tại các KCN Đồng Nai (Biên Hòa, Amata, Long Đức, Nhơn Trạch, Hố Nai).",
+      "en": "Consumed in large tonnages by plastic pipe, filler masterbatch, paint, rubber, and paper packaging factories across Dong Nai industrial zones (Bien Hoa, Amata, Long Duc, Nhon Trach, Ho Nai).",
+      "zh": "在同奈省各工业区（边和、Amata、隆德、仁泽、胡奈）的塑料管材、填充母粒、水性涂料、橡胶及纸包装厂消耗量巨大。"
+    }
+  },
+  "degradationAndStorage": {
+    "mechanism": {
+      "vi": "Bền hóa học cao ở điều kiện thường; nếu bị ẩm kéo dài dễ vón cục vật lý và giảm độ tơi phân tán khi phối trộn nhựa/sơn.",
+      "en": "Chemically very stable under normal conditions; prolonged moisture exposure causes physical caking and reduces dispersion performance in plastics/coatings.",
+      "zh": "常温下化学性质极为稳定；长期受潮易发生物理结块，影响在塑料和涂料中的分散性。"
+    },
+    "visualSigns": {
+      "vi": "Bột vón thành cục ẩm hoặc nhiễm bẩn ngả màu xám/vàng nếu rách bao.",
+      "en": "Moist clumping/lumping or discoloration if torn bags admit dust/contaminants.",
+      "zh": "粉末受潮结团，或包装破损混入杂物导致变色。"
+    },
+    "acceleratingFactors": {
+      "vi": "Kho ẩm ướt, mưa dột, rách bao bì hoặc tiếp xúc hơi axit làm ăn mòn bề mặt hạt.",
+      "en": "Damp storage, water leaks, torn bags, or exposure to acidic vapors.",
+      "zh": "库房潮湿、漏雨、包装破损或接触酸性气体。"
+    },
+    "storageInstructions": {
+      "vi": "Bảo quản nơi khô ráo, thoáng mát trên pallet sạch, tránh ẩm và cách ly với các loại axit.",
+      "en": "Store in a dry, clean, covered warehouse on pallets, protected from moisture and separated from acids.",
+      "zh": "垫托盘存放在干燥洁净库房内，防潮防雨并与酸类化学品隔离。"
+    },
+    "shelfLife": {
+      "vi": "24–36 tháng nếu giữ khô kín (kiểm tra độ ẩm và cỡ hạt theo SDS/COA của nhà cung cấp).",
+      "en": "24–36 months when kept dry and sealed (verify moisture and particle spec per supplier SDS/COA).",
+      "zh": "干燥密封储存保质期24–36个月（请以供应商SDS及质检单为准）。"
+    }
+  },
+  "operationalRisks": [
+    {
+      "mistake": {
+        "vi": "Đổ bột CaCO₃ ồ ạt vào bồn axit thải hoặc bể phản ứng kín để trung hòa pH.",
+        "en": "Dumping large amounts of CaCO₃ powder rapidly into waste acid tanks or closed vessels for neutralization.",
+        "zh": "向废酸槽或密闭反应釜中一次性大量倒入碳酸钙粉末进行中和。"
+      },
+      "consequence": {
+        "vi": "Sinh khí CO₂ rất nhanh gây sủi bọt trào bồn hóa chất axit, tăng áp đột ngột trong bồn kín hoặc tích tụ khí CO₂ gây ngạt ở đáy bể sâu.",
+        "en": "Violent CO₂ foaming overflows acidic slurry, causes overpressure in closed tanks, or accumulates asphyxiating CO₂ in deep pits.",
+        "zh": "剧烈产生二氧化碳气体造成酸液泡沫溢出、密闭容器超压或深槽底部二氧化碳积聚窒息。"
+      },
+      "correctWay": {
+        "vi": "Nạp CaCO₃ (hoặc dạng bùn slurry) từ từ vào bể hở có khuấy trộn nhẹ và thông gió tốt.",
+        "en": "Meter CaCO₃ powder or slurry gradually into well-vented open tanks with controlled agitation.",
+        "zh": "在通风良好的敞开槽内以浆液或小批量方式缓慢投加并控制搅拌。"
+      }
+    },
+    {
+      "mistake": {
+        "vi": "Đổ bao bột siêu mịn từ trên cao mà không có chụp hút bụi hoặc khẩu trang.",
+        "en": "Dumping bags of ultrafine CaCO₃ powder from height without dust extraction or respiratory protection.",
+        "zh": "无除尘抽风和防尘口罩防护下从高处倾倒超细碳酸钙粉。"
+      },
+      "consequence": {
+        "vi": "Phát tán đám mây bụi mịn dày đặc gây kích ứng mắt, mũi, đường hô hấp và vượt ngưỡng bụi nghề nghiệp QCVN 02:2019/BYT.",
+        "en": "Generates dense fine dust clouds irritating eyes and airways and exceeding occupational dust limits (QCVN 02:2019/BYT).",
+        "zh": "产生高浓度细粉尘云，刺激眼和呼吸道并违反职业粉尘接触限值。"
+      },
+      "correctWay": {
+        "vi": "Mở và nạp bao sát miệng phễu có hệ thống hút bụi cục bộ (bag dump station) kèm kính bảo hộ và khẩu trang lọc bụi.",
+        "en": "Discharge bags close to hooded bag-dump dust collectors while wearing goggles and particulate masks.",
+        "zh": "在配备局部除尘罩的投料口低位倾倒，并佩戴护目镜和防尘口罩。"
+      }
+    }
+  ],
+  "incompatibilitySummary": [
+    {
+      "targetGroup": {
+        "vi": "Axit vô cơ và hữu cơ (HCl, H₂SO₄, HNO₃, axit axetic...)",
+        "en": "Mineral and organic acids (HCl, H₂SO₄, HNO₃, acetic acid)",
+        "zh": "各类无机酸和有机酸（盐酸、硫酸、硝酸、乙酸等）"
+      },
+      "hazardWarning": {
+        "vi": "Phản ứng giải phóng khí CO₂ nhanh gây sủi bọt trào bồn, bắn axit và nguy cơ tăng áp/ngạt khí trong không gian kín.",
+        "en": "Reacts rapidly releasing CO₂ gas, causing vigorous foaming overflow, acid splashing, and pressure/asphyxiation hazards in confined spaces.",
+        "zh": "剧烈反应放出二氧化碳气体，引发剧烈起泡溢出、酸液飞溅及受限空间超压/窒息风险。"
+      }
+    },
+    {
+      "targetGroup": {
+        "vi": "Muối amoni (khi đun nóng ẩm) và flo/halogen mạnh",
+        "en": "Ammonium salts (when heated moist) and elemental fluorine",
+        "zh": "铵盐（湿热条件下）及单质氟"
+      },
+      "hazardWarning": {
+        "vi": "Có thể giải phóng khí amoniac hoặc phản ứng tỏa nhiệt mạnh.",
+        "en": "May liberate ammonia gas upon heating or react exothermically.",
+        "zh": "受热可能释放氨气或发生剧烈放热反应。"
+      }
+    }
+  ],
+  "safety": {
+    "mandatoryPpe": {
+      "vi": "Kính bảo hộ chống bụi, găng tay bảo hộ, quần áo bảo hộ và khẩu trang lọc bụi mịn (N95/FFP2) khi thao tác với lượng bột lớn.",
+      "en": "Dust-tight safety goggles, protective gloves, workwear, and particulate respirator (N95/FFP2) when handling bulk powder.",
+      "zh": "防尘护目镜、防护手套、工作服；大批量投料产生粉尘时佩戴N95/FFP2防尘口罩。"
+    },
+    "ventilationAndEmergencyEquipment": {
+      "vi": "Hệ thống hút bụi cục bộ tại khu vực đổ bao/trộn bột và trạm rửa mắt sạch gần khu thao tác.",
+      "en": "Local dust collection at bag-dump/mixing stations and nearby emergency eyewash.",
+      "zh": "投料混合工位局部除尘抽风系统及就近洗眼装置。"
+    },
+    "firstAid": {
+      "eye": {
+        "vi": "Không dụi mắt. Rửa nhẹ nhàng bằng dòng nước sạch trong 10–15 phút để trôi hết hạt bụi và khám nếu còn cộm rát.",
+        "en": "Do not rub eyes. Flush gently with clean running water for 10–15 minutes to remove particles; seek medical advice if irritation remains.",
+        "zh": "切勿揉眼。用洁净流动清水轻柔冲洗10–15分钟冲除粉尘颗粒，如仍有不适请就医。"
+      },
+      "skin": {
+        "vi": "Rửa sạch bằng xà phòng và nước (bột mịn có thể làm khô nhẹ da).",
+        "en": "Wash off with soap and water (fine powder may cause mild skin dryness).",
+        "zh": "用肥皂和清水冲洗即可（细粉可能引起皮肤轻微干燥）。"
+      },
+      "inhalation": {
+        "vi": "Di chuyển ra nơi không khí sạch, xì mũi và súc họng bằng nước sạch.",
+        "en": "Move to fresh air, blow nose, and rinse mouth/throat with water.",
+        "zh": "移至空气新鲜处，清理鼻腔并用清水漱口。"
+      },
+      "ingestion": {
+        "vi": "Súc miệng và uống một cốc nước sạch; ít độc cấp tính nhưng cần khám y tế nếu nuốt lượng rất lớn.",
+        "en": "Rinse mouth and drink a glass of water; low acute toxicity, seek medical advice if very large quantities were swallowed.",
+        "zh": "清水漱口并饮用适量清水；急性毒性很低，若误服极大量请就医。"
+      }
+    },
+    "spillResponse": {
+      "vi": "Hút bụi công nghiệp (có lọc bụi mịn) hoặc quét thu gom khô nhẹ nhàng tránh phát tán bụi vào không khí; không xịt nước tràn lan gây trơn trượt và tắc cống.",
+      "en": "Use industrial vacuum with particulate filter or sweep gently to avoid airborne dust; avoid hosing large spills into drains where slurry may clog pipes.",
+      "zh": "使用带高效滤芯的工业吸尘器或轻扫干法收集，避免扬尘，勿用水大量冲入下水道以防淤积堵塞。"
+    },
+    "wasteAndQcvn": {
+      "vi": "Thu gom bột sạch dư để tái sử dụng hoặc thải bỏ chất thải rắn công nghiệp thông thường theo quy định; kiểm soát bụi khí thải và TSS nước thải theo QCVN 40:2021/BTNMT.",
+      "en": "Recover clean powder for reuse or dispose as non-hazardous industrial solid waste; control airborne dust and wastewater TSS per QCVN 40:2021/BTNMT.",
+      "zh": "洁净余料可回收利用或按一般工业固废处置；控制粉尘排放及废水悬浮物（TSS）符合QCVN 40:2021/BTNMT。"
+    },
+    "fireProtection": {
+      "vi": "Không cháy, không nổ (CaCO₃ còn được dùng làm chất dập/độn chống cháy). Dùng phương tiện chữa cháy phù hợp với đám cháy xung quanh.",
+      "en": "Non-flammable and non-combustible. Use extinguishing agents suitable for surrounding materials.",
+      "zh": "不燃不爆。根据周围可燃物选用相应灭火器材。"
+    },
+    "occupationalExposureLimits": {
+      "twa": {
+        "vi": "15 mg/m³ (bụi tổng) / 5 mg/m³ (bụi hô hấp) [OSHA PEL]; 10 mg/m³ / 5 mg/m³ [NIOSH REL] — đối chiếu QCVN 02:2019/BYT",
+        "en": "15 mg/m³ (total dust) / 5 mg/m³ (respirable) [OSHA PEL]; 10 mg/m³ (total) / 5 mg/m³ (respirable) [NIOSH REL]",
+        "zh": "15 mg/m³（总尘）/ 5 mg/m³（呼尘）[OSHA PEL]；10 mg/m³ / 5 mg/m³ [NIOSH REL]，对照QCVN 02:2019/BYT"
+      },
+      "stel": {
+        "vi": "Kiểm tra theo QCVN 02:2019/BYT đối với bụi không chứa silic tự do",
+        "en": "Verify per QCVN 02:2019/BYT for non-silica nuisance particulates",
+        "zh": "请对照QCVN 02:2019/BYT非游离二氧化硅粉尘限值"
+      },
+      "referenceStandard": "OSHA PEL / NIOSH REL / QCVN 02:2019/BYT"
+    }
+  },
+  "vietnamLegal": {
+    "classification": {
+      "vi": "Hóa chất/khoáng chất công nghiệp thông thường (không phân loại nguy hiểm theo GHS trừ kiểm soát bụi nghề nghiệp khi chứa vết tinh thể silic tự nhiên — cần kiểm tra COA/SDS nhà cung cấp).",
+      "en": "General non-hazardous industrial mineral/chemical (control nuisance dust and verify trace crystalline silica content per supplier COA/SDS).",
+      "zh": "一般非危险工业矿物化学品（需控制粉尘暴露并按供应商COA/SDS核查微量游离二氧化硅含量）。"
+    },
+    "legalBasis": [
+      "Luật Hóa chất 69/2025/QH15",
+      "Nghị định 25/2026/NĐ-CP",
+      "Nghị định 26/2026/NĐ-CP",
+      "QCVN 02:2019/BYT"
+    ],
+    "importDeclaration": {
+      "vi": "Thực hiện thủ tục hải quan thông thường; miễn khai báo hóa chất nguy hiểm trừ khi là hỗn hợp chứa phụ gia thuộc danh mục kiểm soát theo Nghị định 26/2026/NĐ-CP.",
+      "en": "Standard customs clearance applies; generally exempt from hazardous chemical declaration unless formulated with regulated additives under Decree 26/2026/ND-CP.",
+      "zh": "按常规货物清关；通常无需危险化学品进口申报，除非复配了26/2026/NĐ-CP清单受控助剂。"
+    },
+    "licensingAndControl": {
+      "vi": "Không phải tiền chất hay hóa chất hạn chế; thực hiện quản lý an toàn bụi nơi làm việc theo QCVN 02:2019/BYT và lưu trữ SDS tại cơ sở theo Luật Hóa chất 69/2025/QH15.",
+      "en": "Not a precursor or restricted chemical; manage workplace dust per QCVN 02:2019/BYT and maintain supplier SDS on site under Law 69/2025/QH15.",
+      "zh": "不属于前体或限制类化学品；须按QCVN 02:2019/BYT管控车间粉尘并备存供应商SDS。"
+    },
+    "mixtureThreshold": {
+      "vi": "Kiểm tra hàm lượng tinh thể SiO₂ tự nhiên (<0,1% hoặc <1%) trong đá vôi tự nhiên theo SDS/COA của nhà cung cấp để áp dụng ngưỡng kiểm soát bụi silic.",
+      "en": "Check trace natural crystalline silica (SiO₂) content in ground limestone grades per supplier SDS/COA.",
+      "zh": "请按供应商SDS/COA核查天然重钙中微量游离二氧化硅（SiO₂）杂质含量。"
+    },
+    "legalVerifiedAt": "2026-12-26"
+  },
+  "updatedAt": "2026-12-26",
+  "nguon": [
+    {
+      "name": "PubChem Compound Summary — Calcium carbonate (CID 10112)",
+      "refId": "CID 10112",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/10112"
+    },
+    {
+      "name": "NIOSH Pocket Guide to Chemical Hazards — Calcium carbonate",
+      "refId": "CAS 471-34-1",
+      "url": "https://www.cdc.gov/niosh/npg/npgd0090.html"
+    },
+    {
+      "name": "PRC National Standard GB/T 19281-2014",
+      "refId": "GB/T 19281-2014"
+    },
+    {
+      "name": "Luật Hóa chất 69/2025/QH15 & QCVN 02:2019/BYT",
+      "refId": "69/2025/QH15"
+    }
+  ]
+}

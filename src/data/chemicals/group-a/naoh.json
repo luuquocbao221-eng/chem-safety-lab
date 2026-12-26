@@ -1,0 +1,677 @@
+{
+  "id": "naoh",
+  "group": "A",
+  "dataCompleteness": "full",
+  "category": "alkali",
+  "aqueousDilutionSupported": true,
+  "aqueousDilutionNote": {
+    "vi": "Hỗ trợ tính toán pha loãng dung dịch xút lỏng thương mại (32% hoặc 50% w/w) bằng nước tinh khiết ở 20°C. Nếu hòa tan xút vảy rắn (98–99%), quá trình tỏa nhiệt rất mạnh — phải rải từ từ xút rắn vào lượng nước đã tính toán trước dưới khuấy đều và làm mát.",
+    "en": "Supports aqueous dilution calculations from commercial liquid caustic soda (32% or 50% w/w) at 20°C. When dissolving solid flakes (98–99%), dissolution is strongly exothermic — add flakes slowly into pre-measured water with continuous stirring and cooling.",
+    "zh": "支持基于20°C下商品液碱（32%或50% w/w）的水溶液稀释计算。若溶解片碱固体（98–99%），溶解过程剧烈放热，必须将固体缓慢加入预先计量的水中并持续搅拌降温。"
+  },
+  "identity": {
+    "name": {
+      "vi": "Natri hiđroxit (Xút ăn da)",
+      "en": "Sodium hydroxide (Caustic soda)",
+      "zh": "氢氧化钠（烧碱）"
+    },
+    "chineseGb": {
+      "hanzi": "氢氧化钠",
+      "pinyin": "qīngyǎnghuànà",
+      "gbStandardRef": "GB 209-2018 / GB 12268-2012"
+    },
+    "iupacName": "Sodium hydroxide",
+    "tradeNames": {
+      "vi": ["Xút ăn da", "Xút vảy", "Xút lỏng", "Kiềm natri"],
+      "en": ["Caustic soda", "Lye", "Soda lye", "Sodium hydrate"],
+      "zh": ["烧碱", "火碱", "苛性钠", "片碱", "液碱"]
+    },
+    "formula": "NaOH",
+    "formulaDisplay": "NaOH",
+    "smiles": "[Na+].[OH-]",
+    "pubchemCid": 14798,
+    "cas": "1310-73-2",
+    "hsCode": "2815.11.00 (solid) / 2815.12.00 (aqueous)",
+    "unNumber": "UN 1823 (solid) / UN 1824 (solution)",
+    "ghs": {
+      "signalWord": "danger",
+      "pictograms": ["GHS05"],
+      "hStatements": [
+        {
+          "code": "H290",
+          "text": {
+            "vi": "Có thể ăn mòn kim loại.",
+            "en": "May be corrosive to metals.",
+            "zh": "可能腐蚀金属。"
+          }
+        },
+        {
+          "code": "H314",
+          "text": {
+            "vi": "Gây bỏng da nghiêm trọng và hỏng mắt.",
+            "en": "Causes severe skin burns and eye damage.",
+            "zh": "造成严重皮肤灼伤和眼损伤。"
+          }
+        }
+      ],
+      "pStatements": [
+        {
+          "code": "P234",
+          "text": {
+            "vi": "Chỉ bảo quản trong bao bì gốc.",
+            "en": "Keep only in original packaging.",
+            "zh": "只能在原容器中存放。"
+          }
+        },
+        {
+          "code": "P260",
+          "text": {
+            "vi": "Không hít bụi, sương mù hoặc hơi dung dịch.",
+            "en": "Do not breathe dust/fume/gas/mist/vapors/spray.",
+            "zh": "不要吸入粉尘/烟/气体/烟雾/蒸气/喷雾。"
+          }
+        },
+        {
+          "code": "P280",
+          "text": {
+            "vi": "Đeo găng tay bảo hộ, quần áo bảo hộ, kính bảo hộ và mặt nạ che mặt.",
+            "en": "Wear protective gloves, protective clothing, eye protection, and face protection.",
+            "zh": "戴防护手套/穿防护服/戴防护眼罩/戴防护面具。"
+          }
+        },
+        {
+          "code": "P301+P330+P331",
+          "text": {
+            "vi": "NẾU NUỐT PHẢI: Súc miệng. KHÔNG gây nôn.",
+            "en": "IF SWALLOWED: Rinse mouth. Do NOT induce vomiting.",
+            "zh": "如误吞咽：漱口。不要诱导呕吐。"
+          }
+        },
+        {
+          "code": "P303+P361+P353",
+          "text": {
+            "vi": "NẾU DÍNH VÀO DA (hoặc tóc): Cởi bỏ ngay lập tức quần áo bị nhiễm bẩn. Rửa sạch da bằng nước.",
+            "en": "IF ON SKIN (or hair): Take off immediately all contaminated clothing. Rinse skin with water.",
+            "zh": "如皮肤（或头发）沾染：立即脱掉所有沾染的衣服。用水清洗皮肤。"
+          }
+        },
+        {
+          "code": "P305+P351+P338",
+          "text": {
+            "vi": "NẾU VÀO MẮT: Rửa cẩn thận bằng nước trong vài phút. Tháo kính áp tròng nếu có và dễ tháo. Tiếp tục rửa.",
+            "en": "IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses, if present and easy to do. Continue rinsing.",
+            "zh": "如进入眼睛：用水小心冲洗几分钟。如戴隐形眼镜并可方便地取出，取出隐形眼镜。继续冲洗。"
+          }
+        },
+        {
+          "code": "P310",
+          "text": {
+            "vi": "Gọi ngay cho TRUNG TÂM CHỐNG ĐỘC hoặc bác sĩ.",
+            "en": "Immediately call a POISON CENTER or doctor.",
+            "zh": "立即呼叫解毒中心或医生。"
+          }
+        }
+      ]
+    }
+  },
+  "structure": {
+    "svg2dPath": "structures/2d/naoh.svg",
+    "sdf3dPath": "structures/3d/naoh.sdf",
+    "bondType": {
+      "vi": "Liên kết ion giữa cation Na⁺ và anion OH⁻ (trong nhóm OH⁻ là liên kết cộng hóa trị phân cực O–H).",
+      "en": "Ionic bond between Na⁺ cation and OH⁻ anion (polar covalent O–H bond within the hydroxide ion).",
+      "zh": "Na⁺阳离子与OH⁻阴离子之间为离子键（氢氧根内部O–H为极性共价键）。"
+    },
+    "molecularGeometry": {
+      "vi": "Tinh thể trực thoi (dạng khan); cặp ion Na⁺ và nhóm OH⁻ thẳng hàng trong pha khí.",
+      "en": "Orthorhombic crystal lattice (anhydrous solid); linear arrangement of Na⁺ and OH⁻ ion pair.",
+      "zh": "正交晶系晶体结构（无水固体）；气相中为线性离子对结构。"
+    },
+    "polarity": {
+      "vi": "Hợp chất ion phân cực mạnh, điện ly hoàn toàn trong nước tạo môi trường kiềm mạnh.",
+      "en": "Strongly polar ionic compound; completely dissociates in water to yield a strong alkaline solution.",
+      "zh": "强极性离子化合物，在水中完全电离形成强碱性溶液。"
+    }
+  },
+  "properties": {
+    "molarMass": 39.997,
+    "appearance": {
+      "vi": "Chất rắn dạng vảy/hạt màu trắng đục, hút ẩm mạnh; hoặc dung dịch trong suốt không màu, trơn nhớt.",
+      "en": "White opaque deliquescent flakes/pellets; or clear, colorless, soapy/viscous aqueous solution.",
+      "zh": "白色不透明易潮解片状或粒状固体；或无色透明、具滑腻感的水溶液。"
+    },
+    "density": {
+      "vi": "2,13 g/cm³ (rắn khan ở 20°C); 1,349 g/mL (dung dịch 32%); 1,525 g/mL (dung dịch 50% ở 20°C).",
+      "en": "2.13 g/cm³ (anhydrous solid at 20°C); 1.349 g/mL (32% aq); 1.525 g/mL (50% aq at 20°C).",
+      "zh": "2.13 g/cm³（20°C无水固体）；1.349 g/mL（32%液碱）；1.525 g/mL（20°C下50%液碱）。"
+    },
+    "meltingPoint": {
+      "vi": "323 °C (dạng khan); dung dịch 50% kết tinh ở khoảng 12–15 °C (cần giữ ấm đường ống mùa lạnh).",
+      "en": "323 °C (anhydrous); 50% w/w solution freezes/crystallizes around 12–15 °C.",
+      "zh": "323 °C（无水物）；50%液碱约在12–15 °C结晶析出。"
+    },
+    "boilingPoint": {
+      "vi": "1388 °C (dạng khan); ~143 °C (dung dịch 50% w/w).",
+      "en": "1388 °C (anhydrous); ~143 °C (50% w/w aqueous solution).",
+      "zh": "1388 °C（无水物）；约143 °C（50% w/w水溶液）。"
+    },
+    "solubilityInWater": {
+      "vi": "109 g/100 mL nước ở 20 °C (hòa tan rất tốt và tỏa nhiệt mạnh).",
+      "en": "109 g/100 mL water at 20 °C (highly soluble with strong exothermic heat release).",
+      "zh": "20 °C时为109 g/100 mL水（极易溶解并剧烈放热）。"
+    },
+    "ph": {
+      "vi": "~14,0 (dung dịch 1 M); ~13,0 (dung dịch 0,1 M); bazơ mạnh hoàn toàn.",
+      "en": "~14.0 (1 M solution); ~13.0 (0.1 M solution); strong base.",
+      "zh": "约14.0（1 M溶液）；约13.0（0.1 M溶液）；强碱。"
+    },
+    "vaporPressure": {
+      "vi": "Không đáng kể ở 20 °C đối với chất rắn; dung dịch 50% có áp suất hơi nước ~0,2 kPa ở 20 °C.",
+      "en": "Negligible at 20 °C for solid; ~0.2 kPa water vapor pressure for 50% solution at 20 °C.",
+      "zh": "固体在20 °C下几乎无蒸气压；20 °C下50%溶液水蒸气压约为0.2 kPa。"
+    },
+    "flashPoint": {
+      "vi": "Không cháy (điểm chớp cháy: không áp dụng).",
+      "en": "Non-flammable (flash point: not applicable).",
+      "zh": "不燃（闪点：不适用）。"
+    },
+    "explosiveLimits": {
+      "vi": "Bản thân không nổ, nhưng phản ứng với kim loại lưỡng tính (Al, Zn, Sn) sinh khí H₂ dễ cháy nổ.",
+      "en": "Non-explosive itself, but contact with amphoteric metals (Al, Zn, Sn) evolves flammable H₂ gas.",
+      "zh": "自身不燃爆，但与两性金属（Al、Zn、Sn）接触会释放易燃易爆的H₂气体。"
+    }
+  },
+  "commercialGrades": {
+    "commonConcentrations": [
+      {
+        "label": {
+          "vi": "Xút lỏng 32% (công nghiệp)",
+          "en": "32% Caustic Soda Liquid (Industrial)",
+          "zh": "32% 工业液碱"
+        },
+        "massPercent": 32,
+        "molarityApprox": 10.79,
+        "densityAt20C": 1.349
+      },
+      {
+        "label": {
+          "vi": "Xút lỏng 50% (công nghiệp đậm đặc)",
+          "en": "50% Caustic Soda Liquid (Concentrated)",
+          "zh": "50% 浓缩液碱"
+        },
+        "massPercent": 50,
+        "molarityApprox": 19.07,
+        "densityAt20C": 1.5253
+      },
+      {
+        "label": {
+          "vi": "Xút vảy rắn 98–99%",
+          "en": "98–99% Caustic Soda Flakes (Solid)",
+          "zh": "98–99% 固体片碱"
+        },
+        "massPercent": 99,
+        "densityAt20C": 2.13
+      }
+    ],
+    "purityGrades": [
+      {
+        "grade": "Industrial / Technical (IL-I / IS-I)",
+        "description": {
+          "vi": "Dùng cho xử lý nước thải, dệt nhuộm, giấy, xà phòng; hàm lượng NaOH ≥ 32%/50% (lỏng) hoặc ≥ 98–99% (vảy); cần kiểm tra giới hạn NaCl và Fe theo SDS của nhà cung cấp.",
+          "en": "For wastewater treatment, textiles, pulp & paper, detergents; NaOH ≥ 32%/50% (liquid) or ≥ 98–99% (flakes); verify NaCl and Fe limits per supplier SDS.",
+          "zh": "用于废水处理、印染、造纸及洗涤剂；NaOH ≥ 32%/50%（液碱）或 ≥ 98–99%（片碱）；NaCl及铁含量请以供应商SDS为准。"
+        }
+      },
+      {
+        "grade": "AR / ACS Reagent Grade",
+        "description": {
+          "vi": "Dùng cho chuẩn độ phân tích phòng thí nghiệm, hàm lượng tạp chất Na₂CO₃ và kim loại nặng rất thấp; cần kiểm tra COA/SDS của nhà cung cấp.",
+          "en": "Analytical reagent grade for laboratory titration with ultra-low carbonate and heavy metals; verify per supplier COA/SDS.",
+          "zh": "分析纯试剂级，用于实验室滴定，碳酸钠与重金属杂质极低；请以供应商COA/SDS为准。"
+        }
+      }
+    ],
+    "standards": [
+      "QCVN 03:2020/BCT (Natri hydroxit công nghiệp)",
+      "GB 209-2018 (Industrial Sodium Hydroxide)",
+      "GB 12268-2012",
+      "ASTM E291"
+    ],
+    "conversionTable": [
+      {
+        "massPercent": 5,
+        "densityGPerMl": 1.0538,
+        "gPerL": 52.69,
+        "molPerL": 1.32
+      },
+      {
+        "massPercent": 10,
+        "densityGPerMl": 1.1089,
+        "gPerL": 110.89,
+        "molPerL": 2.77
+      },
+      {
+        "massPercent": 20,
+        "densityGPerMl": 1.2191,
+        "gPerL": 243.82,
+        "molPerL": 6.1
+      },
+      {
+        "massPercent": 32,
+        "densityGPerMl": 1.349,
+        "gPerL": 431.68,
+        "molPerL": 10.79
+      },
+      {
+        "massPercent": 50,
+        "densityGPerMl": 1.5253,
+        "gPerL": 762.65,
+        "molPerL": 19.07
+      }
+    ]
+  },
+  "dilutionParams": {
+    "maxCommercialMassPercent": 50,
+    "maxCommercialMolarity": 19.07,
+    "molarHeatOfDilutionKjPerMol": 44.5,
+    "additionOrder": "alkali_to_water",
+    "additionOrderRule": {
+      "vi": "Luôn cho từ từ dung dịch kiềm đậm đặc (hoặc xút rắn) vào nước lạnh đang khuấy đều; TUYỆT ĐỐI KHÔNG đổ nước vào kiềm đậm đặc hoặc lên đống xút vảy vì nhiệt hòa tan cục bộ gây sôi bùng và bắn kiềm ăn mòn.",
+      "en": "Always add concentrated alkali (or solid flakes) slowly into cold water with stirring; NEVER pour water onto concentrated alkali or dry flakes, as localized heat causes violent boiling and caustic splashing.",
+      "zh": "务必将浓碱液（或片碱）缓慢加入不断搅拌的冷水中；严禁将水倒入浓碱液或干片碱堆中，以免局部剧烈放热导致沸腾喷溅。"
+    },
+    "recommendedContainers": {
+      "vi": "Bồn nhựa HDPE, PP, thép cacbon lót cao su/FRP (ở nhiệt độ thường) hoặc thép không gỉ 316L (lưu ý giới hạn nhiệt độ theo SDS/tài liệu vật liệu).",
+      "en": "HDPE, polypropylene (PP), rubber/FRP-lined carbon steel, or 316L stainless steel (within temperature limits per material guide).",
+      "zh": "高密度聚乙烯（HDPE）、聚丙烯（PP）、衬胶/玻璃钢碳钢罐或316L不锈钢（注意耐温范围）。"
+    },
+    "incompatibleContainers": {
+      "vi": "Nhôm, kẽm, thiếc, đồng thau, thép mạ kẽm (bị ăn mòn sinh khí H₂ dễ nổ) và nút thủy tinh nhám (bị ăn mòn silicat gây kẹt cứng).",
+      "en": "Aluminum, zinc, tin, brass, galvanized steel (corroded with flammable H₂ gas evolution), and ground-glass stoppers (silicate etching causes seizing).",
+      "zh": "铝、锌、锡、黄铜及镀锌钢容器（发生腐蚀并产生易爆H₂气体），以及磨口玻璃塞（硅酸盐腐蚀导致粘连卡死）。"
+    },
+    "requiresFumeHood": false,
+    "requiresIceBathThresholdDeltaT": 20,
+    "requiredPpeIds": [
+      "goggles",
+      "faceshield",
+      "gloves_neoprene",
+      "labcoat",
+      "apron"
+    ]
+  },
+  "industrialProduction": {
+    "processName": {
+      "vi": "Công nghệ điện phân màng trao đổi ion (Chlor-Alkali Membrane Cell Process)",
+      "en": "Ion-Exchange Membrane Chlor-Alkali Electrolysis Process",
+      "zh": "离子交换膜法氯碱电解工艺"
+    },
+    "feedstocks": {
+      "vi": "Muối ăn công nghiệp tinh chế (NaCl) và nước tinh khiết (tạo dung dịch nước muối bão hòa).",
+      "en": "Refined industrial sodium chloride (NaCl) and purified water (saturated brine).",
+      "zh": "精制工业氯化钠（NaCl）与纯水（饱和精制盐水）。"
+    },
+    "overallEquation": "2 NaCl (aq) + 2 H₂O (l) → 2 NaOH (aq) + Cl₂ (g) + H₂ (g)",
+    "blockDiagramSteps": [
+      {
+        "stepTitle": {
+          "vi": "1. Hòa tan và tinh chế nước muối",
+          "en": "1. Brine Dissolution & Purification",
+          "zh": "1. 盐水配制与精制"
+        },
+        "description": {
+          "vi": "Hòa tan NaCl và loại bỏ tạp chất ion canxi, magie, sunfat nhằm bảo vệ màng trao đổi ion trong thiết bị điện phân.",
+          "en": "Dissolve NaCl and remove calcium, magnesium, and sulfate impurities to protect the ion-exchange membrane.",
+          "zh": "溶解氯化钠并去除钙、镁及硫酸根杂质，以保护电解槽中的离子交换膜。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "2. Điện phân buồng màng trao đổi cation",
+          "en": "2. Membrane Cell Electrolysis",
+          "zh": "2. 离子膜电解槽电解"
+        },
+        "description": {
+          "vi": "Dòng điện một chiều tách nước muối thành khí clo tại cực dương, khí hiđro và dung dịch NaOH tại cực âm, ngăn cách bằng màng bán thấm chọn lọc ion Na⁺.",
+          "en": "Direct current splits brine into chlorine gas at the anode and hydrogen gas plus aqueous NaOH at the cathode, separated by a cation-selective membrane.",
+          "zh": "直流电驱动盐水在阳极产生氯气、在阴极产生氢气与氢氧化钠溶液，中间由选择性钠离子交换膜隔开。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "3. Cô đặc chân không và tạo sản phẩm thương mại",
+          "en": "3. Evaporation & Commercial Product Finishing",
+          "zh": "3. 多效蒸发浓缩与成品成型"
+        },
+        "description": {
+          "vi": "Dung dịch xút ra khỏi buồng cực âm được cô đặc thành xút lỏng thương mại 50% hoặc kết tinh, tạo vảy rắn 98–99%.",
+          "en": "Catholyte caustic solution is concentrated to 50% commercial liquid or further dehydrated into 98–99% solid flakes.",
+          "zh": "阴极液碱经浓缩制成50%商品液碱，或进一步脱水制片形成98–99%固体片碱。"
+        }
+      },
+      {
+        "stepTitle": {
+          "vi": "4. Thu hồi và xử lý đồng sản phẩm",
+          "en": "4. Co-product Handling (Cl₂ & H₂)",
+          "zh": "4. 联产氯气与氢气处理"
+        },
+        "description": {
+          "vi": "Khí Cl₂ và H₂ được tách riêng biệt để cung cấp cho sản xuất PVC, HCl tổng hợp hoặc chất tẩy Javen (NaOCl).",
+          "en": "Co-produced Cl₂ and H₂ streams are safely separated for downstream PVC, synthetic HCl, or sodium hypochlorite production.",
+          "zh": "副产氯气与氢气经安全分离后，用于下游PVC、合成盐酸或次氯酸钠生产。"
+        }
+      }
+    ],
+    "economicSignificance": {
+      "vi": "Là hóa chất cơ bản đầu chuỗi của ngành công nghiệp hóa chất (cùng với axit sunfuric và clo), phục vụ xử lý nước, giấy, dệt nhuộm, nhôm và luyện kim.",
+      "en": "Foundational commodity alkali alongside sulfuric acid and chlorine, underpinning water treatment, pulp & paper, textiles, alumina refining, and chemical manufacturing.",
+      "zh": "与硫酸和氯气并列为基础化工支柱原料，广泛支撑水处理、造纸、印染、氧化铝及化工制造产业。"
+    }
+  },
+  "applications": {
+    "byIndustry": [
+      {
+        "industry": {
+          "vi": "Xử lý nước thải & nâng pH công nghiệp",
+          "en": "Industrial Wastewater Treatment & pH Neutralization",
+          "zh": "工业废水处理与pH中和"
+        },
+        "role": {
+          "vi": "Trung hòa nước thải axit, kết tủa kim loại nặng dưới dạng hiđroxit không tan trước khi xả thải đạt QCVN.",
+          "en": "Neutralizes acidic effluent and precipitates heavy metals as insoluble hydroxides prior to regulatory discharge.",
+          "zh": "中和酸性废水并将重金属沉淀为不溶性氢氧化物，使其达到排放标准。"
+        }
+      },
+      {
+        "industry": {
+          "vi": "Dệt nhuộm & nấu tẩy vải",
+          "en": "Textile Scouring, Bleaching & Mercerization",
+          "zh": "纺织印染煮练与丝光处理"
+        },
+        "role": {
+          "vi": "Làm bóng (mercerizing) sợi bông để tăng độ bền và khả năng bắt màu thuốc nhuộm.",
+          "en": "Mercerizes cotton fibers to improve luster, tensile strength, and dye uptake.",
+          "zh": "对棉纤维进行丝光处理，提高纤维光泽、强度与染料上染率。"
+        }
+      },
+      {
+        "industry": {
+          "vi": "Sản xuất bột giấy & giấy bao bì",
+          "en": "Pulp & Kraft Paper Manufacturing",
+          "zh": "制浆与包装造纸工业"
+        },
+        "role": {
+          "vi": "Tách lignin khỏi xơ sợi xenlulozo trong công đoạn nấu bột và tẩy trắng giấy tái chế.",
+          "en": "Delignifies wood/recycled fiber during pulping and de-inking stages.",
+          "zh": "在制浆蒸煮与废纸脱墨阶段分解木质素。"
+        }
+      },
+      {
+        "industry": {
+          "vi": "Thực phẩm, xà phòng & chất tẩy rửa",
+          "en": "Soaps, Detergents & CIP Cleaning",
+          "zh": "肥皂洗涤剂与工业CIP清洗"
+        },
+        "role": {
+          "vi": "Xà phòng hóa dầu mỡ và tẩy rửa dầu mỡ bám trong đường ống thiết bị công nghiệp (CIP).",
+          "en": "Saponifies fats/oils and removes organic fouling in industrial Clean-in-Place (CIP) loops.",
+          "zh": "用于油脂皂化反应及工业管道设备的原位清洗（CIP）。"
+        }
+      }
+    ],
+    "vietnamAndDongNaiContext": {
+      "vi": "Tại Đồng Nai (KCN Biên Hòa 1–2, Amata, Nhơn Trạch, Long Thành), NaOH 32% và 50% là hóa chất thiết yếu trong các nhà máy dệt nhuộm, sản xuất giấy bao bì, xi mạ – tẩy dầu kim loại và trạm xử lý nước thải tập trung; nguồn cung nội địa chủ yếu từ Nhà máy Hóa chất Biên Hòa (VICACO) và Vedan Việt Nam (Phước Thái, Long Thành).",
+      "en": "In Dong Nai Province (Bien Hoa 1–2, Amata, Nhon Trach, and Long Thanh industrial zones), 32% and 50% NaOH are core reagents for textile dyeing, packaging paper mills, metal degreasing, and centralized wastewater treatment plants, with major domestic chlor-alkali supply centered right in Bien Hoa and Long Thanh (VICACO, Vedan Vietnam).",
+      "zh": "在越南同奈省（边和工业区、Amata、仁泽及隆成工业区），32%和50%液碱广泛用于印染、包装造纸、金属脱脂以及集中式污水处理站；当地边和化工厂及味丹越南（隆成）是重要的氯碱生产基地。"
+    }
+  },
+  "degradationAndStorage": {
+    "mechanism": {
+      "vi": "Hút ẩm (chảy rữa) và hấp thụ khí CO₂ từ không khí tạo lớp vỏ muối natri cacbonat: 2 NaOH + CO₂ → Na₂CO₃ + H₂O, làm giảm hàm lượng kiềm hoạt tính và gây đóng vón/tắc van.",
+      "en": "Strongly deliquescent and absorbs atmospheric CO₂ to form sodium carbonate crust (2 NaOH + CO₂ → Na₂CO₃ + H₂O), lowering active alkalinity and causing caking or valve clogging.",
+      "zh": "极易潮解并吸收空气中的二氧化碳生成碳酸钠白壳（2 NaOH + CO₂ → Na₂CO₃ + H₂O），导致有效碱度下降并引起结块或阀门堵塞。"
+    },
+    "visualSigns": {
+      "vi": "Xút vảy bị ẩm vón cục cứng hoặc chảy nước; miệng phuy, van bơm và nắp chai xuất hiện lớp cặn trắng đục dạng bột/vảy cứng (Na₂CO₃); dung dịch 50% bị đông đặc trắng khi nhiệt độ kho xuống dưới 12–15 °C.",
+      "en": "Flakes cake into hard lumps or liquefy; white crusty carbonate deposits (Na₂CO₃) form around drum bungs, valves, and caps; 50% solution solidifies/crystallizes below 12–15 °C.",
+      "zh": "片碱吸潮结成硬块或液化；桶口、阀门和瓶盖周围出现白色碳酸钠硬壳；50%液碱在低于12–15 °C时结晶凝固。"
+    },
+    "acceleratingFactors": {
+      "vi": "Nắp bao bì hở, độ ẩm không khí cao, nhiệt độ thấp (gây kết tinh dung dịch 50%) hoặc tiếp xúc với axit/kim loại nhẹ.",
+      "en": "Unsealed containers, high ambient humidity, low ambient temperature (crystallization of 50% liquid), or exposure to acids/reactive metals.",
+      "zh": "容器未密封、环境湿度高、低温环境（导致50%液碱结晶）或接触酸性物质及活泼金属。"
+    },
+    "storageInstructions": {
+      "vi": "Đậy kín nắp ngay sau khi lấy mẫu/chiết rót; bảo quản nơi khô ráo, thoáng mát, có khay chống tràn (bund) và tách riêng khỏi axit, chất oxy hóa, muối amoni, kim loại nhôm/kẽm.",
+      "en": "Re-seal tightly immediately after dispensing; store in a dry, cool, ventilated area with secondary containment, strictly segregated from acids, oxidizers, ammonium salts, and aluminum/zinc.",
+      "zh": "取用后立即密封；储存于干燥、阴凉、通风并设有防泄漏围堰的库房内，与酸类、氧化剂、铵盐及铝/锌严格分库或隔离存放。"
+    },
+    "shelfLife": {
+      "vi": "Thường 12–24 tháng trong bao bì nguyên niêm phong; cần kiểm tra hạn sử dụng và điều kiện bảo quản cụ thể theo SDS/COA của nhà cung cấp.",
+      "en": "Typically 12–24 months in sealed original packaging; verify per supplier SDS/COA.",
+      "zh": "原装密封条件下通常为12–24个月；具体请以供应商SDS/COA为准。"
+    }
+  },
+  "operationalRisks": [
+    {
+      "mistake": {
+        "vi": "Đổ trực tiếp nước vào xút vảy hoặc vào dung dịch NaOH 50%",
+        "en": "Pouring water directly onto solid NaOH flakes or into 50% caustic soda",
+        "zh": "直接将水倒入固体片碱或50%浓液碱中"
+      },
+      "consequence": {
+        "vi": "Nhiệt hòa tan/pha loãng tập trung làm nước sôi tức thời tại bề mặt, bắn tung dung dịch kiềm nóng gây bỏng sâu da và mù lòa mắt.",
+        "en": "Localized exothermic heat causes instantaneous surface boiling and violent caustic splash, resulting in severe chemical burns and blindness.",
+        "zh": "局部集中放热使表层水瞬间沸腾，引发高温强碱喷溅，造成严重化学灼伤或失明。"
+      },
+      "correctWay": {
+        "vi": "Tính đủ lượng nước trước, cho nước lạnh vào bồn chứa, sau đó rải/rót từ từ NaOH vào nước kèm khuấy đều và làm mát nếu ΔT cao.",
+        "en": "Pre-measure cold water into the mixing vessel, then slowly add NaOH into water with continuous stirring and cooling.",
+        "zh": "先向容器加入足量冷水，再在持续搅拌与必要冷却下将NaOH缓慢加入水中。"
+      }
+    },
+    {
+      "mistake": {
+        "vi": "Dùng xô nhôm, ca mạ kẽm hoặc chai thủy tinh nút nhám để chứa/đong xút",
+        "en": "Using aluminum buckets, galvanized vessels, or ground-glass stoppered bottles for NaOH",
+        "zh": "使用铝桶、镀锌容器或磨口玻璃塞瓶盛装氢氧化钠"
+      },
+      "consequence": {
+        "vi": "Nhôm/kẽm bị ăn mòn nhanh và giải phóng khí hiđro (H₂) gây nguy cơ cháy nổ trong không gian kín; nút thủy tinh nhám bị ăn mòn dính chặt không mở được.",
+        "en": "Aluminum and zinc corrode rapidly while liberating flammable H₂ gas (explosion risk in closed vessels); ground-glass stoppers fuse shut permanently.",
+        "zh": "铝/锌容器迅速腐蚀并释放易燃易爆H₂气体；磨口玻璃塞被腐蚀粘死导致无法开启甚至破碎。"
+      },
+      "correctWay": {
+        "vi": "Sử dụng dụng cụ đong bằng nhựa HDPE/PP, thép không gỉ 316L và dùng nút nhựa PE/PP cho chai phòng thí nghiệm.",
+        "en": "Use HDPE, PP, or 316L stainless steel vessels, and fit lab reagent bottles with plastic (PE/PP) stoppers.",
+        "zh": "使用HDPE、PP或316L不锈钢容器，实验室试剂瓶应配聚乙烯或聚丙烯塑料塞。"
+      }
+    },
+    {
+      "mistake": {
+        "vi": "Để hở miệng bao xút vảy hoặc nắp phuy sau khi sử dụng",
+        "en": "Leaving caustic flake bags or liquid drums open after use",
+        "zh": "取用后未封紧片碱袋口或液碱桶盖"
+      },
+      "consequence": {
+        "vi": "Xút hút ẩm vón thành khối cứng như đá, hấp thụ CO₂ tạo cặn Na₂CO₃ làm sai lệch nồng độ pha chế và gây tắc nghẽn bơm định lượng.",
+        "en": "Moisture uptake cakes flakes into solid blocks and CO₂ absorption forms Na₂CO₃ scale, skewing batch concentrations and clogging dosing pumps.",
+        "zh": "吸潮结成硬块并吸收CO₂形成碳酸钠沉淀，导致配制浓度失真并堵塞计量泵。"
+      },
+      "correctWay": {
+        "vi": "Buộc/hàn kín lớp lót PE bên trong bao xút, đậy chặt nắp phuy và kiểm tra định kỳ nồng độ trước khi pha mẻ lớn.",
+        "en": "Seal inner PE liners and drum bungs immediately after each use, and verify stock concentration before large-scale dosing.",
+        "zh": "每次取用后立即扎紧内衬塑料袋并旋紧桶盖，大批量投加前核对母液浓度。"
+      }
+    }
+  ],
+  "incompatibilitySummary": [
+    {
+      "targetGroup": {
+        "vi": "Kim loại lưỡng tính & hợp kim nhẹ (Al, Zn, Sn, Pb, đồng thau, tôn mạ kẽm)",
+        "en": "Amphoteric & light metals (Al, Zn, Sn, Pb, brass, galvanized steel)",
+        "zh": "两性及轻金属（铝、锌、锡、铅、黄铜、镀锌钢）"
+      },
+      "hazardWarning": {
+        "vi": "Ăn mòn mạnh và sinh khí hiđro (H₂) dễ cháy nổ, đặc biệt nguy hiểm khi chứa trong bồn kín gần nguồn tia lửa.",
+        "en": "Violent corrosion generating flammable/explosive hydrogen (H₂) gas, posing an explosion hazard in enclosed containers.",
+        "zh": "发生剧烈腐蚀并释放易燃易爆氢气（H₂），在密闭容器或有火源时极易引发爆炸。"
+      }
+    },
+    {
+      "targetGroup": {
+        "vi": "Axit vô cơ và axit hữu cơ mạnh (H₂SO₄, HCl, HNO₃, CH₃COOH)",
+        "en": "Strong inorganic and organic acids (H₂SO₄, HCl, HNO₃, acetic acid)",
+        "zh": "强无机酸与强有机酸（硫酸、盐酸、硝酸、乙酸）"
+      },
+      "hazardWarning": {
+        "vi": "Phản ứng trung hòa tỏa nhiệt dữ dội, gây sôi bắn hỗn hợp ăn mòn và có thể tạo hơi axit/kiềm độc hại.",
+        "en": "Violent exothermic neutralization reaction causing boiling, spattering of corrosive liquid, and hazardous mist/vapor release.",
+        "zh": "发生剧烈中和放热反应，导致沸腾喷溅强腐蚀性液体并释放有害酸碱雾气。"
+      }
+    },
+    {
+      "targetGroup": {
+        "vi": "Muối amoni (NH₄Cl, (NH₄)₂SO₄, NH₄NO₃)",
+        "en": "Ammonium salts (NH₄Cl, (NH₄)₂SO₄, NH₄NO₃)",
+        "zh": "铵盐（氯化铵、硫酸铵、硝酸铵等）"
+      },
+      "hazardWarning": {
+        "vi": "Giải phóng khí amoniac (NH₃) độc và kích ứng đường hô hấp mạnh, có thể gây tăng áp trong thiết bị kín.",
+        "en": "Liberates toxic, strongly irritating ammonia (NH₃) gas and may cause dangerous pressure buildup in closed systems.",
+        "zh": "反应释放有毒且具强刺激性的氨气（NH₃），在密闭系统中可能导致超压风险。"
+      }
+    },
+    {
+      "targetGroup": {
+        "vi": "Dung môi clo hóa & hợp chất hữu cơ dễ thủy phân (chloroform, trichloroethylene, este)",
+        "en": "Chlorinated solvents & reactive organics (chloroform, trichloroethylene, esters)",
+        "zh": "氯代溶剂及易水解有机物（氯仿、三氯乙烯、酯类）"
+      },
+      "hazardWarning": {
+        "vi": "Có thể xảy ra phản ứng tỏa nhiệt mạnh hoặc phân hủy sinh khí độc/dễ cháy nguy hiểm.",
+        "en": "Can undergo vigorous exothermic reactions or decomposition forming toxic or flammable gases.",
+        "zh": "可能引发剧烈放热反应或分解产生有毒、易燃危险气体。"
+      }
+    }
+  ],
+  "safety": {
+    "mandatoryPpe": {
+      "vi": "Kính chống hóa chất kín (goggles) kèm tấm che mặt (face shield), găng tay cao su neoprene hoặc butyl/nitrile dày chịu kiềm, áo choàng/tạp dề chống hóa chất và ủng bảo hộ khi thao tác lượng lớn.",
+      "en": "Chemical splash goggles plus full face shield, alkali-resistant neoprene/butyl/heavy nitrile gloves, chemical-resistant apron/lab coat, and safety boots for bulk handling.",
+      "zh": "防化学飞溅护目镜加全脸面屏、耐碱氯丁/丁基/厚丁腈手套、防化围裙或实验服，大宗作业穿防化靴。"
+    },
+    "ventilationAndEmergencyEquipment": {
+      "vi": "Thông gió tốt; có hút cục bộ khi hòa tan xút rắn; vòi rửa mắt khẩn cấp (eyewash) và tắm khẩn cấp (safety shower) đạt chuẩn ANSI Z358.1 trong vòng 10 giây tiếp cận.",
+      "en": "Adequate general ventilation with local exhaust when dissolving solid flakes; ANSI Z358.1 compliant emergency eyewash and safety shower within 10 seconds reach.",
+      "zh": "保持良好通风，溶解片碱时开启局部排风；作业点10秒可达范围内须配备符合标准的洗眼器与紧急冲淋装置。"
+    },
+    "firstAid": {
+      "eye": {
+        "vi": "Rửa ngay lập tức dưới dòng nước sạch chảy liên tục ít nhất 15–30 phút, giữ mở mí mắt; tháo kính áp tròng nếu dễ lấy; chuyển đi cấp cứu chuyên khoa mắt ngay (kiềm thấm sâu vào giác mạc rất nhanh).",
+        "en": "Immediately flush eyes with copious clean running water for at least 15–30 minutes while holding eyelids open; remove contact lenses if easily done; seek urgent ophthalmological care (alkalis penetrate ocular tissue rapidly).",
+        "zh": "立即撑开眼睑用大量流动清水持续冲洗至少15–30分钟；若方便取下隐形眼镜则取下；立即就医（碱液对角膜渗透破坏极快）。"
+      },
+      "skin": {
+        "vi": "Cởi bỏ ngay quần áo, giày dép bị dính kiềm dưới vòi tắm khẩn cấp; rửa sạch da bằng nước chảy liên tục ít nhất 15–30 phút cho đến khi hết cảm giác trơn nhớt; không tự bôi axit để trung hòa.",
+        "en": "Remove contaminated clothing/shoes under an emergency shower; flush skin thoroughly with running water for at least 15–30 minutes until soapy feeling disappears; do NOT apply acids to neutralize on skin.",
+        "zh": "立即在冲淋下脱去污染衣物鞋袜；用流动清水持续冲洗至少15–30分钟直至皮肤滑腻感消失；严禁涂抹酸液中和。"
+      },
+      "inhalation": {
+        "vi": "Di chuyển nạn nhân ra nơi thoáng khí; nếu khó thở cần cho thở oxy và gọi cấp cứu y tế ngay.",
+        "en": "Move exposed person to fresh air; administer oxygen if breathing is difficult and seek immediate medical attention.",
+        "zh": "迅速将人员转移至空气新鲜处；若呼吸困难给予吸氧并立即就医。"
+      },
+      "ingestion": {
+        "vi": "Súc miệng bằng nước sạch; cho uống từng ngụm nhỏ nước (nếu nạn nhân tỉnh táo); TUYỆT ĐỐI KHÔNG gây nôn; gọi cấp cứu ngay.",
+        "en": "Rinse mouth with water and give small sips of water if fully conscious; do NOT induce vomiting; call emergency medical services immediately.",
+        "zh": "用水漱口，意识清醒者可少量饮水；严禁催吐；立即呼叫急救。"
+      }
+    },
+    "spillResponse": {
+      "vi": "Cách ly khu vực, mang đầy đủ PPE. Với xút rắn: quét thu hồi khô vào thùng nhựa HDPE có nắp đậy, tránh làm bay bụi. Với dung dịch: đắp đê bằng cát/chất thấm trơ, hút thu hồi hoặc trung hòa có kiểm soát bằng axit yếu loãng trước khi xử lý; tránh xả trực tiếp vào cống thoát nước.",
+      "en": "Isolate spill area and wear full PPE. Dry flakes: sweep up carefully without raising dust into labeled HDPE drums. Liquid spills: dike with inert absorbent, recover or cautiously neutralize with dilute weak acid; prevent entry into storm drains.",
+      "zh": "隔离泄漏区并穿戴全套PPE。固体泄漏：无扬尘清扫收集至贴签HDPE桶。液体泄漏：用惰性吸附材料筑堤围堵并回收，或用稀弱酸谨慎中和处理；严禁排入雨水或下水道。"
+    },
+    "wasteAndQcvn": {
+      "vi": "Nước thải sau trung hòa phải đạt giới hạn pH 6–9 theo QCVN 40:2021/BTNMT trước khi xả thải; cặn bùn kiềm và vật liệu thấm dính hóa chất thu gom xử lý như chất thải nguy hại theo quy định môi trường.",
+      "en": "Neutralized effluent must meet pH 6–9 under QCVN 40:2021/BTNMT before discharge; spent alkali sludge and contaminated absorbents must be managed as hazardous waste.",
+      "zh": "中和后废水须符合越南国家标准 QCVN 40:2021/BTNMT（pH 6–9）方可排放；废碱泥及吸附物须按危险废物规范处置。"
+    },
+    "fireProtection": {
+      "vi": "NaOH không cháy. Khi có cháy xung quanh, dùng bình chữa cháy phù hợp với vật liệu cháy (CO₂, bột khô, sương nước); tránh phun nước trực tiếp vào lượng lớn xút rắn vì gây tỏa nhiệt bắn kiềm và tạo nước chảy kiềm ăn mòn.",
+      "en": "Non-combustible. Use extinguishing media suitable for surrounding fire (dry chemical, CO₂, water spray); avoid directing heavy water streams onto bulk solid NaOH due to exothermic spattering and corrosive runoff.",
+      "zh": "本品不燃。周围发生火灾时，使用适配周围可燃物的灭火剂（干粉、CO₂、雾状水）；避免直接向大量固体片碱射水，以防放热飞溅及强碱废水流淌。"
+    },
+    "occupationalExposureLimits": {
+      "twa": {
+        "vi": "2 mg/m³ (OSHA PEL TWA; QCVN 03:2019/BYT chưa quy định ngưỡng riêng cho NaOH trong danh mục 50 chất).",
+        "en": "2 mg/m³ (OSHA PEL 8-hr TWA; not among the 50 listed substances in Vietnam QCVN 03:2019/BYT).",
+        "zh": "2 mg/m³（OSHA PEL 8小时TWA；越南QCVN 03:2019/BYT 50项清单未单列）。"
+      },
+      "stel": {
+        "vi": "2 mg/m³ (Ngưỡng trần Ceiling theo ACGIH TLV-C và NIOSH REL-C).",
+        "en": "2 mg/m³ (Ceiling limit per ACGIH TLV-C and NIOSH REL-C).",
+        "zh": "2 mg/m³（最高容许浓度/上限值，参考ACGIH TLV-C及NIOSH REL-C）。"
+      },
+      "referenceStandard": "NIOSH REL-C / ACGIH TLV-C / OSHA PEL (tham khảo QCVN 03:2019/BYT & QCVN 03:2020/BCT)"
+    }
+  },
+  "vietnamLegal": {
+    "classification": {
+      "vi": "Hóa chất cơ bản thuộc lĩnh vực công nghiệp hóa chất trọng điểm (Phụ lục I) và Hóa chất sản xuất, kinh doanh có điều kiện (Phụ lục II) theo Nghị định 24/2026/NĐ-CP. Không thuộc danh mục tiền chất ma túy.",
+      "en": "Basic chemical in key chemical industries (Appendix I) and Conditional production/trading chemical (Appendix II) under Decree 24/2026/ND-CP. Not a controlled drug precursor.",
+      "zh": "依据第24/2026/NĐ-CP号议定，属于重点化工行业基础化学品（附录I）及附条件生产经营化学品（附录II）；不属于易制毒前体化学品。"
+    },
+    "legalBasis": [
+      "Luật Hóa chất số 69/2025/QH15 (hiệu lực 01/01/2026)",
+      "Nghị định 24/2026/NĐ-CP (Danh mục hóa chất: Phụ lục I & Phụ lục II)",
+      "Nghị định 25/2026/NĐ-CP (An toàn, an ninh hóa chất & phát triển công nghiệp hóa chất)",
+      "Nghị định 26/2026/NĐ-CP (Quản lý hoạt động hóa chất & khai báo hóa chất)",
+      "QCVN 03:2020/BCT (Quy chuẩn kỹ thuật quốc gia về chất lượng Natri hydroxit công nghiệp)"
+    ],
+    "importDeclaration": {
+      "vi": "Phải thực hiện khai báo hóa chất nhập khẩu qua Cổng thông tin một cửa quốc gia trước khi thông quan (mã HS 2815.11 / 2815.12, CAS 1310-73-2) theo Luật Hóa chất 69/2025/QH15 và Nghị định 26/2026/NĐ-CP.",
+      "en": "Import chemical declaration via the National Single Window Portal is mandatory prior to customs clearance (HS 2815.11 / 2815.12, CAS 1310-73-2) under Law 69/2025/QH15 and Decree 26/2026/ND-CP.",
+      "zh": "根据第69/2025/QH15号化学品法及第26/2026/NĐ-CP号议定，进口清关前须通过越南国家单一窗口申报（HS 2815.11/2815.12，CAS 1310-73-2）。"
+    },
+    "licensingAndControl": {
+      "vi": "Tổ chức sản xuất, kinh doanh NaOH phải có Giấy chứng nhận đủ điều kiện sản xuất/kinh doanh hóa chất có điều kiện theo Nghị định 25/2026/NĐ-CP; lập Biện pháp hoặc Kế hoạch phòng ngừa, ứng phó sự cố hóa chất tùy theo ngưỡng khối lượng tồn trữ tại Phụ lục Nghị định 24/2026/NĐ-CP.",
+      "en": "Manufacturers and traders must hold a Certificate of Eligibility for conditional chemical business under Decree 25/2026/ND-CP, and establish a Chemical Incident Prevention & Response Measure or Plan based on storage thresholds in Decree 24/2026/ND-CP.",
+      "zh": "生产或经营氢氧化钠须取得第25/2026/NĐ-CP号议定规定的附条件化学品经营/生产资格证书，并根据第24/2026/NĐ-CP号议定储存阈值制定化学品事故应急预防措施或预案。"
+    },
+    "mixtureThreshold": {
+      "vi": "Nghĩa vụ quản lý đối với hỗn hợp chứa NaOH (nhãn GHS, phân loại ăn mòn, điều kiện kinh doanh) phụ thuộc nồng độ phần trăm trong hỗn hợp; cần đối chiếu phụ lục phân loại hiện hành và kiểm tra theo SDS của nhà cung cấp.",
+      "en": "Regulatory obligations for mixtures containing NaOH (GHS corrosive labeling and conditional trading rules) depend on percentage concentration; check current appendices and verify per supplier SDS.",
+      "zh": "含氢氧化钠混合物的监管要求（GHS标签及经营条件）取决于质量分数浓度，应核对现行法规附录并以供应商SDS为准。"
+    },
+    "legalVerifiedAt": "2026-12-26"
+  },
+  "updatedAt": "2026-12-26",
+  "nguon": [
+    {
+      "name": "PubChem Compound Summary: Sodium Hydroxide",
+      "refId": "CID 14798",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Sodium-Hydroxide",
+      "note": "Molecular weight, SMILES, CAS, physical properties, GHS hazards"
+    },
+    {
+      "name": "NIOSH Pocket Guide to Chemical Hazards: Sodium Hydroxide",
+      "refId": "CAS 1310-73-2",
+      "url": "https://www.cdc.gov/niosh/npg/npgd0565.html",
+      "note": "Occupational exposure ceiling (2 mg/m3), PPE, first aid, incompatibilities"
+    },
+    {
+      "name": "GESTIS Substance Database: Sodium hydroxide",
+      "refId": "ZVG 1380",
+      "url": "https://gestis-database.dguv.de/data?name=001380",
+      "note": "Aqueous density tables, reactivity and storage requirements"
+    },
+    {
+      "name": "Luật Hóa chất 69/2025/QH15 & Nghị định 24/2026/NĐ-CP, 25/2026/NĐ-CP, 26/2026/NĐ-CP",
+      "refId": "69/2025/QH15",
+      "url": "https://vbpl.vn",
+      "note": "Vietnamese chemical control lists, conditional trading & import declaration"
+    }
+  ]
+}
