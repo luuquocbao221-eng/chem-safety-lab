@@ -156,6 +156,43 @@ export class ChemOpsEngine {
     return this.tenants;
   }
 
+  public renameTenantWorkspace(
+    tenantId: string,
+    actorId: string,
+    newName: string
+  ): Tenant {
+    const actor = this.authenticateActor(tenantId, actorId);
+    assertRolePermission(actor.role, 'compliance:manage_license');
+    const clean = newName.trim();
+    if (!clean) {
+      throw new ChemOpsDomainError(
+        422,
+        'INVALID_WORKSPACE_NAME',
+        'Tên không gian làm việc không được để trống.'
+      );
+    }
+    const t = this.tenants.find((x) => x.id === tenantId);
+    if (!t) {
+      throw new ChemOpsDomainError(
+        404,
+        'TENANT_NOT_FOUND',
+        'Không tìm thấy không gian làm việc.'
+      );
+    }
+    t.name = clean;
+    this.appendAudit({
+      tenantId,
+      actorUserId: actor.id,
+      actorName: actor.fullName,
+      actorRole: actor.role,
+      action: 'WORKSPACE_RENAMED',
+      entityType: 'TENANT_WORKSPACE',
+      entityId: tenantId,
+      summary: `Cập nhật tên không gian làm việc thành "${clean}".`,
+    });
+    return t;
+  }
+
   public getUsersForTenant(tenantId: string): ChemOpsUser[] {
     return this.users.filter((u) => u.tenantId === tenantId);
   }

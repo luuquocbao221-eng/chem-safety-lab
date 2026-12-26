@@ -75,13 +75,15 @@ export const ChemOpsB2BPage: React.FC = () => {
 
   // Module 1 form state
   const [sdsCas, setSdsCas] = useState('7664-93-9');
-  const [sdsVersionTag, setSdsVersionTag] = useState('v3.3-2026-CN');
+  const [sdsVersionTag, setSdsVersionTag] = useState('v3.3-2026');
   const [sdsSupplier, setSdsSupplier] = useState(
-    'Guangdong Guanghua Sci-Tech Co., Ltd.'
+    'Nhà cung cấp Mẫu A (Nhập khẩu)'
   );
   const [sdsFileName, setSdsFileName] = useState(
-    'SDS_H2SO4_98pct_Guanghua_v3.3.pdf'
+    'SDS_H2SO4_98pct_Sample_v3.3.pdf'
   );
+  const [editingWorkspaceName, setEditingWorkspaceName] = useState(false);
+  const [customWorkspaceName, setCustomWorkspaceName] = useState('');
 
   // Module 2 single CAS lookup
   const [casQuery, setCasQuery] = useState('67-64-1');
@@ -289,10 +291,23 @@ export const ChemOpsB2BPage: React.FC = () => {
 
         {/* TENANT + ROLE + 2FA BAR */}
         <div className="grid grid-cols-1 md:grid-cols-12 gap-3 pt-3 border-t border-slate-200 dark:border-slate-800">
-          <div className="md:col-span-5">
-            <label className="block text-[11px] font-bold uppercase text-slate-500 mb-1">
-              1. Không gian Doanh nghiệp (Multi-Tenant RLS Isolation)
-            </label>
+          <div className="md:col-span-5 space-y-1.5">
+            <div className="flex items-center justify-between">
+              <label className="block text-[11px] font-bold uppercase text-slate-500">
+                1. Không gian Dữ liệu Mẫu (Multi-Tenant Sandbox)
+              </label>
+              <button
+                type="button"
+                onClick={() => {
+                  const cur = tenants.find((t) => t.id === tenantId);
+                  setCustomWorkspaceName(cur?.name ?? '');
+                  setEditingWorkspaceName((v) => !v);
+                }}
+                className="text-[11px] font-semibold text-sky-600 dark:text-sky-400 hover:underline cursor-pointer"
+              >
+                {editingWorkspaceName ? 'Đóng' : '✏️ Đặt tên đơn vị của bạn'}
+              </button>
+            </div>
             <select
               value={tenantId}
               onChange={(e) => {
@@ -306,15 +321,42 @@ export const ChemOpsB2BPage: React.FC = () => {
             >
               {tenants.map((t) => (
                 <option key={t.id} value={t.id}>
-                  [{t.code}] {t.name} — {t.industrialPark}
+                  [{t.code}] {t.name}
                 </option>
               ))}
             </select>
+            {editingWorkspaceName && (
+              <div className="flex items-center gap-1.5 pt-1">
+                <input
+                  value={customWorkspaceName}
+                  onChange={(e) => setCustomWorkspaceName(e.target.value)}
+                  placeholder="Nhập tên kho / dự án của bạn..."
+                  className="flex-1 px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs"
+                />
+                <button
+                  type="button"
+                  onClick={() =>
+                    handleAction(() => {
+                      const updated = engine.renameTenantWorkspace(
+                        tenantId,
+                        activeUser.id,
+                        customWorkspaceName
+                      );
+                      setEditingWorkspaceName(false);
+                      return `Đã đổi tên không gian làm việc thành "${updated.name}".`;
+                    })
+                  }
+                  className="px-3 py-1.5 rounded-lg bg-sky-600 text-white text-xs font-bold cursor-pointer"
+                >
+                  Lưu
+                </button>
+              </div>
+            )}
           </div>
 
           <div className="md:col-span-4">
             <label className="block text-[11px] font-bold uppercase text-slate-500 mb-1">
-              2. Vai trò Nhân sự Đang Đăng nhập (6-Role RBAC)
+              2. Vai trò Thử nghiệm Phân quyền (6-Role RBAC)
             </label>
             <select
               value={activeUser.id}
@@ -1496,7 +1538,7 @@ export const ChemOpsB2BPage: React.FC = () => {
                 onClick={() => {
                   setAiPrompt('Trích xuất trường dữ liệu từ SDS tải lên');
                   setRawSdsPaste(
-                    'Safety Data Sheet - Supplier: Shandong Ocean Chemical Co., Ltd.\nProduct: Hydrochloric Acid 32% | CAS: 7647-01-0 | UN 1789\nGHS Classification: GHS05, GHS07 | Flash Point: Not applicable (non-flammable)'
+                    'Safety Data Sheet - Supplier: Sample Chemical Manufacturer A\nProduct: Hydrochloric Acid 32% | CAS: 7647-01-0 | UN 1789\nGHS Classification: GHS05, GHS07 | Flash Point: Not applicable (non-flammable)'
                   );
                 }}
                 className="text-sky-600 dark:text-sky-400 font-semibold hover:underline cursor-pointer"
