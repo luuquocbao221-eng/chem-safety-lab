@@ -151,45 +151,62 @@ export const ChemOpsB2BPage: React.FC = () => {
     });
   };
 
-  // Queries scoped to current tenant & actor
+  function safeQuery<T>(fn: () => T): T | null {
+    try {
+      return fn();
+    } catch {
+      return null;
+    }
+  }
+
+  // Queries scoped to current tenant & actor (RBAC-safe: returns null when current role lacks read permission)
   const regulatoryCatalog = engine.getRegulatoryCatalog();
   const sdsList = useMemo(
-    () => engine.listSdsVersions(tenantId, activeUser.id),
+    () => safeQuery(() => engine.listSdsVersions(tenantId, activeUser.id)) ?? [],
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [engine, tenantId, activeUser.id, refreshTick]
   );
   const complianceOverview = useMemo(
-    () => engine.evaluateAllCatalogForTenant(tenantId, activeUser.id),
+    () =>
+      safeQuery(() =>
+        engine.evaluateAllCatalogForTenant(tenantId, activeUser.id)
+      ) ?? [],
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [engine, tenantId, activeUser.id, refreshTick]
   );
   const singleCasResult = useMemo(
-    () => engine.evaluateCasCompliance(tenantId, activeUser.id, casQuery),
+    () =>
+      safeQuery(() =>
+        engine.evaluateCasCompliance(tenantId, activeUser.id, casQuery)
+      ),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [engine, tenantId, activeUser.id, casQuery, refreshTick]
   );
   const tenantLicenses = useMemo(
-    () => engine.listTenantLicenses(tenantId, activeUser.id),
+    () =>
+      safeQuery(() => engine.listTenantLicenses(tenantId, activeUser.id)) ?? [],
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [engine, tenantId, activeUser.id, refreshTick]
   );
   const zones = useMemo(
-    () => engine.listWarehouseZones(tenantId, activeUser.id),
+    () =>
+      safeQuery(() => engine.listWarehouseZones(tenantId, activeUser.id)) ?? [],
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [engine, tenantId, activeUser.id, refreshTick]
   );
   const lots = useMemo(
-    () => engine.listInventoryLots(tenantId, activeUser.id),
+    () =>
+      safeQuery(() => engine.listInventoryLots(tenantId, activeUser.id)) ?? [],
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [engine, tenantId, activeUser.id, refreshTick]
   );
   const sops = useMemo(
-    () => engine.listQcSops(tenantId, activeUser.id),
+    () => safeQuery(() => engine.listQcSops(tenantId, activeUser.id)),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [engine, tenantId, activeUser.id, refreshTick]
   );
   const workOrders = useMemo(
-    () => engine.listQcWorkOrders(tenantId, activeUser.id),
+    () => safeQuery(() => engine.listQcWorkOrders(tenantId, activeUser.id)),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [engine, tenantId, activeUser.id, refreshTick]
   );
@@ -467,36 +484,38 @@ export const ChemOpsB2BPage: React.FC = () => {
                 </div>
               </div>
 
-              <div
-                className={cn(
-                  'p-4 rounded-xl border-2 space-y-2 text-xs sm:text-sm',
-                  singleCasResult.status === 'MISSING_LICENSE' ||
-                    singleCasResult.status === 'PROHIBITED_SUBSTANCE' ||
-                    singleCasResult.status === 'EXPIRED_LICENSE'
-                    ? 'border-rose-500 bg-rose-50 dark:bg-rose-950/50 text-rose-950 dark:text-rose-100'
-                    : singleCasResult.status === 'EXPIRING_SOON'
-                    ? 'border-amber-500 bg-amber-50 dark:bg-amber-950/50 text-amber-950 dark:text-amber-100'
-                    : 'border-emerald-500 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-950 dark:text-emerald-100'
-                )}
-              >
-                <div className="flex items-center justify-between gap-2">
-                  <span className="font-mono font-bold">CAS {singleCasResult.cas}</span>
-                  <span className="px-2.5 py-0.5 rounded font-mono text-xs font-extrabold bg-slate-900 text-white">
-                    {singleCasResult.status === 'MISSING_LICENSE'
-                      ? 'THIẾU GIẤY PHÉP'
-                      : singleCasResult.status}
-                  </span>
+              {singleCasResult && (
+                <div
+                  className={cn(
+                    'p-4 rounded-xl border-2 space-y-2 text-xs sm:text-sm',
+                    singleCasResult.status === 'MISSING_LICENSE' ||
+                      singleCasResult.status === 'PROHIBITED_SUBSTANCE' ||
+                      singleCasResult.status === 'EXPIRED_LICENSE'
+                      ? 'border-rose-500 bg-rose-50 dark:bg-rose-950/50 text-rose-950 dark:text-rose-100'
+                      : singleCasResult.status === 'EXPIRING_SOON'
+                      ? 'border-amber-500 bg-amber-50 dark:bg-amber-950/50 text-amber-950 dark:text-amber-100'
+                      : 'border-emerald-500 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-950 dark:text-emerald-100'
+                  )}
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="font-mono font-bold">CAS {singleCasResult.cas}</span>
+                    <span className="px-2.5 py-0.5 rounded font-mono text-xs font-extrabold bg-slate-900 text-white">
+                      {singleCasResult.status === 'MISSING_LICENSE'
+                        ? 'THIẾU GIẤY PHÉP'
+                        : singleCasResult.status}
+                    </span>
+                  </div>
+                  <div className="font-bold text-base">{singleCasResult.chemicalName}</div>
+                  <div>
+                    <strong>Nhóm quản lý (Luật 69/2025 & NĐ 24/2026):</strong>{' '}
+                    <span className="font-mono">{singleCasResult.legalCategory}</span>
+                  </div>
+                  <div className="font-semibold">{singleCasResult.actionRequired}</div>
+                  <div className="text-xs opacity-90 pt-1 border-t border-current/15">
+                    <strong>Mốc chuyển tiếp / Lưu ý:</strong> {singleCasResult.transitionAlert}
+                  </div>
                 </div>
-                <div className="font-bold text-base">{singleCasResult.chemicalName}</div>
-                <div>
-                  <strong>Nhóm quản lý (Luật 69/2025 & NĐ 24/2026):</strong>{' '}
-                  <span className="font-mono">{singleCasResult.legalCategory}</span>
-                </div>
-                <div className="font-semibold">{singleCasResult.actionRequired}</div>
-                <div className="text-xs opacity-90 pt-1 border-t border-current/15">
-                  <strong>Mốc chuyển tiếp / Lưu ý:</strong> {singleCasResult.transitionAlert}
-                </div>
-              </div>
+              )}
             </div>
 
             {/* TENANT STORED LICENSES */}
@@ -1009,7 +1028,16 @@ export const ChemOpsB2BPage: React.FC = () => {
       {/* =====================================================================
           MODULE 5: SOP-GOVERNED QC DILUTION & 2FA E-SIGNATURE
          ===================================================================== */}
-      {activeTab === 'm5_qc_dilution' && (
+      {activeTab === 'm5_qc_dilution' && !sops && (
+        <section className="rounded-2xl border border-rose-300 bg-rose-50 dark:bg-rose-950/50 p-6 text-xs sm:text-sm font-semibold text-rose-900 dark:text-rose-200 flex items-center gap-2.5">
+          <ShieldAlert className="w-5 h-5 shrink-0" />
+          <span>
+            Vai trò hiện tại ({activeUser.role}) không có quyền `qc:read` để truy cập phân hệ Pha loãng QC. Hãy chuyển sang vai trò <strong>QC</strong>, <strong>EHS</strong>, <strong>ADMIN</strong> hoặc <strong>AUDITOR (Chỉ đọc)</strong>.
+          </span>
+        </section>
+      )}
+
+      {activeTab === 'm5_qc_dilution' && sops && workOrders && (
         <section className="grid grid-cols-1 lg:grid-cols-12 gap-5">
           <div className="lg:col-span-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 space-y-4">
             <h2 className="text-base font-bold">
