@@ -7,6 +7,7 @@ import { RestrictedDetailPage } from './pages/RestrictedDetailPage';
 import { LabPage } from './pages/LabPage';
 import { MatrixPage } from './pages/MatrixPage';
 import { TrainingPage } from './pages/TrainingPage';
+import { ChemOpsB2BPage } from './pages/ChemOpsB2BPage';
 
 export const App: React.FC = () => {
   return (
@@ -14,6 +15,7 @@ export const App: React.FC = () => {
       <Routes>
         <Route element={<AppLayout />}>
           <Route index element={<CatalogPage />} />
+          <Route path="chemops" element={<ChemOpsB2BPage />} />
           <Route path="chemicals/:id" element={<ChemicalDetailPage />} />
           <Route path="restricted/:id" element={<RestrictedDetailPage />} />
           <Route path="lab" element={<LabPage />} />

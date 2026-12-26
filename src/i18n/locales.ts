@@ -7,6 +7,7 @@ export const UI_TRANSLATIONS = {
         'Nội dung phục vụ học tập và an toàn lao động. Không thay thế SDS của nhà cung cấp, quy trình nội bộ, hay tư vấn của chuyên gia. Việc kinh doanh, nhập khẩu, lưu trữ hóa chất phải tuân thủ pháp luật hiện hành.',
       disclaimerLabel: 'KHUYẾN CÁO BẮT BUỘC',
       nav: {
+        chemops: 'ChemOps VN (B2B)',
         catalog: 'Danh mục hóa chất',
         lab: 'Phòng Lab mô phỏng',
         matrix: 'Ma trận tương kỵ',
@@ -252,6 +253,7 @@ export const UI_TRANSLATIONS = {
         'For educational and occupational safety training purposes only. Does not replace supplier Safety Data Sheets (SDS), internal SOPs, or certified expert advice. Purchasing, importing, and storing chemicals must comply with applicable laws.',
       disclaimerLabel: 'MANDATORY DISCLAIMER',
       nav: {
+        chemops: 'ChemOps VN (B2B)',
         catalog: 'Chemical Catalog',
         lab: 'Simulated Lab',
         matrix: 'Incompatibility Matrix',
@@ -497,6 +499,7 @@ export const UI_TRANSLATIONS = {
         '本内容仅供教学与职业安全培训使用，不能替代供应商安全技术说明书（SDS）、企业内部操作规程或专业顾问意见。化学品的经营、进口与储存必须严格遵守现行法律法规。',
       disclaimerLabel: '强制性免责声明',
       nav: {
+        chemops: 'ChemOps 企业版 (B2B)',
         catalog: '化学品目录',
         lab: '模拟配制实验室',
         matrix: '配伍禁忌矩阵',

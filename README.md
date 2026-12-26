@@ -1,12 +1,21 @@
-# Phòng Thí Nghiệm Hóa Chất Mô Phỏng (ChemSafetyLab)
+# ChemOps VN (B2B) & Phòng Thí Nghiệm Hóa Chất Mô Phỏng
 
-> **Simulated Chemical Safety & Dilution Lab** | **化学品安全与配制模拟实验室**  
-> Ứng dụng web tĩnh mã nguồn mở (Open-Source Static PWA) đa ngôn ngữ (**Tiếng Việt / English / 简体中文**) phục vụ học tập tính toán pha loãng dung dịch và huấn luyện an toàn hóa chất công nghiệp tại Việt Nam.
+> **ChemOps VN — B2B Industrial Chemical Compliance, Warehouse & QC Platform**  
+> Nền tảng quản trị hóa chất doanh nghiệp đa tenant (nhà máy, kho vận & thương mại nhập khẩu hóa chất tại Việt Nam — trọng tâm **Đồng Nai**, nguồn nhập khẩu từ **Trung Quốc**), giữ trọn bộ dữ liệu đa ngôn ngữ (**Tiếng Việt / English / 简体中文**) và phòng thí nghiệm mô phỏng 3D offline.
 
 [![License: MIT](https://img.shields.io/badge/Code_License-MIT-0284c7.svg)](./LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7_Strict-3178c6.svg)](./tsconfig.json)
-[![React 19 + Vite 6](https://img.shields.io/badge/Stack-React_19_%2B_Vite_6-10b981.svg)](./vite.config.ts)
-[![Offline PWA](https://img.shields.io/badge/Offline-PWA_Ready-f59e0b.svg)](./vite.config.ts)
+[![B2B Multi-Tenant + PostgreSQL RLS](https://img.shields.io/badge/B2B-PostgreSQL_16_RLS_%2B_REST_API-4f46e5.svg)](./db/schema.sql)
+[![AI Guardrail + Red-Team CI](https://img.shields.io/badge/AI_Safety-21_RedTeam_Tests_Passing-e11d48.svg)](./tests/ai-redteam.test.ts)
+
+---
+
+## Tài liệu Kiến trúc & Bảo mật Doanh nghiệp (ChemOps VN B2B)
+
+- **[00-CHEMOPS-VN-UPGRADED-PROMPT.md](./docs/00-CHEMOPS-VN-UPGRADED-PROMPT.md)**: Bản đặc tả kỹ thuật nâng cấp toàn diện cho nền tảng B2B ChemOps VN.
+- **[01-ARCHITECTURE-DB-API.md](./docs/01-ARCHITECTURE-DB-API.md)**: Sơ đồ kiến trúc hệ thống (Mermaid), sơ đồ ERD CSDL PostgreSQL 16 và danh mục REST API v1 (`/api/v1/...`).
+- **[02-SECURITY-RBAC-REDTEAM.md](./docs/02-SECURITY-RBAC-REDTEAM.md)**: Ma trận phân quyền 6 vai trò (`ADMIN`, `EHS`, `WAREHOUSE`, `QC`, `PROCUREMENT`, `AUDITOR` chỉ đọc), xác thực 2 lớp TOTP, mã hóa AES-256 / TLS 1.3, chuỗi băm Audit Log bất biến SHA-256 và danh mục kiểm thử Red-Team lớp chặn AI.
+- **[db/schema.sql](./db/schema.sql)** & **[docker-compose.yml](./docker-compose.yml)**: Lược đồ PostgreSQL 16 (`Row-Level Security` theo `tenant_id`, trigger chống sửa/xóa `audit_logs`) và cấu hình khởi chạy container Backend API (`server/index.ts`).
 
 ---
 

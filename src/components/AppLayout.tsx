@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 import {
   AlertTriangle,
   BookOpen,
+  Building2,
   FlaskConical,
   Grid3X3,
   GraduationCap,
@@ -39,6 +40,7 @@ export const AppLayout: React.FC = () => {
   }, [dark]);
 
   const navItems = [
+    { to: '/chemops', label: t('nav.chemops'), icon: Building2, end: false },
     { to: '/', label: t('nav.catalog'), icon: BookOpen, end: true },
     { to: '/lab', label: t('nav.lab'), icon: FlaskConical, end: false },
     { to: '/matrix', label: t('nav.matrix'), icon: Grid3X3, end: false },
